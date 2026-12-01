@@ -1,0 +1,461 @@
+/* Readable type and touch controls, including narrow and portrait displays. */
+body {
+  font-size: 1rem;
+}
+.brand i {
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+}
+.kiosk-sidebar .brand i,
+.staff-sidebar .brand i {
+  display: none;
+}
+.welcome-copy > p,
+.flow-heading p,
+.queue-intro p,
+.confirmation-page main > p,
+.empty p,
+.login-form > p,
+.customize-overview p,
+.field-label input,
+.field-label select,
+.field-label textarea {
+  font-size: 1rem;
+}
+.button,
+.heading-actions .button,
+.checkout-button,
+.customize-bottom .button,
+.order-detail-actions .button,
+.kitchen-card > footer .button {
+  font-size: 0.875rem;
+  min-height: 48px;
+}
+.kiosk-sidebar nav button,
+.staff-sidebar nav > a,
+.language-button,
+.kiosk-topbar .language-button,
+.dining-pill,
+.pill,
+.sidebar-bottom strong,
+.sidebar-bottom p,
+.sidebar-bottom a,
+.staff-switcher > a,
+.staff-profile strong,
+.breadcrumb,
+.menu-heading p,
+.menu-search input,
+.menu-hero p,
+.menu-hero button,
+.cart-empty h3,
+.cart-dining span,
+.cart-line-name,
+.cart-line-controls > strong,
+.cart-total,
+.clear-cart,
+.modifier-choice,
+.modifier-choice strong,
+.customize-options legend,
+.field-label,
+.checkbox-label,
+.payment-options small,
+.bill-line,
+.summary-line,
+.coupon-form input,
+.confirmation-summary > div:not(.bill-total),
+.stat-card > div,
+.bestseller-list strong,
+.bestseller-list b,
+.card-link,
+.stock-watch-line strong,
+.stock-low,
+.table-toolbar .tabs button,
+.compact-search input,
+.pagination,
+.pagination button,
+.sort-button,
+th,
+td,
+.dashboard-bottom table td,
+.table-action,
+.toolbar-filters select,
+.module-tabs button,
+.recipe-grid p,
+.recipe-grid b,
+.recipe-grid .text-button,
+.order-detail-meta,
+.order-detail-items p,
+.order-totals > span,
+.action-panel > p,
+.order-history,
+.kitchen-card-info,
+.kitchen-items p,
+.kitchen-card > header p,
+.settings-form .muted,
+.report-summary,
+.text-button {
+  font-size: 0.875rem;
+}
+.eyebrow,
+.menu-heading .eyebrow,
+.welcome-copy > .eyebrow,
+.welcome-footer,
+.welcome-footer small,
+.floating-note,
+.food-label > div > span,
+.welcome-benefits > span,
+.location-label,
+.sidebar-label,
+.workspace-label,
+.section-title > span,
+.product-category,
+.hero-eyebrow,
+.product-tag,
+.menu-footnote,
+.secure-note,
+.cart-tax-note,
+.cart-dining button,
+.cart-line > div > p,
+.cart-empty p,
+.modifier-choice small,
+.customize-options legend span,
+.field-label small,
+.info-note,
+.summary-line small,
+.confirmation-note p,
+.confirmation-summary small,
+.connection-pill,
+.stat-card > p,
+.card-heading p,
+.card-heading .eyebrow,
+.chart-footer > span,
+.chart-footer small,
+.bestseller-list small,
+.stock-watch-line small,
+.table-small,
+.order-ref small,
+.product-cell small,
+.kitchen-items small,
+.kitchen-card-info small,
+.order-history p,
+.chart-legend > span,
+.login-form > small,
+.queue-page > footer,
+.badge,
+.dashboard-bottom .badge {
+  font-size: 0.75rem;
+}
+.product-info > p {
+  font-size: 0.875rem;
+  height: 46px;
+  line-height: 1.6;
+}
+.product-info h3 {
+  font-size: 1.125rem;
+  min-height: 50px;
+}
+.product-bottom > strong {
+  font-size: 1.125rem;
+}
+.product-info {
+  padding: 16px;
+}
+.menu-hero {
+  min-height: 235px;
+}
+.menu-hero > div {
+  max-width: 52%;
+}
+.menu-hero p {
+  max-width: 100%;
+}
+.hero-sticker {
+  display: none;
+}
+.payment-options strong,
+.quantity strong,
+.order-detail-items strong,
+.kitchen-items strong,
+.recipe-grid h3 {
+  font-size: 1rem;
+}
+.quantity button {
+  width: 42px;
+  height: 44px;
+}
+.cart-line-controls > .quantity button {
+  width: 32px;
+  height: 38px;
+}
+.cart-line-controls > .quantity strong {
+  font-size: 0.875rem;
+}
+.cart-line-controls {
+  row-gap: 10px;
+}
+.cart-sidebar {
+  width: 310px;
+}
+.cart-sidebar .cart-items {
+  min-height: 100px;
+}
+.cart-empty {
+  margin-top: 35px;
+}
+.stat-card {
+  padding: 20px;
+}
+.stat-card > strong {
+  font-size: 2rem;
+}
+.card-heading h2 {
+  font-size: 1.25rem;
+}
+.stats-grid {
+  gap: 16px;
+}
+.chart-controls {
+  flex-wrap: wrap;
+}
+.date-range input {
+  font-size: 0.75rem;
+  max-width: 130px;
+}
+.chart-controls .tabs button {
+  font-size: 0.875rem;
+}
+.compact-search {
+  width: 220px;
+}
+.table-toolbar {
+  flex-wrap: wrap;
+}
+.table-toolbar > .tabs {
+  flex-basis: 100%;
+}
+.table-toolbar > .compact-search {
+  margin-left: auto;
+}
+.staff-topbar .topbar-actions {
+  gap: 12px;
+}
+.staff-switcher {
+  padding-top: 22px;
+}
+.staff-profile small {
+  font-size: 0.75rem;
+}
+.welcome-visual .visual-number {
+  display: none;
+}
+.button .lucide-arrow-right,
+.button .lucide-arrow-up-right,
+a .lucide-arrow-up-right,
+button .lucide-arrow-right,
+.table-action .lucide-arrow-right {
+  display: none;
+}
+select:not([multiple]) {
+  appearance: none;
+  padding-right: 32px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%237d896f' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+@media (max-width: 1020px) {
+  .cart-sidebar {
+    display: none;
+  }
+  .heading-actions {
+    flex-wrap: wrap;
+  }
+  .stat-card > div {
+    font-size: 0.75rem;
+  }
+  .staff-sidebar {
+    width: 215px;
+  }
+  .page-heading h1 {
+    font-size: 1.6rem;
+  }
+}
+@media (max-width: 760px) {
+  .brand i {
+    display: none;
+  }
+  .welcome-header .brand,
+  .mobile-brand .brand {
+    font-size: 1.4rem;
+  }
+  .kiosk-topbar {
+    padding: 0 18px;
+  }
+  .kiosk-topbar .topbar-actions {
+    gap: 8px;
+  }
+  .dining-pill {
+    font-size: 0.75rem;
+    padding: 9px;
+  }
+  .kiosk-topbar .language-button {
+    font-size: 0.75rem;
+  }
+  .menu-hero > div {
+    max-width: 55%;
+  }
+  .menu-hero h2 {
+    font-size: 1.4rem;
+  }
+  .menu-hero p {
+    font-size: 0.75rem;
+  }
+  .menu-hero > img {
+    width: 43%;
+    object-position: center;
+  }
+  .menu-hero {
+    min-height: 240px;
+    padding: 18px;
+  }
+  .hero-eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 0;
+  }
+  .menu-hero button {
+    font-size: 0.875rem;
+  }
+  .product-info {
+    padding: 13px;
+  }
+  .product-info h3 {
+    font-size: 1rem;
+    min-height: 46px;
+  }
+  .product-info > p {
+    font-size: 0.875rem;
+    height: 45px;
+  }
+  .product-bottom {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .product-bottom > strong {
+    font-size: 1rem;
+  }
+  .product-bottom .add-button {
+    margin-left: auto;
+  }
+  .mobile-categories > button,
+  .mobile-cart-button {
+    font-size: 0.875rem;
+  }
+  .menu-heading .eyebrow {
+    font-size: 0.75rem;
+    line-height: 1.6;
+    letter-spacing: 0.05em;
+  }
+  .menu-heading h1 {
+    font-size: 2.2rem;
+  }
+  .section-title {
+    align-items: flex-start;
+  }
+  .section-title > span {
+    white-space: nowrap;
+    font-size: 0.75rem;
+  }
+  .section-title h2 {
+    font-size: 1.125rem;
+  }
+  .menu-heading p {
+    font-size: 1rem;
+  }
+  .staff-topbar .connection-pill,
+  .staff-topbar .breadcrumb {
+    font-size: 0.75rem;
+  }
+  .staff-topbar .topbar-actions {
+    gap: 4px;
+  }
+  .staff-content {
+    padding: 24px 16px;
+  }
+  .page-heading p {
+    font-size: 1rem;
+  }
+  .stats-grid {
+    gap: 10px;
+  }
+  .stat-card {
+    padding: 14px 12px;
+  }
+  .stat-card > div {
+    font-size: 0.75rem;
+  }
+  .stat-card > div > i {
+    display: none;
+  }
+  .stat-card > strong {
+    font-size: 1.5rem;
+  }
+  .stat-card > p {
+    font-size: 0.75rem;
+  }
+  .table-toolbar .compact-search {
+    width: 100%;
+  }
+  .record-form-grid select[multiple] {
+    font-size: 1rem;
+  }
+  .customize-overview {
+    grid-template-columns: 95px 1fr;
+  }
+  .customize-overview > img {
+    width: 95px;
+    height: 130px;
+  }
+  .customize-overview .eyebrow {
+    font-size: 0.75rem;
+  }
+  .customize-overview h2 {
+    font-size: 1.35rem;
+  }
+  .customize-overview p {
+    font-size: 0.875rem;
+  }
+  .customize-overview .dietary p {
+    font-size: 0.75rem;
+  }
+  .customize-bottom {
+    flex-wrap: wrap;
+  }
+  .customize-bottom .button {
+    font-size: 0.875rem;
+  }
+  .customize-bottom .quantity button {
+    width: 34px;
+  }
+  .flow-actions > .button {
+    font-size: 0.875rem;
+  }
+  .payment-options small {
+    font-size: 0.75rem;
+  }
+  .queue-intro .eyebrow {
+    font-size: 0.75rem;
+  }
+  .queue-page > main h2 + p,
+  .queue-empty {
+    font-size: 0.875rem;
+  }
+}
+@media print {
+  .print-receipt,
+  .print-receipt p,
+  .print-receipt small,
+  .print-receipt .receipt-row,
+  .print-receipt .receipt-item > div {
+    font-size: 9px !important;
+  }
+}

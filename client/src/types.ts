@@ -1,0 +1,105 @@
+export type Option = { id: string; name: string; price: number; active: boolean };
+export type Group = {
+  id: string;
+  name: string;
+  minSelections: number;
+  maxSelections: number;
+  options: Option[];
+};
+export type Product = {
+  id: string;
+  name: string;
+  description: string;
+  price: number;
+  imageUrl: string;
+  categoryId: string;
+  category?: { name: string };
+  stationId?: string;
+  available: boolean;
+  featured: boolean;
+  bestseller: boolean;
+  isCombo: boolean;
+  allergens: string;
+  dietary: string;
+  prepMinutes: number;
+  modifierGroups: Group[];
+  recommendationIds: string[];
+};
+export type CartItem = {
+  id: string;
+  product: Product;
+  quantity: number;
+  modifierIds: string[];
+  instructions: string;
+};
+export type Settings = {
+  name: string;
+  tagline: string;
+  address: string;
+  phone: string;
+  logoUrl: string;
+  primaryColor: string;
+  currency: string;
+  taxBps: number;
+  receiptWidth: 58 | 80;
+  prepWarningMinutes: number;
+  prepDelayedMinutes: number;
+  inactivitySeconds: number;
+  reservationMinutes: number;
+  estimatedMinutes: number;
+  paymentMode: 'sandbox' | 'disabled';
+  businessTimezone: string;
+};
+export type User = {
+  id: string;
+  name: string;
+  email: string;
+  roleId: string;
+  permissions: string[];
+  csrfToken: string;
+};
+export type Order = {
+  id: string;
+  reference: string;
+  queueNumber: number;
+  dining: string;
+  status: string;
+  paymentStatus: string;
+  paymentMethod: string;
+  subtotal: number;
+  discount: number;
+  tax: number;
+  total: number;
+  refunded: number;
+  createdAt: string;
+  preparingAt?: string;
+  expiresAt: string;
+  promotionCode?: string;
+  items: {
+    id: string;
+    productId: string;
+    name: string;
+    imageUrl: string;
+    unitPrice: number;
+    quantity: number;
+    lineTotal: number;
+    stationName: string;
+    instructions: string;
+    ready: boolean;
+    modifiers: { optionId: string; name: string; price: number }[];
+  }[];
+  payments: {
+    id: string;
+    method: string;
+    amount: number;
+    received: number;
+    change: number;
+    status: string;
+    cashier?: { name: string };
+  }[];
+  receipt?: {
+    number: string;
+    branding: { name: string; address: string; phone: string; logoUrl?: string; currency: string };
+  };
+  history: { to: string; createdAt: string }[];
+};

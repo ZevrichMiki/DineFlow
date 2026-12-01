@@ -1,0 +1,416 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+}
+
+model Role {
+  id          String @id
+  name        String @unique
+  users       User[]
+  permissions RolePermission[]
+}
+model Permission {
+  id    String @id
+  roles RolePermission[]
+}
+model RolePermission {
+  roleId       String
+  permissionId String
+  role         Role @relation(fields:[roleId],references:[id])
+  permission   Permission @relation(fields:[permissionId],references:[id])
+  @@id([roleId,permissionId])
+}
+model User {
+  id           String @id @default(cuid())
+  name         String
+  email        String @unique
+  passwordHash String
+  roleId       String
+  role         Role @relation(fields:[roleId],references:[id])
+  active       Boolean @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  sessions     Session[]
+  shifts       CashierShift[]
+  auditLogs    AuditLog[]
+  payments     Payment[]
+  refunds      Refund[]
+  statusChanges OrderStatusHistory[]
+  inventoryMovements InventoryTransaction[]
+}
+model Session {
+  id          String @id @default(cuid())
+  userId      String
+  user        User @relation(fields:[userId],references:[id])
+  refreshHash String @unique
+  csrfToken   String
+  expiresAt   DateTime
+  createdAt   DateTime @default(now())
+  @@index([userId])
+}
+model RestaurantSettings {
+  id                  String @id @default("main")
+  name                String @default("DineFlow")
+  tagline             String @default("Good food, great mood.")
+  address             String @default("24 Mabini Street, Makati City")
+  phone               String @default("(02) 8123 4567")
+  logoUrl             String @default("")
+  primaryColor        String @default("#ff6b35")
+  currency            String @default("PHP")
+  taxBps              Int @default(0)
+  receiptWidth        Int @default(80)
+  prepWarningMinutes  Int @default(10)
+  prepDelayedMinutes  Int @default(15)
+  inactivitySeconds   Int @default(180)
+  reservationMinutes  Int @default(15)
+  estimatedMinutes    Int @default(12)
+  updatedAt           DateTime @updatedAt
+}
+model Kiosk {
+  id        String @id @default(cuid())
+  name      String
+  location  String
+  active    Boolean @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  orders    Order[]
+}
+model Category {
+  id        String @id @default(cuid())
+  name      String @unique
+  icon      String @default("Utensils")
+  sortOrder Int @default(0)
+  active    Boolean @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  products  Product[]
+}
+model KitchenStation {
+  id        String @id @default(cuid())
+  name      String @unique
+  active    Boolean @default(true)
+  products  Product[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+model Product {
+  id              String @id @default(cuid())
+  name            String
+  description     String
+  price           Int
+  categoryId      String
+  category        Category @relation(fields:[categoryId],references:[id])
+  stationId       String?
+  station         KitchenStation? @relation(fields:[stationId],references:[id])
+  imageUrl        String
+  available       Boolean @default(true)
+  archived        Boolean @default(false)
+  featured        Boolean @default(false)
+  bestseller      Boolean @default(false)
+  isCombo         Boolean @default(false)
+  prepMinutes     Int @default(10)
+  allergens       String @default("")
+  dietary         String @default("")
+  recommendationIds String[] @default([])
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  images          ProductImage[]
+  modifierGroups  ProductModifierGroup[]
+  recipes         ProductRecipe[]
+  orderItems      OrderItem[]
+  @@index([categoryId,archived])
+}
+model ProductImage {
+  id        String @id @default(cuid())
+  productId String
+  product   Product @relation(fields:[productId],references:[id],onDelete:Cascade)
+  url       String
+  alt       String
+  sortOrder Int @default(0)
+}
+model ModifierGroup {
+  id            String @id @default(cuid())
+  name          String
+  minSelections Int @default(0)
+  maxSelections Int @default(1)
+  active        Boolean @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  options       ModifierOption[]
+  products      ProductModifierGroup[]
+}
+model ModifierOption {
+  id        String @id @default(cuid())
+  groupId   String
+  group     ModifierGroup @relation(fields:[groupId],references:[id])
+  name      String
+  price     Int @default(0)
+  active    Boolean @default(true)
+  recipes   ModifierRecipe[]
+  orderSnapshots OrderItemModifier[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+model ProductModifierGroup {
+  productId String
+  groupId   String
+  product   Product @relation(fields:[productId],references:[id],onDelete:Cascade)
+  group     ModifierGroup @relation(fields:[groupId],references:[id])
+  @@id([productId,groupId])
+}
+model Supplier {
+  id        String @id @default(cuid())
+  name      String
+  contact   String
+  email     String @default("")
+  active    Boolean @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ingredients Ingredient[]
+}
+model Ingredient {
+  id         String @id @default(cuid())
+  name       String
+  sku        String @unique
+  category   String
+  stock      Int @default(0)
+  reserved   Int @default(0)
+  unit       String @default("pcs")
+  minimum    Int @default(10)
+  cost       Int @default(0)
+  supplierId String?
+  supplier   Supplier? @relation(fields:[supplierId],references:[id])
+  active     Boolean @default(true)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  recipes    ProductRecipe[]
+  modifiers  ModifierRecipe[]
+  movements  InventoryTransaction[]
+  reservations InventoryReservation[]
+}
+model ProductRecipe {
+  productId    String
+  ingredientId String
+  quantity     Int
+  product      Product @relation(fields:[productId],references:[id],onDelete:Cascade)
+  ingredient   Ingredient @relation(fields:[ingredientId],references:[id])
+  @@id([productId,ingredientId])
+}
+model ModifierRecipe {
+  optionId     String
+  ingredientId String
+  quantity     Int
+  option       ModifierOption @relation(fields:[optionId],references:[id],onDelete:Cascade)
+  ingredient   Ingredient @relation(fields:[ingredientId],references:[id])
+  @@id([optionId,ingredientId])
+}
+model InventoryTransaction {
+  id           String @id @default(cuid())
+  ingredientId String
+  ingredient   Ingredient @relation(fields:[ingredientId],references:[id])
+  orderId      String?
+  order        Order? @relation(fields:[orderId],references:[id])
+  type         String
+  quantity     Int
+  balance      Int
+  note         String
+  actorId      String?
+  actor        User? @relation(fields:[actorId],references:[id])
+  createdAt    DateTime @default(now())
+  @@index([ingredientId,createdAt])
+}
+model InventoryReservation {
+  id           String @id @default(cuid())
+  orderId      String
+  order        Order @relation(fields:[orderId],references:[id])
+  ingredientId String
+  ingredient   Ingredient @relation(fields:[ingredientId],references:[id])
+  quantity     Int
+  status       String @default("RESERVED")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  @@unique([orderId,ingredientId])
+}
+model QueueCounter {
+  day      String @id
+  sequence Int @default(0)
+}
+model Order {
+  id              String @id @default(cuid())
+  reference       String @unique
+  businessDay     String
+  queueNumber     Int
+  kioskId         String?
+  kiosk           Kiosk? @relation(fields:[kioskId],references:[id])
+  idempotencyKey  String @unique
+  requestHash     String
+  accessHash      String
+  dining          String
+  source          String @default("KIOSK")
+  status          String @default("PENDING_PAYMENT")
+  paymentStatus   String @default("PENDING")
+  paymentMethod   String
+  currency        String @default("PHP")
+  subtotal        Int
+  discount        Int @default(0)
+  tax             Int @default(0)
+  total           Int
+  refunded        Int @default(0)
+  promotionCode   String?
+  taxBps          Int @default(0)
+  expiresAt       DateTime
+  paidAt          DateTime?
+  preparingAt     DateTime?
+  readyAt         DateTime?
+  completedAt     DateTime?
+  cancelledAt     DateTime?
+  cancellationReason String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  items           OrderItem[]
+  payments        Payment[]
+  refunds         Refund[]
+  history         OrderStatusHistory[]
+  reservations    InventoryReservation[]
+  movements       InventoryTransaction[]
+  redemption      PromotionRedemption?
+  receipt         Receipt?
+  @@unique([businessDay,queueNumber])
+  @@index([status,createdAt])
+  @@index([paymentStatus,paidAt])
+}
+model OrderItem {
+  id           String @id @default(cuid())
+  orderId      String
+  order        Order @relation(fields:[orderId],references:[id])
+  productId    String
+  product      Product @relation(fields:[productId],references:[id])
+  name         String
+  categoryName String @default("")
+  imageUrl     String
+  unitPrice    Int
+  quantity     Int
+  lineTotal    Int
+  stationName  String
+  instructions String @default("")
+  ready        Boolean @default(false)
+  modifiers    OrderItemModifier[]
+  createdAt    DateTime @default(now())
+}
+model OrderItemModifier {
+  id        String @id @default(cuid())
+  itemId    String
+  item      OrderItem @relation(fields:[itemId],references:[id],onDelete:Cascade)
+  optionId  String
+  option    ModifierOption @relation(fields:[optionId],references:[id])
+  name      String
+  price     Int
+}
+model OrderStatusHistory {
+  id        String @id @default(cuid())
+  orderId   String
+  order     Order @relation(fields:[orderId],references:[id])
+  from      String?
+  to        String
+  actorId   String?
+  actor     User? @relation(fields:[actorId],references:[id])
+  note      String @default("")
+  createdAt DateTime @default(now())
+}
+model Payment {
+  id         String @id @default(cuid())
+  orderId    String
+  order      Order @relation(fields:[orderId],references:[id])
+  method     String
+  status     String @default("PENDING")
+  amount     Int
+  received   Int?
+  change     Int?
+  providerId String @unique
+  cashierId  String?
+  cashier    User? @relation(fields:[cashierId],references:[id])
+  shiftId    String?
+  shift      CashierShift? @relation(fields:[shiftId],references:[id])
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  @@index([orderId,status])
+}
+model Refund {
+  id          String @id @default(cuid())
+  orderId     String
+  order       Order @relation(fields:[orderId],references:[id])
+  amount      Int
+  reason      String
+  status      String @default("COMPLETED")
+  idempotencyKey String @unique
+  providerId  String? @unique
+  shiftId     String?
+  shift       CashierShift? @relation(fields:[shiftId],references:[id])
+  actorId     String
+  actor       User @relation(fields:[actorId],references:[id])
+  createdAt   DateTime @default(now())
+}
+model Receipt {
+  id        String @id @default(cuid())
+  orderId   String @unique
+  order     Order @relation(fields:[orderId],references:[id])
+  number    String @unique
+  branding  Json
+  createdAt DateTime @default(now())
+}
+model Promotion {
+  id            String @id @default(cuid())
+  name          String
+  code          String @unique
+  type          String
+  value         Int
+  minimum       Int @default(0)
+  maxRedemptions Int @default(1000)
+  perOrderMax    Int @default(1000000)
+  productIds    String[] @default([])
+  categoryIds   String[] @default([])
+  startsAt      DateTime
+  endsAt        DateTime
+  active        Boolean @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  redemptions   PromotionRedemption[]
+}
+model PromotionRedemption {
+  id          String @id @default(cuid())
+  promotionId String
+  promotion   Promotion @relation(fields:[promotionId],references:[id])
+  orderId     String @unique
+  order       Order @relation(fields:[orderId],references:[id])
+  amount      Int
+  active      Boolean @default(true)
+  createdAt   DateTime @default(now())
+}
+model CashierShift {
+  id          String @id @default(cuid())
+  userId      String
+  user        User @relation(fields:[userId],references:[id])
+  openingCash Int
+  closingCash Int?
+  expectedCash Int?
+  difference  Int?
+  openedAt    DateTime @default(now())
+  closedAt    DateTime?
+  payments    Payment[]
+  refunds     Refund[]
+  note        String @default("")
+  @@index([userId,closedAt])
+}
+model AuditLog {
+  id        String @id @default(cuid())
+  actorId   String?
+  actor     User? @relation(fields:[actorId],references:[id])
+  action    String
+  entity    String
+  entityId  String?
+  details   Json
+  createdAt DateTime @default(now())
+  @@index([createdAt])
+}

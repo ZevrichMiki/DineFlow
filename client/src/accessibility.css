@@ -1,0 +1,755 @@
+/* Larger touch targets and readable supporting text across kiosk and staff workspaces. */
+.report-transactions > .card-heading {
+  flex-wrap: wrap;
+}
+.report-transactions > .card-heading > input {
+  flex: 1;
+  min-width: 140px;
+  max-width: 250px;
+  font-size: 11px;
+}
+.report-transactions > .card-heading > select {
+  font-size: 11px;
+  max-width: 180px;
+}
+.report-transactions > .card-heading > .button {
+  font-size: 11px;
+}
+.kiosk-sidebar nav button {
+  min-height: 48px;
+  font-size: 12px;
+  color: #666f5a;
+}
+.sidebar-label {
+  font-size: 8px;
+  color: #8a927d;
+}
+.sidebar-bottom strong {
+  font-size: 12px;
+  color: #68745b;
+}
+.sidebar-bottom p,
+.sidebar-bottom a {
+  font-size: 10px;
+  color: #818b73;
+}
+.menu-heading p,
+.menu-heading .eyebrow {
+  color: #7c856d;
+}
+.menu-search input {
+  font-size: 13px;
+}
+.section-title h2 {
+  font-size: 20px;
+}
+.section-title > span {
+  font-size: 10px;
+  color: #79856b;
+}
+.product-category {
+  font-size: 8px;
+  color: #71805d;
+}
+.product-info h3 {
+  font-size: 15px;
+  line-height: 1.4;
+  min-height: 40px;
+  color: #353e2d;
+}
+.product-info > p {
+  font-size: 11px;
+  line-height: 1.6;
+  height: 36px;
+  color: #7b846e;
+}
+.product-bottom > strong {
+  font-size: 17px;
+  color: #445537;
+}
+.add-button {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+}
+.product-tag {
+  font-size: 7px;
+  color: #936137;
+}
+.cart-heading h2 {
+  font-size: 20px;
+}
+.cart-dining span {
+  font-size: 11px;
+  color: #758363;
+}
+.cart-dining button {
+  font-size: 10px;
+  min-height: 26px;
+}
+.cart-line-name {
+  font-size: 12px;
+  color: #4f5e40;
+}
+.cart-line > div > p {
+  font-size: 10px;
+  color: #7b8969;
+}
+.cart-line-controls {
+  flex-wrap: wrap;
+}
+.cart-line-controls > .quantity button {
+  width: 34px;
+  height: 36px;
+}
+.cart-line-controls > .quantity strong {
+  min-width: 24px;
+  font-size: 11px;
+}
+.cart-line-controls > strong {
+  font-size: 12px;
+}
+.remove-button {
+  padding: 8px;
+}
+.cart-total {
+  font-size: 13px;
+  color: #778767;
+}
+.cart-total strong {
+  font-size: 25px;
+}
+.cart-tax-note,
+.secure-note {
+  font-size: 10px;
+  color: #889579;
+}
+.checkout-button {
+  font-size: 12px;
+  min-height: 50px;
+}
+.cart-empty h3 {
+  font-size: 15px;
+  color: #758167;
+}
+.cart-empty p {
+  font-size: 11px;
+  color: #929c82;
+}
+.menu-footnote {
+  font-size: 10px;
+  color: #859275;
+}
+.quantity button {
+  width: 36px;
+  height: 38px;
+}
+.quantity strong {
+  font-size: 12px;
+}
+.modifier-choice {
+  font-size: 13px;
+  min-height: 50px;
+}
+.modifier-choice strong {
+  font-size: 11px;
+  color: #8b907b;
+}
+.customize-options legend span {
+  font-size: 11px;
+  color: #84916e;
+}
+.customize-overview p {
+  color: #818d71;
+}
+.customize-bottom .button {
+  font-size: 12px;
+}
+.dining-options button {
+  min-height: 240px;
+}
+.dining-options p {
+  font-size: 12px;
+  color: #8c977d;
+}
+.kiosk-topbar .language-button {
+  min-height: 44px;
+  font-size: 11px;
+}
+.location-label {
+  font-size: 8px;
+  color: #818d72;
+}
+.hero-eyebrow {
+  font-size: 9px;
+}
+.menu-hero p {
+  font-size: 11px;
+  color: #907e66;
+}
+.menu-hero button {
+  font-size: 11px;
+  min-height: 38px;
+}
+.clear-cart {
+  font-size: 10px;
+  min-height: 34px;
+  color: #899578;
+}
+.summary-line,
+.bill-line {
+  font-size: 13px;
+}
+.summary-line small {
+  font-size: 11px;
+  color: #899677;
+}
+.payment-options small {
+  font-size: 11px;
+  color: #8b967c;
+}
+.payment-options strong {
+  font-size: 14px;
+}
+.payment-options > label {
+  min-height: 85px;
+}
+.flow-heading p {
+  color: #8b977c;
+}
+.field-label small {
+  color: #7a886a;
+}
+.coupon-form input {
+  font-size: 13px;
+}
+.info-note {
+  font-size: 12px;
+}
+.confirmation-page main > p {
+  color: #81906e;
+}
+.confirmation-note p {
+  font-size: 12px;
+  color: #92815d;
+}
+.confirmation-summary > div:not(.bill-total) {
+  font-size: 13px;
+}
+.confirmation-summary small {
+  font-size: 11px;
+  color: #7f8e6a;
+}
+.queue-ticket > small {
+  font-size: 12px;
+  color: #8c9978;
+}
+.queue-ticket > span {
+  color: #8c977c;
+}
+.back-link {
+  font-size: 12px;
+  color: #7d876e;
+}
+.staff-sidebar nav > a {
+  font-size: 12px;
+  min-height: 41px;
+  color: #6e7c5e;
+}
+.workspace-label,
+.staff-switcher > span {
+  font-size: 8px;
+  color: #8c9978;
+}
+.staff-switcher > a {
+  font-size: 11px;
+  color: #7c8e67;
+}
+.staff-profile strong {
+  font-size: 11px;
+  color: #667856;
+}
+.staff-profile small {
+  font-size: 10px;
+  color: #8c9b7c;
+}
+.breadcrumb {
+  font-size: 11px;
+  color: #7c8e68;
+}
+.connection-pill {
+  font-size: 10px;
+  color: #7a9562;
+}
+.page-heading h1 {
+  font-size: 28px;
+  color: #34442c;
+}
+.page-heading p {
+  font-size: 12px;
+  color: #869675;
+}
+.page-heading .eyebrow {
+  font-size: 8px;
+  color: #8a9b76;
+}
+.heading-actions .button {
+  font-size: 11px;
+  min-height: 42px;
+}
+.stat-card > div {
+  font-size: 11px;
+  color: #859773;
+}
+.stat-card > strong {
+  font-size: 30px;
+  color: #4b623a;
+}
+.stat-card > p {
+  font-size: 9px;
+  color: #8b9c78;
+}
+.stat-card > p.positive {
+  color: #719457;
+}
+.stat-card > p.negative {
+  color: #aa7950;
+}
+.card-heading h2 {
+  font-size: 20px;
+  color: #5b7446;
+}
+.card-heading .eyebrow {
+  font-size: 8px;
+  color: #8e9e7c;
+}
+.card-heading p {
+  font-size: 10px;
+  color: #8c9c77;
+}
+.chart-controls .tabs button {
+  font-size: 10px;
+  color: #8a9b76;
+}
+.date-range input {
+  font-size: 10px;
+  color: #7a8e63;
+  max-width: 120px;
+}
+.chart-footer > span {
+  font-size: 9px;
+  color: #8b9d75;
+}
+.chart-footer small {
+  font-size: 9px;
+  color: #8b9d75;
+}
+.bestseller-list strong {
+  font-size: 12px;
+  color: #758d5e;
+}
+.bestseller-list small {
+  font-size: 10px;
+  color: #8da276;
+}
+.bestseller-list b {
+  font-size: 11px;
+  color: #758d5c;
+}
+.bestseller-list > div {
+  padding: 16px 0;
+}
+.card-link {
+  font-size: 11px;
+  color: #aa8054;
+}
+.stock-watch-line strong {
+  font-size: 12px;
+  color: #788f5f;
+}
+.stock-watch-line small {
+  font-size: 10px;
+  color: #8f9f7a;
+}
+.stock-low {
+  font-size: 12px;
+  color: #aa8253;
+}
+.stock-healthy strong {
+  font-size: 13px;
+  color: #7e9569;
+}
+.stock-healthy p {
+  font-size: 11px;
+  color: #95a57e;
+}
+th,
+.sort-button {
+  font-size: 10px;
+  color: #849b6c;
+}
+td,
+.dashboard-bottom table td {
+  font-size: 12px;
+  color: #758b60;
+}
+.table-small {
+  font-size: 10px;
+  color: #91a47b;
+}
+.dashboard-bottom .badge,
+.badge {
+  font-size: 9px;
+}
+.table-action {
+  font-size: 11px;
+  min-height: 35px;
+}
+.order-ref {
+  font-size: 15px;
+}
+.order-ref small {
+  font-size: 10px;
+  color: #91a679;
+}
+.table-toolbar .tabs button {
+  font-size: 11px;
+  color: #8b9b79;
+  min-height: 40px;
+}
+.table-toolbar .tabs button.active {
+  color: var(--primary);
+}
+.compact-search input {
+  font-size: 11px;
+  padding: 11px 0;
+}
+.compact-search {
+  width: 220px;
+}
+.compact-search input::placeholder {
+  color: #9aa98a;
+}
+.pagination {
+  font-size: 11px;
+  color: #8d9f78;
+}
+.pagination button {
+  font-size: 10px;
+  min-height: 33px;
+}
+.product-cell strong {
+  font-size: 12px;
+}
+.product-cell small {
+  font-size: 10px;
+  color: #93a67d;
+}
+.row-actions .icon-button {
+  width: 34px;
+  height: 34px;
+  color: #8c9f74;
+}
+.table-toolbar > h2 {
+  font-size: 17px;
+}
+.toolbar-filters select {
+  font-size: 11px;
+  color: #859a6d;
+}
+.record-form-grid select[multiple] {
+  font-size: 12px;
+}
+.recipe-grid h3 {
+  font-size: 16px;
+  color: #68834e;
+}
+.recipe-grid p,
+.recipe-grid b {
+  font-size: 11px;
+  color: #8a9e73;
+}
+.recipe-grid .text-button {
+  font-size: 11px;
+}
+.settings-form .muted {
+  font-size: 12px;
+}
+.module-tabs button {
+  font-size: 12px;
+  min-height: 40px;
+}
+.queue-intro .eyebrow {
+  color: #8f9d7b;
+}
+.queue-intro h1 {
+  color: #5b7446;
+}
+.queue-intro p {
+  color: #8a9d73;
+}
+.queue-page > main h2 {
+  color: #7c9365;
+}
+.queue-page > main h2 + p,
+.queue-empty {
+  color: #8b9f72;
+}
+.queue-page time {
+  color: #738a5c;
+}
+.queue-page > footer {
+  color: #859973;
+}
+.kitchen-items strong {
+  font-size: 14px;
+  color: #69844f;
+}
+.kitchen-items p {
+  font-size: 12px;
+  color: #91a578;
+}
+.kitchen-items small {
+  font-size: 10px;
+  color: #91a578;
+}
+.kitchen-card-info {
+  font-size: 11px;
+  color: #8a9f71;
+}
+.kitchen-card-info small {
+  font-size: 9px;
+  color: #8a9f71;
+}
+.kitchen-card > header p {
+  font-size: 11px;
+  color: #8a9f71;
+}
+.kitchen-card > footer .button {
+  font-size: 12px;
+  min-height: 50px;
+}
+.order-detail-items strong {
+  font-size: 14px;
+}
+.order-detail-items p {
+  font-size: 12px;
+  color: #8b9d74;
+}
+.order-totals > span {
+  font-size: 12px;
+  color: #8a9f71;
+}
+.order-detail-actions .button {
+  font-size: 12px;
+  min-height: 44px;
+}
+.action-panel > p {
+  font-size: 12px;
+  color: #8a9c74;
+}
+.order-history {
+  font-size: 12px;
+}
+.login-form > p {
+  color: #8b9e73;
+}
+.login-form > small {
+  color: #8c9c78;
+}
+.login-form > .secure-note {
+  font-size: 11px;
+}
+.field-label {
+  font-size: 12px;
+}
+.field-label input,
+.field-label select,
+.field-label textarea {
+  font-size: 13px;
+}
+.form-error {
+  font-size: 13px;
+}
+.form-wide small {
+  font-size: 11px;
+}
+.report-summary {
+  font-size: 12px;
+  color: #869a71;
+}
+.chart-legend > span {
+  font-size: 11px;
+  color: #8c9f77;
+}
+@media (max-width: 760px) {
+  .product-info h3 {
+    font-size: 13px;
+    min-height: 37px;
+  }
+  .product-info > p {
+    font-size: 10px;
+    height: 34px;
+  }
+  .product-bottom > strong {
+    font-size: 15px;
+  }
+  .add-button {
+    width: 44px;
+    height: 44px;
+  }
+  .product-tag {
+    font-size: 6px;
+  }
+  .menu-hero > div {
+    max-width: 57%;
+  }
+  .menu-hero h2 {
+    font-size: 23px;
+    line-height: 1.2;
+  }
+  .menu-hero > img {
+    width: 46%;
+  }
+  .menu-hero p {
+    font-size: 9px;
+    max-width: 150px;
+  }
+  .menu-hero button {
+    font-size: 10px;
+  }
+  .hero-eyebrow {
+    font-size: 7px;
+  }
+  .menu-heading .eyebrow {
+    font-size: 7px;
+  }
+  .section-title h2 {
+    font-size: 16px;
+  }
+  .section-title > span {
+    font-size: 8px;
+  }
+  .kiosk-topbar .language-button {
+    font-size: 10px;
+  }
+  .menu-search input {
+    font-size: 12px;
+  }
+  .mobile-categories > button {
+    font-size: 11px;
+    min-height: 44px;
+  }
+  .mobile-cart-button {
+    font-size: 13px;
+  }
+  .page-heading h1 {
+    font-size: 25px;
+  }
+  .stat-card > div {
+    font-size: 10px;
+  }
+  .stat-card > strong {
+    font-size: 25px;
+  }
+  .stat-card > p {
+    font-size: 8px;
+  }
+  .card-heading h2 {
+    font-size: 17px;
+  }
+  .chart-controls .tabs button {
+    font-size: 10px;
+  }
+  .chart-footer > span {
+    font-size: 8px;
+  }
+  .compact-search {
+    width: 170px;
+  }
+  .table-toolbar .tabs button {
+    font-size: 10px;
+  }
+  .customize-options legend span {
+    font-size: 10px;
+  }
+  .customize-bottom .button {
+    font-size: 11px;
+  }
+  .modifier-choice {
+    font-size: 12px;
+  }
+  .payment-options small {
+    font-size: 10px;
+  }
+  .confirmation-summary > div:not(.bill-total) {
+    font-size: 12px;
+  }
+  .confirmation-summary small {
+    font-size: 10px;
+  }
+  .back-link {
+    font-size: 11px;
+  }
+  .welcome-footer > p {
+    font-size: 10px;
+  }
+  .welcome-benefits > span {
+    font-size: 10px;
+  }
+  .staff-topbar .breadcrumb {
+    font-size: 10px;
+  }
+  .staff-topbar .connection-pill {
+    font-size: 8px;
+  }
+  .settings-form .muted {
+    font-size: 11px;
+  }
+  .queue-intro .eyebrow {
+    font-size: 7px;
+  }
+  .queue-page time {
+    font-size: 12px;
+  }
+  .queue-page > footer {
+    font-size: 10px;
+  }
+}
+@media (min-width: 1600px) {
+  .queue-number {
+    font-size: 80px;
+    min-width: 180px;
+    min-height: 135px;
+  }
+  .queue-number.ready-number {
+    font-size: 100px;
+    min-width: 220px;
+    min-height: 170px;
+  }
+  .queue-page > main h2 {
+    font-size: 35px;
+  }
+  .queue-page > main h2 + p {
+    font-size: 17px;
+  }
+  .queue-intro h1 {
+    font-size: 55px;
+  }
+  .queue-intro p {
+    font-size: 17px;
+  }
+  .queue-page time {
+    font-size: 26px;
+  }
+  .queue-page > footer {
+    font-size: 15px;
+  }
+  .product-info h3 {
+    font-size: 16px;
+  }
+  .product-info > p {
+    font-size: 12px;
+    height: 40px;
+  }
+}

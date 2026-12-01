@@ -1,0 +1,23 @@
+# Dependencies and generated builds (at any directory depth)
+node_modules/
+dist/
+
+# Private environment files; only safe configuration templates are committed
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local database, generated deliverables, uploads and test artifacts
+work/
+outputs/
+uploads/
+test-results/
+playwright-report/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
