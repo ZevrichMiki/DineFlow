@@ -11,7 +11,7 @@ The API prefix is `/api`. Successful responses contain `{ "data": ... }`; pagina
 | `POST /auth/refresh`  | Refresh cookie; rotates opaque token and issues a 15-minute access JWT                              |
 | `POST /auth/logout`   | Session CSRF header; deletes current server session and clears cookies                              |
 | `POST /auth/password` | Current password and new password (12–128 chars); invalidates all user sessions                     |
-| `GET /health`         | Database connectivity and explicit payment mode                                                     |
+| `GET /health`         | Database connectivity, database provider (`supabase` when hosted), and explicit payment mode        |
 
 Every browser mutation must have `Origin` equal to `APP_ORIGIN`. Protected mutations additionally need `X-CSRF-Token` from login/me and the session cookies. The frontend supplies these automatically. API prices, roles, paid statuses and stock balances supplied outside the documented schemas are rejected or ignored as untrusted; they never become the financial source of truth.
 

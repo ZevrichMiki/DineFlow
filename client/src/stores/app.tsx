@@ -56,7 +56,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     if (settings) document.documentElement.style.setProperty('--primary', settings.primaryColor);
   }, [settings]);
   useEffect(() => {
-    const socket = io({ withCredentials: true, reconnection: true });
+    const socket = io({ withCredentials: true, reconnection: true, transports: ['websocket'] });
     socket.on('connect', () => {
       setConnected(true);
       void queryClient.invalidateQueries();

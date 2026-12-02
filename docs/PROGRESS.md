@@ -15,6 +15,22 @@
 
 ## Significant defaults
 
-Local application as explicitly requested; no cloud publication. Philippine Peso, Asia/Manila business-day boundaries, integer centavos. Cash awaits cashier verification; electronic payments use an explicit server-controlled sandbox. Recipes reserve at checkout and consume exactly once when preparation starts. Unpaid orders expire after 15 minutes. Never restore consumed stock automatically. Production payment providers and physical printer bridges require external integration.
+Local development uses PostgreSQL on loopback. Vercel production and preview now use separate free Supabase databases in Singapore. Philippine Peso, Asia/Manila business-day boundaries, integer centavos. Cash awaits cashier verification; preview electronic payments use an explicit server-controlled sandbox and production electronic payments are disabled. Recipes reserve at checkout and consume exactly once when preparation starts. Unpaid orders expire after 15 minutes. Never restore consumed stock automatically. Production payment providers and physical printer bridges require external integration.
 
-Final local verification on 1 December 2026: 24 automated unit/integration tests, four browser tests, TypeScript checks, ESLint and the production client/server build passed. Three committed migrations are applied. npm audit reported zero advisories. See VERIFICATION.md for evidence and limits.
+Supabase compatibility verification on 1 December 2026: 32 automated unit/integration tests, TypeScript checks, ESLint and the production client/server build passed. Both hosted databases received all four SQL migrations, and all 32 application tables were copied and checksummed. Deployed preview checkout, cancellation, staff sessions and WebSocket checks passed; production sign-in and read checks passed without creating production orders. Public production health was rechecked on 2 December 2026. Four browser tests passed in the previous verification. The cloud dependency audit reported zero advisories. See VERIFICATION.md for evidence and limits, and VERCEL.md for hosting configuration.
+
+- [x] Provision separate free Supabase production/preview resources in Singapore.
+- [x] Configure transaction/session pooler support and server-only table permissions.
+- [x] Prepare data-copy checksums and encrypted-backup tooling.
+- [x] Complete the approved data migration and switch Vercel environment variables.
+- [x] Redeploy and verify the application against Supabase.
+
+## Product catalog update ? 2 December 2026
+
+- [x] Expand the baseline menu from 33 to 54 products, with six per category.
+- [x] Generate and review 54 individual product photographs, including exact combo and sharing-meal contents.
+- [x] Bundle 320px, 640px and 960px WebP variants with responsive image loading.
+- [x] Correct starter product/modifier recipes and add 25 missing ingredients without resetting existing stock, staff prices or order snapshots.
+- [x] Verify release idempotency and new combo reservations; 36 unit/integration tests passed.
+- [x] Pass five Chrome workflows, including all product images and a mobile drink combo.
+- [x] Apply the ws security patch; npm audit reports zero vulnerabilities.

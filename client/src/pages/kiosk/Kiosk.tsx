@@ -158,6 +158,7 @@ export function Welcome() {
         <section className="welcome-visual" aria-label="Our signature cheeseburger">
           <div className="welcome-orbit" />
           <FoodImage
+            priority
             src={welcomeHero?.imageUrl ?? '/assets/burger.jpg'}
             alt={welcomeHero?.name ?? 'Freshly prepared restaurant favorite'}
           />
@@ -580,9 +581,13 @@ export function Kiosk() {
           </aside>
         </div>
       </div>
-      <Link className="mobile-cart-button button" to="/kiosk/cart">
+      <Link
+        className="mobile-cart-button button"
+        to="/kiosk/cart"
+        aria-label={`${t.checkout}: ${count} ${count === 1 ? 'item' : 'items'}`}
+      >
         <ShoppingBag size={20} />
-        {count} items
+        {count} {count === 1 ? 'item' : 'items'}
         <span>
           <Price value={total} />
         </span>

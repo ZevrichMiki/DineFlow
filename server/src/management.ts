@@ -9,7 +9,7 @@ import { db, transaction, audit } from './db.js';
 import { requirePermission } from './auth.js';
 import { assert } from './errors.js';
 import { publish } from './realtime.js';
-import { config } from './config.js';
+import { config, isVercel } from './config.js';
 import { centavos, roleNames } from '../../shared/domain.js';
 import { webhook } from './orders.js';
 const text = z.string().trim().min(1).max(200);
@@ -647,6 +647,11 @@ management.post(
   upload.single('image'),
   async (req, res) => {
     assert(req.file, 'Select an image.');
+    assert(
+      !isVercel,
+      'Persistent image uploads need external object storage on Vercel. Use an HTTPS product image URL until storage is connected.',
+      503,
+    );
     assert(
       ['image/jpeg', 'image/png', 'image/webp'].includes(req.file.mimetype),
       'Use JPEG, PNG, or WebP.',

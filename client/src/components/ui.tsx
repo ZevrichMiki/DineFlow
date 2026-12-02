@@ -29,20 +29,30 @@ export function FoodImage({
   src,
   alt,
   className = '',
+  priority = false,
 }: {
   src: string;
   alt: string;
   className?: string;
+  priority?: boolean;
 }) {
+  const responsive = /^\/assets\/products\/[a-z0-9-]+\.webp$/.test(src);
+  const base = src.replace(/\.webp$/, '');
   return (
     <img
-      className={className}
+      className={`food-image ${className}`}
       src={src}
+      srcSet={responsive ? `${base}-320.webp 320w, ${base}-640.webp 640w, ${src} 960w` : undefined}
+      sizes={responsive ? '(max-width: 600px) 48vw, (max-width: 1100px) 33vw, 320px' : undefined}
       alt={alt}
-      loading="lazy"
+      loading={priority ? 'eager' : 'lazy'}
+      decoding="async"
+      fetchPriority={priority ? 'high' : 'auto'}
       onError={(e) => {
-        e.currentTarget.onerror = null;
-        e.currentTarget.src = '/assets/fallback.svg';
+        const image = e.currentTarget;
+        image.removeAttribute('srcset');
+        image.removeAttribute('sizes');
+        if (!image.src.endsWith('/assets/fallback.svg')) image.src = '/assets/fallback.svg';
       }}
     />
   );

@@ -97,18 +97,21 @@ docs/               Architecture, schema/ERD, API, workflow diagrams and verific
 
 Copy `.env.example` or run `npm run setup:local`. Never commit `.env`.
 
-| Variable                 | Purpose                                                         |
-| ------------------------ | --------------------------------------------------------------- |
-| `DATABASE_URL`           | PostgreSQL connection; defaults to local port 54329 after setup |
-| `JWT_SECRET`             | Independently generated secret, at least 48 characters          |
-| `PAYMENT_WEBHOOK_SECRET` | Separate HMAC secret, at least 48 characters                    |
-| `APP_ORIGIN`             | Exact browser origin, including protocol/port                   |
-| `BUSINESS_TIMEZONE`      | Business day and queue numbering, default `Asia/Manila`         |
-| `PORT`                   | API port, default 4000                                          |
-| `PAYMENT_MODE`           | `sandbox` or `disabled`; there is no simulated “live” mode      |
-| `SEED_PASSWORD`          | Initial staff password, minimum 12 characters                   |
-| `SEED_DEMO_DATA`         | `true` adds 78 historical and eight live demo orders            |
-| `NODE_ENV`               | `development`, `test`, or `production`                          |
+| Variable                 | Purpose                                                                     |
+| ------------------------ | --------------------------------------------------------------------------- |
+| `DATABASE_URL`           | PostgreSQL connection; defaults to local port 54329 after setup             |
+| `DIRECT_URL`             | Supabase session pooler on port 5432 for migrations; optional locally       |
+| `DATABASE_PROVIDER`      | `supabase` when hosted, `postgresql` for local development                  |
+| `DATABASE_POOL_MAX`      | Maximum driver connections per process; hosted value `2`, local default `5` |
+| `JWT_SECRET`             | Independently generated secret, at least 48 characters                      |
+| `PAYMENT_WEBHOOK_SECRET` | Separate HMAC secret, at least 48 characters                                |
+| `APP_ORIGIN`             | Exact browser origin, including protocol/port                               |
+| `BUSINESS_TIMEZONE`      | Business day and queue numbering, default `Asia/Manila`                     |
+| `PORT`                   | API port, default 4000                                                      |
+| `PAYMENT_MODE`           | `sandbox` or `disabled`; there is no simulated “live” mode                  |
+| `SEED_PASSWORD`          | Initial staff password, minimum 12 characters                               |
+| `SEED_DEMO_DATA`         | `true` adds 78 historical and eight live demo orders                        |
+| `NODE_ENV`               | `development`, `test`, or `production`                                      |
 
 Restaurant settings control name, tagline, logo URL, accent color, currency, address/contact, configured tax rate, receipt width, prep thresholds, reservation lifetime and kiosk inactivity. Tax is off by default. Enabling it requires an explicit verified-business-configuration acknowledgement. Currency changes are allowed before the first order to prevent mixed-currency reporting. No regulated discount or jurisdiction-specific fiscal compliance is assumed.
 
@@ -124,7 +127,7 @@ npm run db:seed
 
 `db:migrate` applies committed migrations without resetting data. For a future schema change, generate and review a new migration rather than editing an applied one. The SQL migrations include nonnegative stock checks, reservation bounds, monetary invariants, lifecycle constraints, unique day/queue and checkout/provider identifiers, and one-open-shift constraints.
 
-The seed provides 33 menu products, nine categories, 27 ingredients, four staff roles, supplier/station data, recipes, modifier recipes, promotions, and optional history. Historical opening inventory is the baseline **after** the seeded historical sales; live demonstration orders use the normal reservation/payment/preparation services. Repeated seeding preserves operational data. Production seeding refuses the documented default password and demonstration sales.
+The seed provides 54 menu products, nine categories, 52 ingredients, four staff roles, supplier/station data, recipes, modifier recipes, promotions, and optional history. Historical opening inventory is the baseline **after** the seeded historical sales; live demonstration orders use the normal reservation/payment/preparation services. Each product has its own generated photograph and responsive WebP variants. The catalog release upgrades the original starter recipes, adds 21 products, and preserves staff prices, existing stock, custom recipes and order snapshots. Repeated seeding and deployments preserve operational data. Production seeding refuses the documented default password and demonstration sales.
 
 See [database schema and generated ERD](docs/SCHEMA.md), [architecture and workflow diagrams](docs/ARCHITECTURE.md), and [API contract](docs/API.md).
 
@@ -153,6 +156,8 @@ npm start
 ```
 
 Set `NODE_ENV=production` in the deployment environment. Serve HTTPS through a reverse proxy to the loopback API, forward `/socket.io/` with WebSocket support, and use the same public origin for the client/API. Express serves the built frontend and its SPA routes in production. Persist and back up PostgreSQL and the `uploads/` directory. Run one expiry worker per application process; its transactional lock makes concurrent expiry attempts idempotent. Multiple application instances need a shared Socket.IO adapter for cross-instance broadcasting; this repository runs as one application instance. Configure health monitoring using `/api/health`.
+
+For Vercel with Supabase PostgreSQL, deploy the repository root using `vercel.json` and the serverless entry in `api/index.ts`. See [Supabase/Vercel setup and runtime limits](docs/VERCEL.md) for the separate hosted production/preview databases, transaction/session poolers, environment variables, deployment commands, and upload/real-time behavior. Staff authentication and permissions remain in the Express API. The database access migration prevents Supabase browser roles from reading restaurant tables directly.
 
 ## Application routes
 

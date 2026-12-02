@@ -1,13 +1,13 @@
 import { Server } from 'socket.io';
 import type { Server as HttpServer } from 'node:http';
-import { config } from './config.js';
+import { trustedOrigins } from './config.js';
 import { resolveActor } from './auth.js';
 let io: Server | undefined;
 export function attachSockets(server: HttpServer) {
   io = new Server(server, {
-    cors: { origin: config.APP_ORIGIN, credentials: true },
+    cors: { origin: [...trustedOrigins], credentials: true },
     allowRequest: (req, done) =>
-      done(null, !req.headers.origin || req.headers.origin === config.APP_ORIGIN),
+      done(null, !req.headers.origin || trustedOrigins.has(req.headers.origin)),
   });
   io.on('connection', async (socket) => {
     const cookies = Object.fromEntries(

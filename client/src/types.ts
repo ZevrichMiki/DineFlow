@@ -33,6 +33,7 @@ export type CartItem = {
   instructions: string;
 };
 export type Settings = {
+  imageUploadsAvailable?: boolean;
   name: string;
   tagline: string;
   address: string;

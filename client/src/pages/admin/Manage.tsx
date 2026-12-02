@@ -677,7 +677,8 @@ function RecordForm({
 }
 function ImageField({ value, onChange }: { value: string; onChange: (v: string) => void }) {
   const [busy, setBusy] = useState(false);
-  const { toast } = useApp();
+  const { toast, settings } = useApp();
+  const uploadAvailable = settings?.imageUploadsAvailable !== false;
   return (
     <div className="image-field">
       <FoodImage src={value} alt="Image preview" />
@@ -694,7 +695,7 @@ function ImageField({ value, onChange }: { value: string; onChange: (v: string) 
           <input
             type="file"
             accept="image/jpeg,image/png,image/webp"
-            disabled={busy}
+            disabled={busy || !uploadAvailable}
             onChange={async (e) => {
               if (!e.target.files?.[0]) return;
               setBusy(true);
@@ -711,7 +712,11 @@ function ImageField({ value, onChange }: { value: string; onChange: (v: string) 
             }}
           />
         </label>
-        <small>JPEG, PNG, WebP · up to 5 MB</small>
+        <small>
+          {uploadAvailable
+            ? 'JPEG, PNG, WebP · up to 5 MB'
+            : 'Use an HTTPS image URL. Persistent upload storage is not connected on Vercel.'}
+        </small>
       </div>
     </div>
   );

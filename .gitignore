@@ -1,6 +1,7 @@
 # Dependencies and generated builds (at any directory depth)
 node_modules/
 dist/
+.vercel/
 
 # Private environment files; only safe configuration templates are committed
 .env

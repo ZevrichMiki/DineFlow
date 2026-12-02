@@ -178,3 +178,54 @@ test('Cashier and kitchen accounts cannot enter administrator pages', async ({ b
     }
   }
 });
+
+test('All 54 product photos load and a new drink combo works on mobile', async ({
+  page,
+  request,
+}) => {
+  const catalogResponse = await request.get('/api/products');
+  expect(catalogResponse.ok()).toBe(true);
+  const catalog = (await catalogResponse.json()).data.filter((p: { imageUrl: string }) =>
+    p.imageUrl.startsWith('/assets/products/'),
+  ) as { id: string; name: string; imageUrl: string }[];
+  expect(catalog).toHaveLength(54);
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Start my order' }).click();
+  await page.getByRole('button', { name: /Dine in Make yourself/ }).click();
+  for (const product of catalog) {
+    const image = page
+      .locator('.product-image-button img')
+      .filter({ visible: true })
+      .and(page.getByRole('img', { name: product.name, exact: true }));
+    await image.scrollIntoViewIfNeeded();
+    await expect(image).toHaveAttribute('srcset', /320\.webp 320w/);
+    await expect
+      .poll(() =>
+        image.evaluate(
+          (element: HTMLImageElement) =>
+            element.complete &&
+            element.naturalWidth > 0 &&
+            element.currentSrc.includes('/assets/products/'),
+        ),
+      )
+      .toBe(true);
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.getByPlaceholder('What are you craving?').fill('Nuggets & Fries Combo');
+  await page.getByRole('button', { name: 'Add Nuggets & Fries Combo', exact: true }).click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toContainText('Six nuggets');
+  await dialog.getByRole('radio', { name: /Mango Cooler/ }).check();
+  await expect(dialog.getByRole('button', { name: /Add to order/ })).toContainText('249.00');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(
+    true,
+  );
+  await page.screenshot({ path: 'outputs/screenshots/new-combo-mobile.png', fullPage: true });
+  await dialog.getByRole('button', { name: /Add to order/ }).click();
+  await page.getByRole('link', { name: 'Review order' }).click();
+  await expect(page.locator('main')).toContainText('Nuggets & Fries Combo');
+  await expect(page.locator('main')).toContainText('Mango Cooler');
+  await page.getByRole('link', { name: 'Continue to checkout' }).click();
+  await expect(page.getByRole('button', { name: 'Place my order', exact: true })).toBeEnabled();
+  await expect(page.locator('main')).toContainText('249.00');
+});

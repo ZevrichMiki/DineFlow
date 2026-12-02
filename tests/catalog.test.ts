@@ -1,0 +1,81 @@
+﻿import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import sharp from 'sharp';
+import {
+  catalogProducts,
+  categoryNames,
+  ingredientDefinitions,
+  modifierDefinitions,
+  catalogImage,
+} from '../server/prisma/catalog-data.js';
+
+test('Expanded menu has six distinct products per category and valid inventory recipes', () => {
+  assert.equal(catalogProducts.length, 54);
+  assert.equal(new Set(catalogProducts.map((p) => p.slug)).size, 54);
+  assert.equal(new Set(catalogProducts.map((p) => p.name)).size, 54);
+  for (const [index] of categoryNames.entries())
+    assert.equal(catalogProducts.filter((p) => p.category === index).length, 6);
+  const keys = new Set(ingredientDefinitions.map((i) => i.key));
+  for (const product of catalogProducts) {
+    assert(Number.isSafeInteger(product.price) && product.price > 0);
+    assert(Object.keys(product.recipe).length > 0);
+    for (const [key, quantity] of Object.entries(product.recipe)) {
+      assert(
+        keys.has(key as (typeof ingredientDefinitions)[number]['key']),
+        `${product.name}: unknown ingredient ${key}`,
+      );
+      assert(Number.isSafeInteger(quantity) && quantity > 0);
+    }
+    if (product.category === 7) {
+      assert(product.groups.includes(1), `${product.name} needs a drink choice`);
+      assert(
+        !product.recipe.tea && !product.recipe.mango && !product.recipe.calamansi,
+        'Drink ingredients must come from the selected option once.',
+      );
+    }
+    for (const group of product.groups) assert(modifierDefinitions[group]);
+  }
+  const sandwich = catalogProducts.find((p) => p.slug === 'chicken-fillet-sandwich')!;
+  assert.equal(sandwich.recipe.fillet, 1);
+  assert.equal(sandwich.recipe.beef, undefined);
+  const double = catalogProducts.find((p) => p.slug === 'double-burger-feast')!;
+  assert.equal(double.recipe.bun, 1);
+  assert.equal(double.recipe.beef, 2);
+  const chickenPasta = catalogProducts.find((p) => p.slug === 'chicken-spaghetti-combo')!;
+  assert.equal(chickenPasta.recipe.rice, undefined);
+  assert.equal(chickenPasta.recipe.fries, undefined);
+  assert.equal(catalogProducts.find((p) => p.slug === 'family-chicken-bundle')!.recipe.chicken, 6);
+});
+
+test('Every menu item has its own photograph and three valid responsive WebP files', async () => {
+  const prompts = JSON.parse(await readFile('docs/assets/product-image-prompts.json', 'utf8'));
+  const manifest = JSON.parse(await readFile('docs/assets/product-image-manifest.json', 'utf8'));
+  assert.equal(prompts.products.length, 54);
+  assert.equal(manifest.products.length, 54);
+  const originals = new Set<string>();
+  for (const product of catalogProducts) {
+    const entry = manifest.products.find((image: { slug: string }) => image.slug === product.slug);
+    assert(entry, product.name);
+    assert(
+      prompts.products.some(
+        (image: { slug: string; name: string }) =>
+          image.slug === product.slug && image.name === product.name,
+      ),
+    );
+    originals.add(entry.originalSha256);
+    assert.equal(entry.variants.length, 3);
+    assert.equal(entry.variants[2].url, catalogImage(product.slug));
+    for (const variant of entry.variants) {
+      const buffer = await readFile(`client/public${variant.url}`);
+      assert.equal(createHash('sha256').update(buffer).digest('hex'), variant.sha256);
+      const metadata = await sharp(buffer).metadata();
+      assert.equal(metadata.format, 'webp');
+      assert.equal(metadata.width, variant.width);
+      assert.equal(metadata.height, Math.round((variant.width * 2) / 3));
+      assert(buffer.length < 160000, `${variant.url} should stay light enough for the menu`);
+    }
+  }
+  assert.equal(originals.size, 54, 'Product photos must be unique.');
+});

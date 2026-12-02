@@ -714,3 +714,146 @@ test('Management sorting and inventory reporting use database values and reject 
     400,
   );
 });
+
+test('Restaurant tables enforce row security while the server owner retains authorized access', async () => {
+  const tables = await db.$queryRaw<Array<{ tablename: string; rowsecurity: boolean }>>`
+    SELECT tablename, rowsecurity FROM pg_tables
+    WHERE schemaname = 'public' AND tablename <> '_prisma_migrations'
+  `;
+  assert.equal(tables.length, 32);
+  assert(
+    tables.every((table) => table.rowsecurity),
+    'Every restaurant table must enable RLS.',
+  );
+  assert((await db.user.count()) > 0, 'The server database role must retain access.');
+  assert.equal((await send('ADMIN', 'get', '/api/orders')).status, 200);
+});
+
+test('Catalog release adopts starter products once and preserves prices, stock, custom recipes and order history', async () => {
+  const { synchronizeCatalog } = await import('../server/prisma/catalog.js');
+  const { catalogProducts, ingredientDefinitions, legacyRecipe } =
+    await import('../server/prisma/catalog-data.js');
+  const burgers = await db.category.create({ data: { name: 'Burgers' } });
+  const ids = new Map<string, string>();
+  for (const definition of ingredientDefinitions.slice(0, 5)) {
+    const row = await db.ingredient.create({
+      data: {
+        name: definition.name,
+        sku: definition.sku,
+        category: 'Fresh',
+        unit: definition.unit,
+        stock: 731,
+        reserved: 2,
+        cost: 777,
+        minimum: 23,
+      },
+    });
+    ids.set(definition.key, row.id);
+  }
+  const classic = await db.product.create({
+    data: {
+      name: 'Classic Cheeseburger',
+      description: 'Original starter burger',
+      categoryId: burgers.id,
+      price: 13700,
+      available: false,
+      imageUrl: '/assets/burger.jpg',
+      recipes: {
+        create: Object.entries(legacyRecipe(0, 0, 'Classic Cheeseburger')).map(
+          ([key, quantity]) => ({ ingredientId: ids.get(key)!, quantity }),
+        ),
+      },
+      images: { create: { url: '/assets/burger.jpg', alt: 'Old starter image' } },
+    },
+  });
+  const customRecipeProduct = await db.product.create({
+    data: {
+      name: 'Chicken Fillet Sandwich',
+      description: 'Staff custom recipe',
+      categoryId: burgers.id,
+      price: 17100,
+      imageUrl: '/assets/burger.jpg',
+      recipes: { create: { ingredientId: ingredient.id, quantity: 2 } },
+    },
+  });
+  const history = await db.orderItem.findMany({ orderBy: { id: 'asc' } });
+  const stock = await db.ingredient.findUniqueOrThrow({ where: { id: ids.get('bun') } });
+  const users = await db.user.count();
+  const result = await synchronizeCatalog(db);
+  assert.equal(result.applied, true);
+  assert.equal(result.created, 52);
+  assert.equal(result.updated, 2);
+  const upgraded = await db.product.findUniqueOrThrow({
+    where: { id: classic.id },
+    include: { recipes: { include: { ingredient: true } } },
+  });
+  assert.equal(upgraded.price, 13700);
+  assert.equal(upgraded.available, false);
+  assert.equal(upgraded.imageUrl, '/assets/products/classic-cheeseburger.webp');
+  assert.equal(upgraded.recipes.find((row) => row.ingredient.name === 'Tomato')?.quantity, 30);
+  assert.deepEqual(await db.ingredient.findUniqueOrThrow({ where: { id: stock.id } }), stock);
+  assert.deepEqual(await db.orderItem.findMany({ orderBy: { id: 'asc' } }), history);
+  assert.equal(await db.user.count(), users);
+  const custom = await db.product.findUniqueOrThrow({
+    where: { id: customRecipeProduct.id },
+    include: { recipes: true },
+  });
+  assert.equal(custom.description, 'Staff custom recipe');
+  assert.equal(custom.price, 17100);
+  assert.deepEqual(
+    custom.recipes.map((row) => [row.ingredientId, row.quantity]),
+    [[ingredient.id, 2]],
+  );
+  assert.equal(
+    await db.product.count({ where: { name: { in: catalogProducts.map((p) => p.name) } } }),
+    54,
+  );
+  await db.product.update({
+    where: { id: classic.id },
+    data: { price: 14100, imageUrl: '/assets/fallback.svg' },
+  });
+  assert.equal((await synchronizeCatalog(db)).applied, false);
+  const edited = await db.product.findUniqueOrThrow({ where: { id: classic.id } });
+  assert.equal(edited.price, 14100);
+  assert.equal(edited.imageUrl, '/assets/fallback.svg');
+  assert.equal(await db.auditLog.count({ where: { action: 'CATALOG_RELEASE' } }), 1);
+});
+
+test('New combo checkout reserves six nuggets, fries and exactly the selected drink', async () => {
+  const combo = await db.product.findFirstOrThrow({
+    where: { name: 'Nuggets & Fries Combo' },
+    include: { modifierGroups: { include: { group: { include: { options: true } } } } },
+  });
+  const mango = combo.modifierGroups
+    .flatMap((row) => row.group.options)
+    .find((option) => option.name === 'Mango Cooler')!;
+  const payload = body(combo.id, {
+    items: [{ productId: combo.id, quantity: 1, modifierIds: [mango.id], instructions: '' }],
+  });
+  const response = await request(server).post('/api/orders').set('Origin', origin).send(payload);
+  assert.equal(response.status, 201, JSON.stringify(response.body));
+  assert.equal(response.body.data.total, combo.price + 3000);
+  const reservations = await db.inventoryReservation.findMany({
+    where: { orderId: response.body.data.id },
+    include: { ingredient: true },
+  });
+  const quantities = Object.fromEntries(
+    reservations.map((row) => [row.ingredient.name, row.quantity]),
+  );
+  assert.equal(quantities.Nugget, 6);
+  assert.equal(quantities['French Fries'], 120);
+  assert.equal(quantities['Mango Puree'], 30);
+  assert.equal(quantities['Food Grade Ice'], 150);
+  assert.equal(quantities['Tea Concentrate'], undefined);
+  assert.equal(quantities['Burger Bun'], undefined);
+  const cancelled = await send('ADMIN', 'post', `/api/orders/${response.body.data.id}/status`, {
+    status: 'CANCELLED',
+    reason: 'Catalog integration verification',
+  });
+  assert.equal(cancelled.status, 200, JSON.stringify(cancelled.body));
+  assert(
+    (await db.inventoryReservation.findMany({ where: { orderId: response.body.data.id } })).every(
+      (row) => row.status === 'RELEASED',
+    ),
+  );
+});

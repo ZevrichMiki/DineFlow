@@ -1,21 +1,22 @@
 # Verification report
 
-Verified locally on **1 December 2026 (Asia/Singapore)**, using Windows, Node.js 26.13.1, PostgreSQL 17.7, npm and installed Google Chrome. These results describe executed checks, not a production certification.
+Automated checks completed on **2 December 2026 (Asia/Singapore)**, using Windows, Node.js 26.13.1, PostgreSQL 17.7, npm and installed Google Chrome. The deployed Supabase production health check was repeated successfully on **2 December 2026**. These results describe executed checks, not a production certification.
 
 ## Unit and PostgreSQL integration tests
 
-`npm test` — **24 passed; zero failed, skipped or cancelled**. The runner created a randomly named temporary PostgreSQL database, applied the committed migrations, ran the tests and removed that test database. The development database was preserved. The captured output is `work/test-results.txt` in the working project.
+`npm test` — **36 passed; zero failed, skipped or cancelled**. The runner created a randomly named temporary PostgreSQL database, applied all four SQL migrations, ran the tests and removed that test database. The development database was preserved. The captured output is `work/test-results.txt` in the working project. Deployment checks additionally cover local/preview/production origins, the production-domain alias, malformed deployment hostnames, Supabase host validation, enforced verified TLS, row-security coverage on all 32 restaurant tables and retained server access.
 
 Coverage includes integer-centavo arithmetic, grant enforcement, checkout input rejection, queue numbering across midnight with outstanding tickets, login/cookies, Origin/CSRF, product creation/editing and historical snapshots, modifier requirements/prices, concurrent checkout retries, customer order-token access, public queue privacy, cash/shift verification and change, signed sandbox webhooks, concurrent last-stock reservations, recipe/modifier deductions, preparation transitions, item readiness, unpaid edits, expiration/cancellation, promotion redemption limits, authorized manual discounts, refund idempotency and correct cash drawer, actual-record reports and CSV/PDF export, private/public Socket.IO resynchronization, stock-adjustment constraints, reviewed-total conflicts, refresh rotation/replay rejection, safe sorting and inventory consumption reports.
 
 ## Browser end-to-end tests
 
-`npm run test:e2e` — **four passed; zero failed, skipped or flaky**. Final run completed in approximately 84 seconds.
+`npm run test:e2e` — **five passed; zero failed, skipped or flaky**. The latest run completed in approximately 1.5 minutes.
 
 1. A customer customized a cheeseburger, submitted a cash order, and retained the ticket. Separate cashier and kitchen browser contexts verified payment, prepared the order and marked it ready. A public queue context displayed only the pickup number. The customer receipt contained the verified status and customization; collection removed the number from the queue.
 2. Welcome/menu pages were checked at 1920×1080, 1080×1920, 768×1024 and 390×844. The tests checked visible ordering controls and absence of unwanted document-width overflow, and captured screenshots.
 3. Every listed administrator page loaded. The product form created a database product, searched for it, edited its price and displayed the saved price. The dashboard’s actual-data revenue curve rendered.
 4. Cashier and kitchen accounts were refused access to administrator account management.
+5. All 54 individual product photos loaded in Chrome with responsive image sources. At 390px, a new Nuggets & Fries Combo accepted Mango Cooler, showed PHP 249.00, and reached checkout with the correct customization. The mobile cart now has a descriptive Review order label.
 
 Browser tests used the seeded **development** database and intentionally retained their explicitly named E2E demonstration orders/products. They did not send real payments or use a physical printer. Machine-readable browser results are in `work/e2e-results.json`; final screenshots are in `outputs/screenshots/`.
 
@@ -29,17 +30,42 @@ Browser tests used the seeded **development** database and intentionally retaine
 
 `npm run build` — **passed**, including client compilation/bundling and server TypeScript emission. Staff/analytics pages are loaded in separate chunks. Vite emits an advisory for the roughly 598 KB main JavaScript chunk (about 189 KB gzip), and Rollup removes two nonessential purity annotations in third-party Zod code. Neither prevented the build. Node/pg also print upstream deprecation notices under Node 26; no test failed because of them.
 
-The compiled Express entry point was started on a separate local port for a runtime smoke check. `/api/health`, `/api/products` and `/api/queue` returned successful database-backed responses. This checks the emitted Node module paths and runtime, while the browser suite checks the Vite application. It does not certify a public HTTPS deployment or Docker deployment.
+The compiled Express entry point was started on a separate local port for a runtime smoke check. `/api/health`, `/api/products` and `/api/queue` returned successful database-backed responses. This checks the emitted Node module paths and runtime, while the browser suite checks the Vite application. Docker deployment remains unverified; executed HTTPS preview checks are described below.
+
+## Vercel with Supabase
+
+The linked project is `acme-9e80/dineflow-kiosk`. Both the [production application](https://dineflow-kiosk-six.vercel.app) and [preview application](https://dineflow-kiosk-gdtvs8p4b-acme-9e80.vercel.app) were deployed successfully using their separate Supabase databases. Vercel reported `READY` for both environments. Node.js 24 runs the API in `sin1`.
+
+The following deployed checks passed:
+
+- Both environments returned HTTP 200 for database health, the 54-product catalog, settings, frontend bundle, root page and a direct `/kiosk/cart` request. Health reports `databaseProvider: "supabase"`.
+- An unknown API endpoint returned 404; a login mutation from an untrusted Origin returned 403.
+- Administrator sign-in returned secure HttpOnly/SameSite Strict cookies. The authenticated account request succeeded.
+- Preview server-priced cash checkout returned 201. Its unpaid order was cancelled successfully without collecting payment. This verification order remains in preview history. Production checks read the staff order list and created no production orders.
+- Logout succeeded and the revoked session was refused with 401.
+- Preview `/socket.io/` returned a 101 WebSocket upgrade and the Engine.IO connection greeting. The explicit trailing-slash rewrite was checked on the deployed preview.
+- Anonymous requests to Supabase's staff table endpoint were denied in both environments with HTTP 401 and PostgreSQL permission code `42501`.
+
+API workflow checks used `vercel curl` with its automation protection bypass. A separate request without that bypass confirmed public production health with HTTP 200 and the Supabase provider. Preview sign-in protection remains enabled. Captured results are in ignored `work/vercel-smoke/report.json` and `work/vercel-smoke-production/report.json`. Hosted persistent image uploads remain disabled; HTTPS image URLs and bundled assets are supported. Cross-instance immediate broadcasts still require the shared adapter described in [Vercel setup](VERCEL.md).
+
+## Hosted data migration
+
+The Free resources `dineflow-supabase-production` and `dineflow-supabase-preview` were provisioned in Singapore. The account holder accepted Supabase terms and explicitly approved the Vercel build migration and encrypted backups. Temporary prefixed connections were removed after the verified copy, and the previous provider resources were disconnected from this project.
+
+The approved migration ran from Vercel because direct database-port connections from the local computer timed out. It copied all 32 application tables in each environment and matched content checksums after restoring. At snapshot time, each database held 33 products and four staff accounts; production held zero orders and preview held two. Existing staff password hashes and application authentication secrets were preserved.
+
+All four schema migrations were applied. Runtime TLS verifies the certificate chain and hostname using the bundled public Supabase CA. Database checks confirmed RLS on every application table and no restaurant-table privileges for browser roles. AES-256-GCM backups were downloaded, authenticated, and checked locally; backups, key and migration manifests remain in ignored `work/database-switch/`. A source scan found no private configuration values in tracked/unignored source files.
 
 ## Database and seed
 
-Prisma migration status — **database schema up to date**, with all three committed migrations applied:
+Both hosted Supabase databases are up to date with all four SQL migrations:
 
 - `202611300001_initial`
 - `202611300002_invariants`
 - `202611300003_refund_drawer_links`
+- `202612010001_server_only_data_access`
 
-The initial seed executed successfully: 33 catalog products, nine categories, 27 ingredients, supplier/station data, four staff accounts/roles, modifier/product recipes, promotions, 78 fictional historical orders and eight live demonstration orders. Repeat seeding preserves existing operations. Later browser checks added separately named demonstration records; these are not hardcoded dashboard values.
+The original seed executed successfully: 33 catalog products, nine categories, 27 ingredients, supplier/station data, four staff accounts/roles, modifier/product recipes, promotions, 78 fictional historical orders and eight live demonstration orders. Repeat seeding preserves existing operations. Later browser checks added separately named demonstration records; these are not hardcoded dashboard values.
 
 ## Dependency audit
 
@@ -55,3 +81,11 @@ The initial seed executed successfully: 33 catalog products, nine categories, 27
 - Reports use the documented business-day order cohort and its current recognized state, rather than a certified accounting or tax ledger.
 
 The source archive excludes runtime secrets, local database files, uploads, dependencies, build caches and test traces. Database data remains in the working project and is recreated from migrations/seeds for a fresh installation.
+
+## Expanded product catalog ? 2 December 2026
+
+The current baseline has 54 products across nine categories, with 52 inventory ingredients. Each item has an individually generated photograph; all 162 WebP variants were decoded and verified against the manifest. All 54 source hashes are distinct. The complete WebP set totals 4,218,826 bytes. Visual review covered all photos, including chicken/nugget counts and family-meal contents. Serving descriptions, modifier choices and corrected starter recipes match the pictured food.
+
+The catalog updater was tested against existing operational fixtures: it preserved staff prices, availability, ingredient stock/reserved amounts, custom recipes, users and historical order items. A second run preserved subsequent staff image/price edits and created no duplicate release. New combo checkout reserved six nuggets, the fries and exactly the selected Mango Cooler ingredients; cancellation released those reservations.
+
+The build reported a newly published ws advisory. A targeted `ws >=8.23.0` override removes the vulnerable nested client dependency. The subsequent npm installation audit reported zero vulnerabilities. See [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) for the patched version.

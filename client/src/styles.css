@@ -5446,3 +5446,13 @@ tr:last-child td {
     display: none;
   }
 }
+
+/* Show the complete serving, including every item in a combo or family meal. */
+.product-image-button > .food-image,
+.customize-overview > .food-image {
+  object-fit: contain;
+  background: #f8f3ec;
+}
+.product-image-button:hover .food-image {
+  transform: none;
+}

@@ -1,8 +1,14 @@
 import { PrismaClient, Prisma } from '@prisma/client';
 import { PrismaPg } from '@prisma/adapter-pg';
 import { config } from './config.js';
+import { databaseConnectionString } from './database-config.js';
 export const db = new PrismaClient({
-  adapter: new PrismaPg({ connectionString: config.DATABASE_URL }),
+  adapter: new PrismaPg({
+    connectionString: databaseConnectionString(config.DATABASE_URL),
+    max: config.DATABASE_POOL_MAX,
+    connectionTimeoutMillis: 10000,
+    idleTimeoutMillis: 10000,
+  }),
 });
 export type Tx = Prisma.TransactionClient;
 export async function transaction<T>(fn: (tx: Tx) => Promise<T>): Promise<T> {

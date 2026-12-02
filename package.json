@@ -8,7 +8,7 @@
     "build": "npm run typecheck && vite build --config client/vite.config.ts && tsc -p server/tsconfig.build.json",
     "start": "node dist/server/server/src/index.js",
     "typecheck": "tsc --noEmit && tsc -p server/tsconfig.json --noEmit",
-    "lint": "eslint client/src server/src shared tests",
+    "lint": "eslint api client/src server/src shared tests",
     "format": "prettier --write client/src server/src shared docs",
     "test": "node scripts/test.mjs",
     "test:e2e": "playwright test",
@@ -17,7 +17,9 @@
     "db:seed": "tsx server/prisma/seed.ts",
     "db:local": "node scripts/local-postgres.mjs",
     "setup:local": "node scripts/setup-local.mjs",
-    "docs:schema": "node scripts/generate-schema-docs.mjs"
+    "docs:schema": "node scripts/generate-schema-docs.mjs",
+    "build:vercel": "npm run db:generate && npm run db:migrate && npm run db:catalog && npm run build",
+    "db:catalog": "tsx server/prisma/catalog-sync.ts"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
@@ -77,9 +79,10 @@
   },
   "overrides": {
     "effect": "^3.22.1",
-    "esbuild": "^0.28.1"
+    "esbuild": "^0.28.1",
+    "ws": "^8.23.0"
   },
   "engines": {
-    "node": ">=24.0.0"
+    "node": "24.x"
   }
 }

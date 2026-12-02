@@ -7,7 +7,7 @@ import { ZodError, z } from 'zod';
 import { Prisma } from '@prisma/client';
 import path from 'node:path';
 import { existsSync } from 'node:fs';
-import { config } from './config.js';
+import { config, isVercel, trustedOrigins } from './config.js';
 import { db, transaction, audit } from './db.js';
 import { authenticate, requirePermission, login, logout, refresh, digest } from './auth.js';
 import { AppError, assert } from './errors.js';
@@ -21,6 +21,7 @@ import {
   transitionOrder,
   refundOrder,
   webhook,
+  expireOrders,
 } from './orders.js';
 import { management } from './management.js';
 import { reports } from './reports.js';
@@ -28,6 +29,7 @@ import { publish } from './realtime.js';
 import { checkoutSchema, centavos, hasPermission } from '../../shared/domain.js';
 export function createApp() {
   const app = express();
+  if (isVercel) app.set('trust proxy', 1);
   app.disable('x-powered-by');
   app.use(
     helmet({
@@ -47,7 +49,7 @@ export function createApp() {
           : false,
     }),
   );
-  app.use(cors({ origin: config.APP_ORIGIN, credentials: true }));
+  app.use(cors({ origin: [...trustedOrigins], credentials: true }));
   app.post(
     '/api/payments/webhook',
     express.raw({ type: 'application/json', limit: '20kb' }),
@@ -71,7 +73,7 @@ export function createApp() {
     res.setHeader('Cache-Control', 'no-store');
     if (
       !['GET', 'HEAD', 'OPTIONS'].includes(req.method) &&
-      req.headers.origin !== config.APP_ORIGIN
+      !trustedOrigins.has(req.headers.origin ?? '')
     )
       return next(
         new AppError(
@@ -83,9 +85,36 @@ export function createApp() {
     next();
   });
   app.use('/api', authenticate);
+  if (isVercel) {
+    let lastExpiryCheck = 0;
+    let cleanup: Promise<unknown> | undefined;
+    app.use('/api', async (req, _res, next) => {
+      if (
+        Date.now() - lastExpiryCheck >= 15000 ||
+        (req.method === 'POST' && ['/orders', '/orders/quote'].includes(req.path))
+      ) {
+        cleanup ??= expireOrders()
+          .then(() => {
+            lastExpiryCheck = Date.now();
+          })
+          .finally(() => {
+            cleanup = undefined;
+          });
+        await cleanup;
+      }
+      next();
+    });
+  }
   app.get('/api/health', async (_req, res) => {
     await db.$queryRaw`SELECT 1`;
-    res.json({ data: { status: 'ok', database: 'postgresql', paymentMode: config.PAYMENT_MODE } });
+    res.json({
+      data: {
+        status: 'ok',
+        database: 'postgresql',
+        databaseProvider: config.DATABASE_PROVIDER,
+        paymentMode: config.PAYMENT_MODE,
+      },
+    });
   });
   app.post(
     '/api/auth/login',
@@ -106,7 +135,12 @@ export function createApp() {
   app.get('/api/settings', async (_req, res) => {
     const s = await db.restaurantSettings.findUniqueOrThrow({ where: { id: 'main' } });
     res.json({
-      data: { ...s, paymentMode: config.PAYMENT_MODE, businessTimezone: config.BUSINESS_TIMEZONE },
+      data: {
+        ...s,
+        paymentMode: config.PAYMENT_MODE,
+        businessTimezone: config.BUSINESS_TIMEZONE,
+        imageUploadsAvailable: !isVercel,
+      },
     });
   });
   app.get('/api/categories', async (_req, res) =>
@@ -406,7 +440,7 @@ export function createApp() {
       },
     }),
   );
-  if (config.NODE_ENV === 'production' && existsSync('dist/client/index.html')) {
+  if (!isVercel && config.NODE_ENV === 'production' && existsSync('dist/client/index.html')) {
     app.use(express.static('dist/client'));
     app.get('/{*path}', (req, res, next) => {
       if (req.path.startsWith('/api/')) return next();
