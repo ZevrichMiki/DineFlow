@@ -194,6 +194,7 @@ export function Welcome() {
           <Link to="/login">
             Staff portal <ArrowUpRight size={14} />
           </Link>
+          <Link to="/photo-credits">Photo credits</Link>
         </div>
         <small>{settings?.address ?? 'Made with care in the Philippines'}</small>
       </footer>
@@ -480,6 +481,7 @@ export function Kiosk() {
             <p className="menu-footnote">
               <Leaf size={14} />
               Prepared fresh, with a little extra care. Allergen details are available on each item.
+              <Link to="/photo-credits">Photo credits</Link>
             </p>
           </main>
           <aside className="cart-sidebar">
@@ -681,6 +683,19 @@ export function Customize({
             <span className="eyebrow">FRESHLY MADE TO ORDER</span>
             <h2>{p.name}</h2>
             <p>{p.description}</p>
+            {p.imageUrl.startsWith('/assets/products/') && (
+              <p className="product-photo-credit">
+                {p.isCombo && 'Main dish shown. '}
+                <Link
+                  to={`/photo-credits#${p.imageUrl
+                    .split('/')
+                    .pop()
+                    ?.replace(/\.webp$/, '')}`}
+                >
+                  Photo credits
+                </Link>
+              </p>
+            )}
             <strong>
               <Price value={p.price} />
             </strong>

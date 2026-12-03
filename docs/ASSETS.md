@@ -1,14 +1,28 @@
-# Bundled demonstration assets
+# Bundled food photographs
 
-The 54 baseline menu products each have an individual photograph generated with the built-in image_gen tool on 2 December 2026. These illustrate the fictional menu; they are not photographs of a real restaurant's prepared food. Each prompt specifies the food, visible ingredients and serving counts. Combo photos show the included default iced tea; their descriptions explain that customers choose the drink.
+The 54 baseline products use real camera photographs from 41 reviewed sources. No generated food images remain in the current menu assets. The complete catalog, prices, recipes and serving descriptions are preserved. As selected by the project owner, combo and family-meal images show a main dish; the product description lists the complete contents and quantities.
 
-The selected assets are in `client/public/assets/products/`: one 960px WebP and 640px/320px variants for each product (162 files, approximately 4.22 MB total). Resizing and WebP encoding preserve the full generated composition. Product cards and customization previews use `object-fit: contain` to show the complete serving. Responsive sources, lazy loading and an eager welcome image keep the menu usable across screens.
+Photographs are references for the corresponding dishes. Original camera photographs can show a serving, garnish or presentation that differs from the fictional DineFlow recipe. The original photographers and source titles are identified rather than presented as photographs commissioned by DineFlow.
 
-The exact shared prompt and 54 individual subjects are recorded in [product-image-prompts.json](assets/product-image-prompts.json). [product-image-manifest.json](assets/product-image-manifest.json) records variant sizes and SHA-256 checksums. Raw PNG copies remain in ignored `work/menu-images/raw/`; the original generated files are retained. `scripts/import-product-images.mjs` imports a private JSON mapping of product slugs to local source paths from stdin and produces the public derivatives and manifest.
+## Sources and attribution
 
-A project-authored SVG burger illustration provides a local failure fallback. The previous category JPEGs remain bundled for historical order snapshots and older fallback references.
+[product-photo-sources.json](assets/product-photo-sources.json) records each photograph's original page, downloadable file, author, license, capture-date information and SHA-256 checksum. Sources are Wikimedia Commons camera photographs and Flickr photographs indexed by Openverse. The Flickr licenses were also verified on the original photographer pages. The original source photography and the selected menu derivatives were visually reviewed.
 
-The photographs are covered by the [Unsplash license](https://unsplash.com/license), which permits downloading and using these images, including commercial use, without mandatory attribution. They are not used to replicate an image service. Source image identifiers are preserved here for traceability:
+The images retain their individual CC BY, CC BY-SA or CC0 licenses. Attribution and license links are publicly accessible on the application's **Photo credits** page at `/photo-credits`, linked from the welcome page, menu and product dialog. CC BY-SA derivatives retain their source license. Cropping, aspect-ratio padding, resizing and WebP encoding are disclosed. Photographer credits and source links do not imply endorsement. See [Creative Commons attribution terms](https://creativecommons.org/licenses/by/2.0/) and [ShareAlike terms](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Bundled files
+
+The files are in `client/public/assets/products/`: one 960px WebP and 640px/320px variants for each of the 54 products, for 162 files totaling 4,955,802 bytes. Existing product image paths remain stable. Responsive image loading and the full-serving image layout are retained.
+
+[product-image-manifest.json](assets/product-image-manifest.json) records the selected source and checksums for every menu asset. The menu source catalog and inventory data are unchanged by this photo replacement. The previous generated-image prompt file has been removed from the current project.
+
+Original downloaded photographs are cached under ignored `work/real-product-photos/originals/`. Run `node scripts/import-product-images.mjs` to rebuild the assets from the reviewed source plan. On a checkout without originals, `node scripts/import-product-images.mjs --download` fetches the recorded licensed photos and checks each checksum before importing. If a remote file changes, the importer stops for a new visual and license review. Normal app builds use the already bundled files and make no image-provider requests.
+
+## Legacy assets
+
+The original category JPEGs remain for earlier order snapshots and fallback references. A project-authored SVG provides a local image-loading fallback.
+
+The legacy category photographs are covered by the [Unsplash license](https://unsplash.com/license), which permits downloading and using these images, including commercial use, without mandatory attribution. They are not used to replicate an image service. Source image identifiers are preserved here for traceability:
 
 | Local asset | Original image                                               |
 | ----------- | ------------------------------------------------------------ |

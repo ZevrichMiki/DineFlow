@@ -1,0 +1,795 @@
+{
+  "note": "Real photographs of the corresponding dishes. Combo and family-meal images show the main dish, as requested. Menu descriptions state the complete inclusions and serving counts.",
+  "sources": [
+    {
+      "id": "classic-cheeseburger-2",
+      "title": "Cheeseburger With Lettuce, Tomato and Onion free creative commons (4006382370).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheeseburger_With_Lettuce,_Tomato_and_Onion_free_creative_commons_(4006382370).jpg",
+      "author": "Pink Sherbet Photography from USA",
+      "authorUrl": "https://www.flickr.com/people/40645538@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2009-10-12 14:46"
+    },
+    {
+      "id": "double-beef-burger-1",
+      "title": "McDonald's McDouble burger.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:McDonald%27s_McDouble_burger.jpg",
+      "author": "Evan-Amos",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Evan-Amos",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "takenOn": "2011-11-05"
+    },
+    {
+      "id": "chicken-fillet-sandwich-2",
+      "title": "McDonalds Buttermilk Crispy Chicken Sandwich.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:McDonalds_Buttermilk_Crispy_Chicken_Sandwich.jpg",
+      "author": "Checkingfax",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Checkingfax",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "takenOn": "21 September 2016 (according to Exif data)"
+    },
+    {
+      "id": "smoky-bbq-burger-7",
+      "title": "Burger 3.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Burger_3.jpg",
+      "author": "Personal Creations",
+      "authorUrl": "",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2016-07-19"
+    },
+    {
+      "id": "classic-cheeseburger-4",
+      "title": "Bacon Cheeseburger on plate.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bacon_Cheeseburger_on_plate.JPG",
+      "author": "Ceeseven",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Ceeseven",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2016-04-30 11:31:51"
+    },
+    {
+      "id": "mushroom-swiss-burger-0",
+      "title": "Swiss cheeseburger with mushroom sauce.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Swiss_cheeseburger_with_mushroom_sauce.jpg",
+      "author": "jeffreyw",
+      "authorUrl": "https://www.flickr.com/people/7927684@N03",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2011-02-11 17:13"
+    },
+    {
+      "id": "friedchicken-new-1",
+      "title": "Fried Chicken (Unsplash).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fried_Chicken_(Unsplash).jpg",
+      "author": "Brian Chan tigerrulezzz",
+      "authorUrl": "https://unsplash.com/@tigerrulezzz",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "2015-03-20"
+    },
+    {
+      "id": "jollibee-meals-5",
+      "title": "2pcs Chicken Joy Bohol.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2pcs_Chicken_Joy_Bohol.jpg",
+      "author": "punctuated from Los Angeles",
+      "authorUrl": "https://www.flickr.com/people/8567662@N02",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2011-05-06 09:32"
+    },
+    {
+      "id": "friedchicken-new-2",
+      "title": "Fried drumstick and wing chicken 1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fried_drumstick_and_wing_chicken_1.jpg",
+      "author": "Photographer not recorded; uploaded by Baoothersks",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Baoothersks",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "Capture date not recorded; uploaded to Commons on 8 November 2020"
+    },
+    {
+      "id": "chicken-fillet-rice-meal-3",
+      "title": "Simple Chicken Fillet with Rice and a bowl of soup.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Simple_Chicken_Fillet_with_Rice_and_a_bowl_of_soup.jpg",
+      "author": "Sinchen.Lin",
+      "authorUrl": "https://www.flickr.com/photos/linsinchen/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2017-02-18 11:58:09"
+    },
+    {
+      "id": "burgersteak-openverse-0",
+      "title": "Comfort food - Burger Steak with Mushroom Gravy and Soft Rice from Jollibee #pinoystyle",
+      "pageUrl": "https://www.flickr.com/photos/51854834@N00/10771330525",
+      "author": "raramaurina",
+      "authorUrl": "https://www.flickr.com/photos/51854834@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "takenOn": "Date shown on original photographer page"
+    },
+    {
+      "id": "pork-sisig-new-0",
+      "title": "Philippine Sisig.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Philippine_Sisig.jpg",
+      "author": "Theglennpalacio",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Theglennpalacio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2015-03-06 19:14:14"
+    },
+    {
+      "id": "chicken-sisig-bowl-5",
+      "title": "Chicken Sisig, Mar 2024.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Sisig,_Mar_2024.jpg",
+      "author": "Ralff Nestor Nacor",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Ralffralff",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2024-03-01 12:06:20"
+    },
+    {
+      "id": "chicken-teriyaki-bowl-1",
+      "title": "Chicken Teriyaki (with rice and slaw) at Toshi’s Teriyaki Grill, Seattle, Washington.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Teriyaki_(with_rice_and_slaw)_at_Toshi%E2%80%99s_Teriyaki_Grill,_Seattle,_Washington.jpg",
+      "author": "Zheng Zhou",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Zheng_Zhou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2024-06-17 13:26:35"
+    },
+    {
+      "id": "garlic-rice-1",
+      "title": "Garlic Fried Rice (4552331796).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Garlic_Fried_Rice_(4552331796).jpg",
+      "author": "Arnold Gatilao from Oakland, CA, USA",
+      "authorUrl": "https://www.flickr.com/people/58819758@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2010-04-24 21:40"
+    },
+    {
+      "id": "filipino-style-spaghetti-0",
+      "title": "Filipino style spaghetti.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Filipino_style_spaghetti.jpg",
+      "author": "RightCowLeftCoast",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:RightCowLeftCoast",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2017-11-20 21:18:18"
+    },
+    {
+      "id": "creamy-carbonara-4",
+      "title": "Creamy bacon carbonara31.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Creamy_bacon_carbonara31.jpg",
+      "author": "Zarate123",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Zarate123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2023-02-24 15:32:16"
+    },
+    {
+      "id": "chicken-baked-pasta-1",
+      "title": "Baked chicken steak pasta with tomato sauce.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Baked_chicken_steak_pasta_with_tomato_sauce.jpg",
+      "author": "Apeach316",
+      "authorUrl": "",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2019-12-09 12:45:59"
+    },
+    {
+      "id": "baked-exact-openverse-4",
+      "title": "baked spaghetti",
+      "pageUrl": "https://www.flickr.com/photos/45875023@N05/5088842470",
+      "author": "mrsrobot0",
+      "authorUrl": "https://www.flickr.com/photos/45875023@N05",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "takenOn": "Date shown on original photographer page"
+    },
+    {
+      "id": "creamy-mushroom-pasta-1",
+      "title": "Creamy Mushroom Pasta.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Creamy_Mushroom_Pasta.jpg",
+      "author": "Sharon Chen",
+      "authorUrl": "",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "takenOn": "2018-09-15 01:21:25"
+    },
+    {
+      "id": "spicy-chicken-spaghetti-0",
+      "title": "Phoenix chicken spaghetti dish Old Spaghetti Factory restaurant.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_chicken_spaghetti_dish_Old_Spaghetti_Factory_restaurant.JPG",
+      "author": "Tomwsulcer",
+      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Tomwsulcer&amp;action=edit&amp;redlink=1",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "2015-03-18 22:35:34"
+    },
+    {
+      "id": "french-fries-3",
+      "title": "French Fries.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
+      "author": "StockSnap",
+      "authorUrl": "https://pixabay.com/users/stocksnap-894430/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "2014-11-18"
+    },
+    {
+      "id": "cheesy-fries-0",
+      "title": "Cheese Fries.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheese_Fries.jpg",
+      "author": "David Goehring",
+      "authorUrl": "https://www.flickr.com/photos/15923063@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2007-04-14 13:14:22"
+    },
+    {
+      "id": "chicken-nuggets-0",
+      "title": "Chicken Nuggets.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg",
+      "author": "James Palinsad",
+      "authorUrl": "",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2013-09-23 15:58:10"
+    },
+    {
+      "id": "onion-rings-3",
+      "title": "Onion rings 2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Onion_rings_2.jpg",
+      "author": "Radhika41",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Radhika41",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "11 October 2022 (according to Exif data)"
+    },
+    {
+      "id": "loaded-bacon-fries-2",
+      "title": "Cheese Fries and Bacon.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheese_Fries_and_Bacon.JPG",
+      "author": "Davidcaballero864",
+      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Davidcaballero864&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "takenOn": "2013-10-04 19:11:29"
+    },
+    {
+      "id": "garlic-bread-3",
+      "title": "Garlic bread - on plate, ready to eat.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Garlic_bread_-_on_plate,_ready_to_eat.jpg",
+      "author": "Infrogmation of New Orleans",
+      "authorUrl": "",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2024-11-27 16:34:28"
+    },
+    {
+      "id": "house-iced-tea-0",
+      "title": "Glass of Iced Tea.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Glass_of_Iced_Tea.jpg",
+      "author": "No machine-readable author provided. Zantastik~commonswiki assumed (based on copyright claims).",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Zantastik~commonswiki",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "takenOn": "20 March 2005 (according to Exif data)"
+    },
+    {
+      "id": "mango-cooler-0",
+      "title": "Glass of Mango Juice.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Glass_of_Mango_Juice.jpg",
+      "author": "Lisa Pinehill",
+      "authorUrl": "",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2013-01-20"
+    },
+    {
+      "id": "calamansi-juice-3",
+      "title": "Calamansi juice (Filipino lemonade).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Calamansi_juice_(Filipino_lemonade).jpg",
+      "author": "Obsidian Soul",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Obsidian_Soul",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "2020-04-06 14:33:08"
+    },
+    {
+      "id": "lemonade-photo-1",
+      "title": "LemonadeJuly2006.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:LemonadeJuly2006.JPG",
+      "author": "User:Polylerus",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Polylerus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "takenOn": "2006-07-19"
+    },
+    {
+      "id": "chocolate-milkshake-4",
+      "title": "Chocolate Milkshake (52354323549).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_Milkshake_(52354323549).jpg",
+      "author": "Steve Rainwater from Irving, US",
+      "authorUrl": "https://www.flickr.com/people/8386148@N06",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2022-09-10 20:42"
+    },
+    {
+      "id": "vanilla-milkshake-0",
+      "title": "Vanilla milkshake at Lunchbox Laboratories.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_milkshake_at_Lunchbox_Laboratories.jpg",
+      "author": "jencu from bay area, usa",
+      "authorUrl": "https://www.flickr.com/people/10581108@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2009-05-03 12:50"
+    },
+    {
+      "id": "fudge-sundae-1",
+      "title": "Tony's Cable Car Restaurant Hot Fudge Sundae (28440589022).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tony%27s_Cable_Car_Restaurant_Hot_Fudge_Sundae_(28440589022).jpg",
+      "author": "Willis Lam",
+      "authorUrl": "https://www.flickr.com/people/85567416@N03",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2016-07-21 20:14"
+    },
+    {
+      "id": "halo-halo-cup-0",
+      "title": "Halo halo1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Halo_halo1.jpg",
+      "author": "bingbing from Quezon City, Philippines",
+      "authorUrl": "https://www.flickr.com/people/bingramos/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2005-07-31"
+    },
+    {
+      "id": "peach-mango-pie-4",
+      "title": "Peach Mango Pie, Apr 2025.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Peach_Mango_Pie,_Apr_2025.jpg",
+      "author": "Ralff Nestor Nacor",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Ralffralff",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2025-04-18 19:40:10"
+    },
+    {
+      "id": "ube-icecream-openverse-9",
+      "title": "Ube ice cream at #mvblfeast",
+      "pageUrl": "https://www.flickr.com/photos/73889777@N00/14279824935",
+      "author": "kerotab",
+      "authorUrl": "https://www.flickr.com/photos/73889777@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "takenOn": "Date shown on original photographer page"
+    },
+    {
+      "id": "caramel-sundae-exact-0",
+      "title": "Ice Cream Sundae 1 2013-03-28.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ice_Cream_Sundae_1_2013-03-28.jpg",
+      "author": "F ASTILY (TALK)",
+      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Fastily&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "takenOn": "2013-03-28 00:15:25"
+    },
+    {
+      "id": "chocolate-brownie-6",
+      "title": "Chocolate-brownie-hachatw.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chocolate-brownie-hachatw.jpg",
+      "author": "JefferySAC",
+      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:JefferySAC&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2022-10-27"
+    },
+    {
+      "id": "friedchicken-new-3",
+      "title": "Fried chicken (25163375255).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fried_chicken_(25163375255).jpg",
+      "author": "T.Tseng",
+      "authorUrl": "https://www.flickr.com/people/68147320@N02",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2016-02-11 11:48"
+    },
+    {
+      "id": "chicken-spaghetti-exact-7",
+      "title": "Pinoy spaghetti and fried chicken.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pinoy_spaghetti_and_fried_chicken.jpg",
+      "author": "Aerous",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Aerous",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2024-05-05 23:13:13"
+    }
+  ],
+  "products": [
+    {
+      "slug": "classic-cheeseburger",
+      "name": "Classic Cheeseburger",
+      "sourceId": "classic-cheeseburger-2",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "double-beef-burger",
+      "name": "Double Beef Burger",
+      "sourceId": "double-beef-burger-1",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-fillet-sandwich",
+      "name": "Chicken Fillet Sandwich",
+      "sourceId": "chicken-fillet-sandwich-2",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "smoky-bbq-burger",
+      "name": "Smoky BBQ Burger",
+      "sourceId": "smoky-bbq-burger-7",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "crispy-fried-chicken",
+      "name": "Crispy Fried Chicken",
+      "sourceId": "friedchicken-new-1",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "two-piece-chicken-meal",
+      "name": "2-Piece Chicken Meal",
+      "sourceId": "jollibee-meals-5",
+      "depicts": "dish-reference",
+      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "spicy-chicken-meal",
+      "name": "Spicy Chicken Meal",
+      "sourceId": "jollibee-meals-5",
+      "depicts": "dish-reference",
+      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-rice-meal",
+      "name": "Chicken Rice Meal",
+      "sourceId": "friedchicken-new-2",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "burger-steak-meal",
+      "name": "Burger Steak Meal",
+      "sourceId": "burgersteak-openverse-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "pork-sisig-bowl",
+      "name": "Pork Sisig Bowl",
+      "sourceId": "pork-sisig-new-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-teriyaki-bowl",
+      "name": "Chicken Teriyaki Bowl",
+      "sourceId": "chicken-teriyaki-bowl-1",
+      "depicts": "dish-reference",
+      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "garlic-rice",
+      "name": "Garlic Rice",
+      "sourceId": "garlic-rice-1",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "filipino-style-spaghetti",
+      "name": "Filipino-Style Spaghetti",
+      "sourceId": "filipino-style-spaghetti-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "creamy-carbonara",
+      "name": "Creamy Carbonara",
+      "sourceId": "creamy-carbonara-4",
+      "depicts": "dish-reference",
+      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-baked-pasta",
+      "name": "Chicken Baked Pasta",
+      "sourceId": "chicken-baked-pasta-1",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "french-fries",
+      "name": "French Fries",
+      "sourceId": "french-fries-3",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "cheesy-fries",
+      "name": "Cheesy Fries",
+      "sourceId": "cheesy-fries-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-nuggets",
+      "name": "Chicken Nuggets",
+      "sourceId": "chicken-nuggets-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "onion-rings",
+      "name": "Onion Rings",
+      "sourceId": "onion-rings-3",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "house-iced-tea",
+      "name": "House Iced Tea",
+      "sourceId": "house-iced-tea-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "mango-cooler",
+      "name": "Mango Cooler",
+      "sourceId": "mango-cooler-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "calamansi-juice",
+      "name": "Calamansi Juice",
+      "sourceId": "calamansi-juice-3",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "classic-lemonade",
+      "name": "Classic Lemonade",
+      "sourceId": "lemonade-photo-1",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chocolate-sundae",
+      "name": "Chocolate Sundae",
+      "sourceId": "fudge-sundae-1",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "halo-halo-cup",
+      "name": "Halo-Halo Cup",
+      "sourceId": "halo-halo-cup-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "peach-mango-pie",
+      "name": "Peach Mango Pie",
+      "sourceId": "peach-mango-pie-4",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "ube-soft-serve",
+      "name": "Ube Soft Serve",
+      "sourceId": "ube-icecream-openverse-9",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "burger-fries-combo",
+      "name": "Burger & Fries Combo",
+      "sourceId": "classic-cheeseburger-2",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-spaghetti-combo",
+      "name": "Chicken & Spaghetti Combo",
+      "sourceId": "chicken-spaghetti-exact-7",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "double-burger-feast",
+      "name": "Double Burger Feast",
+      "sourceId": "double-beef-burger-1",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "family-chicken-bundle",
+      "name": "Family Chicken Bundle",
+      "sourceId": "friedchicken-new-3",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "barkada-burger-box",
+      "name": "Barkada Burger Box",
+      "sourceId": "classic-cheeseburger-2",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "family-spaghetti-tray",
+      "name": "Family Spaghetti Tray",
+      "sourceId": "filipino-style-spaghetti-0",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "bacon-cheeseburger",
+      "name": "Bacon Cheeseburger",
+      "sourceId": "classic-cheeseburger-4",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "mushroom-swiss-burger",
+      "name": "Mushroom Swiss Burger",
+      "sourceId": "mushroom-swiss-burger-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-fillet-rice-meal",
+      "name": "Chicken Fillet Rice Meal",
+      "sourceId": "chicken-fillet-rice-meal-3",
+      "depicts": "dish-reference",
+      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "nuggets-rice-meal",
+      "name": "Chicken Nuggets Rice Meal",
+      "sourceId": "chicken-nuggets-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "beef-mushroom-rice-bowl",
+      "name": "Beef Mushroom Rice Bowl",
+      "sourceId": "burgersteak-openverse-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-sisig-bowl",
+      "name": "Chicken Sisig Bowl",
+      "sourceId": "chicken-sisig-bowl-5",
+      "depicts": "dish-reference",
+      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "cheesy-baked-spaghetti",
+      "name": "Cheesy Baked Spaghetti",
+      "sourceId": "baked-exact-openverse-4",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "creamy-mushroom-pasta",
+      "name": "Creamy Mushroom Pasta",
+      "sourceId": "creamy-mushroom-pasta-1",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "spicy-chicken-spaghetti",
+      "name": "Spicy Chicken Spaghetti",
+      "sourceId": "spicy-chicken-spaghetti-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "loaded-bacon-fries",
+      "name": "Loaded Bacon Fries",
+      "sourceId": "loaded-bacon-fries-2",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "garlic-bread",
+      "name": "Garlic Bread",
+      "sourceId": "garlic-bread-3",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chocolate-milkshake",
+      "name": "Chocolate Milkshake",
+      "sourceId": "chocolate-milkshake-4",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "vanilla-milkshake",
+      "name": "Vanilla Milkshake",
+      "sourceId": "vanilla-milkshake-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "caramel-sundae",
+      "name": "Caramel Sundae",
+      "sourceId": "caramel-sundae-exact-0",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chocolate-brownie",
+      "name": "Chocolate Brownie",
+      "sourceId": "chocolate-brownie-6",
+      "depicts": "dish-reference",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "nuggets-fries-combo",
+      "name": "Nuggets & Fries Combo",
+      "sourceId": "chicken-nuggets-0",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-rice-drink-combo",
+      "name": "Chicken Rice & Drink Combo",
+      "sourceId": "friedchicken-new-1",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "spaghetti-drink-combo",
+      "name": "Spaghetti & Drink Combo",
+      "sourceId": "filipino-style-spaghetti-0",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "family-carbonara-tray",
+      "name": "Family Carbonara Tray",
+      "sourceId": "creamy-carbonara-4",
+      "depicts": "main-dish",
+      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "chicken-pasta-party-set",
+      "name": "Chicken & Pasta Party Set",
+      "sourceId": "friedchicken-new-3",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    },
+    {
+      "slug": "family-burger-chicken-box",
+      "name": "Family Burger & Chicken Box",
+      "sourceId": "classic-cheeseburger-2",
+      "depicts": "main-dish",
+      "adaptations": "Aspect-ratio padding, resizing and WebP encoding."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Verification report
 
-Automated checks completed on **2 December 2026 (Asia/Singapore)**, using Windows, Node.js 26.13.1, PostgreSQL 17.7, npm and installed Google Chrome. The deployed Supabase production health check was repeated successfully on **2 December 2026**. These results describe executed checks, not a production certification.
+Automated checks completed on **3 December 2026 (Asia/Singapore)**, using Windows, Node.js 26.13.1, PostgreSQL 17.7, npm and installed Google Chrome. The deployed Supabase production health check was repeated successfully on **2 December 2026**. These results describe executed checks, not a production certification.
 
 ## Unit and PostgreSQL integration tests
 
@@ -10,13 +10,13 @@ Coverage includes integer-centavo arithmetic, grant enforcement, checkout input 
 
 ## Browser end-to-end tests
 
-`npm run test:e2e` — **five passed; zero failed, skipped or flaky**. The latest run completed in approximately 1.5 minutes.
+`npm run test:e2e` — **five passed; zero failed, skipped or flaky**. The latest run completed in approximately 1.7 minutes.
 
 1. A customer customized a cheeseburger, submitted a cash order, and retained the ticket. Separate cashier and kitchen browser contexts verified payment, prepared the order and marked it ready. A public queue context displayed only the pickup number. The customer receipt contained the verified status and customization; collection removed the number from the queue.
 2. Welcome/menu pages were checked at 1920×1080, 1080×1920, 768×1024 and 390×844. The tests checked visible ordering controls and absence of unwanted document-width overflow, and captured screenshots.
 3. Every listed administrator page loaded. The product form created a database product, searched for it, edited its price and displayed the saved price. The dashboard’s actual-data revenue curve rendered.
 4. Cashier and kitchen accounts were refused access to administrator account management.
-5. All 54 individual product photos loaded in Chrome with responsive image sources. At 390px, a new Nuggets & Fries Combo accepted Mango Cooler, showed PHP 249.00, and reached checkout with the correct customization. The mobile cart now has a descriptive Review order label.
+5. All 54 real product photos loaded in Chrome with responsive image sources. The public photo credits route displayed all 54 entries, including the source and license links and main-dish scope for bundles. At 390px, a new Nuggets & Fries Combo accepted Mango Cooler, showed PHP 249.00, and reached checkout with the correct customization. The mobile cart now has a descriptive Review order label.
 
 Browser tests used the seeded **development** database and intentionally retained their explicitly named E2E demonstration orders/products. They did not send real payments or use a physical printer. Machine-readable browser results are in `work/e2e-results.json`; final screenshots are in `outputs/screenshots/`.
 
@@ -34,7 +34,7 @@ The compiled Express entry point was started on a separate local port for a runt
 
 ## Vercel with Supabase
 
-The linked project is `acme-9e80/dineflow-kiosk`. Both the [production application](https://dineflow-kiosk-six.vercel.app) and [preview application](https://dineflow-kiosk-gdtvs8p4b-acme-9e80.vercel.app) were deployed successfully using their separate Supabase databases. Vercel reported `READY` for both environments. Node.js 24 runs the API in `sin1`.
+The linked project is `acme-9e80/dineflow-kiosk`. Both the [production application](https://dineflow-kiosk-six.vercel.app) and [preview application](https://dineflow-kiosk-q69xzy2zn-acme-9e80.vercel.app) were deployed successfully using their separate Supabase databases. Vercel reported `READY` for both environments. Node.js 24 runs the API in `sin1`.
 
 The following deployed checks passed:
 
@@ -84,8 +84,14 @@ The source archive excludes runtime secrets, local database files, uploads, depe
 
 ## Expanded product catalog ? 2 December 2026
 
-The current baseline has 54 products across nine categories, with 52 inventory ingredients. Each item has an individually generated photograph; all 162 WebP variants were decoded and verified against the manifest. All 54 source hashes are distinct. The complete WebP set totals 4,218,826 bytes. Visual review covered all photos, including chicken/nugget counts and family-meal contents. Serving descriptions, modifier choices and corrected starter recipes match the pictured food.
+The current baseline has 54 products across nine categories, with 52 inventory ingredients. On 3 December, all 162 menu image variants were replaced with real camera photographs from 41 reviewed sources. Combo and family-meal photos show a main dish, as selected by the project owner. The WebP set totals 4,955,802 bytes. Source and derivative photographs were visually reviewed; references can show a different serving or garnish, while menu descriptions retain the complete inclusions and quantities. All 162 files differ from the previous generated assets.
 
 The catalog updater was tested against existing operational fixtures: it preserved staff prices, availability, ingredient stock/reserved amounts, custom recipes, users and historical order items. A second run preserved subsequent staff image/price edits and created no duplicate release. New combo checkout reserved six nuggets, the fries and exactly the selected Mango Cooler ingredients; cancellation released those reservations.
 
 The build reported a newly published ws advisory. A targeted `ws >=8.23.0` override removes the vulnerable nested client dependency. The subsequent npm installation audit reported zero vulnerabilities. See [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) for the patched version.
+
+## Real photograph replacement ? 3 December 2026
+
+All 54 products and their existing source definitions, prices, recipes and database schema were preserved. The importer records the photo author, source page, reusable license, reviewed crop and downloaded-image checksum. One CC0 image has no recorded photographer; its actual Commons uploader is identified explicitly without claiming authorship. The former generation prompt file was removed from the current source tree.
+
+The complete 36-test suite passed, including photo provenance, license links, source-to-product coverage, WebP decoding and derivative checksums. All five Chrome workflows passed; every product photo loaded, the existing mobile/tablet/desktop checks passed, mobile combo checkout retained PHP 249.00, and the credits page displayed 54 source entries without horizontal overflow. Lint and the production build passed. The photo credits page is loaded in its own approximately 27 KB JavaScript chunk.

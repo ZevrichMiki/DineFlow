@@ -15,7 +15,7 @@ Two Supabase resources use the explicitly selected **Free** plan and Singapore r
 
 Each environment has its own database and independent authentication/webhook secrets. The provider change preserved these application secrets and the staff credentials. Local development retains its existing PostgreSQL database and `.env` configuration. Both hosted databases have all four SQL migrations. Existing records were copied and checksummed across all 32 application tables.
 
-The Supabase migration and deployments are complete. The [production application](https://dineflow-kiosk-six.vercel.app) is publicly accessible; the [preview application](https://dineflow-kiosk-gdtvs8p4b-acme-9e80.vercel.app) uses Vercel sign-in protection. The previous provider resources were disconnected from the project and retained for rollback. Encrypted backups and their separate key are saved under ignored `work/database-switch/`.
+The Supabase migration and deployments are complete. The [production application](https://dineflow-kiosk-six.vercel.app) is publicly accessible; the [preview application](https://dineflow-kiosk-q69xzy2zn-acme-9e80.vercel.app) uses Vercel sign-in protection. The previous provider resources were disconnected from the project and retained for rollback. Encrypted backups and their separate key are saved under ignored `work/database-switch/`.
 
 ## Environment variables
 

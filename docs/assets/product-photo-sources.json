@@ -1,0 +1,989 @@
+{
+  "updatedOn": "2026-12-03",
+  "policy": "Use reviewed real camera photographs with documented reusable licenses. Combo and family-meal photos show their main dish, as selected by the project owner. Products, prices, recipes, stock and order records are preserved.",
+  "sources": [
+    {
+      "id": "classic-cheeseburger-2",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Cheeseburger With Lettuce, Tomato and Onion free creative commons (4006382370).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheeseburger_With_Lettuce,_Tomato_and_Onion_free_creative_commons_(4006382370).jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cheeseburger_With_Lettuce%2C_Tomato_and_Onion_free_creative_commons_%284006382370%29.jpg/1280px-Cheeseburger_With_Lettuce%2C_Tomato_and_Onion_free_creative_commons_%284006382370%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Pink Sherbet Photography from USA",
+      "authorUrl": "https://www.flickr.com/people/40645538@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2009-10-12 14:46",
+      "credit": "Cheeseburger With Lettuce, Tomato and Onion free creative commons",
+      "downloadedSha256": "92a0a8c7b2b39d0ecedadd090b49bf73889daa3c57138696cbe523aa23d0d144"
+    },
+    {
+      "id": "double-beef-burger-1",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "McDonald's McDouble burger.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:McDonald%27s_McDouble_burger.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/McDonald%27s_McDouble_burger.jpg/1280px-McDonald%27s_McDouble_burger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Evan-Amos",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Evan-Amos",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "takenOn": "2011-11-05",
+      "credit": "Own work",
+      "downloadedSha256": "295e712efd75ea8361d202c0f43d5df801c86e31690ae6cb67866c49356d50d1"
+    },
+    {
+      "id": "chicken-fillet-sandwich-2",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "McDonalds Buttermilk Crispy Chicken Sandwich.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:McDonalds_Buttermilk_Crispy_Chicken_Sandwich.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/McDonalds_Buttermilk_Crispy_Chicken_Sandwich.jpg/1280px-McDonalds_Buttermilk_Crispy_Chicken_Sandwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Checkingfax",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Checkingfax",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "takenOn": "21 September 2016 (according to Exif data)",
+      "credit": "Own work",
+      "downloadedSha256": "72cd5bdfa7022c6024271823c87cc8b42d0a4cd8b3bbdb8acebe3ed81f9d0114"
+    },
+    {
+      "id": "smoky-bbq-burger-7",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Burger 3.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Burger_3.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Burger_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Personal Creations",
+      "authorUrl": "",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2016-07-19",
+      "credit": "https://www.flickr.com/photos/personalcreations/27801929444/",
+      "downloadedSha256": "ef0bbd67faaccb909c97bab2137ea1cd9a43dc08d2e58f44aa2c9cb2a041ff1d"
+    },
+    {
+      "id": "classic-cheeseburger-4",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Bacon Cheeseburger on plate.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bacon_Cheeseburger_on_plate.JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bacon_Cheeseburger_on_plate.JPG/1280px-Bacon_Cheeseburger_on_plate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ceeseven",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Ceeseven",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2016-04-30 11:31:51",
+      "credit": "Own work",
+      "downloadedSha256": "68464503769a95816f217bab2d3a57895e824347c9b8a6defdd55d63c3ac1042"
+    },
+    {
+      "id": "mushroom-swiss-burger-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Swiss cheeseburger with mushroom sauce.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Swiss_cheeseburger_with_mushroom_sauce.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Swiss_cheeseburger_with_mushroom_sauce.jpg/1280px-Swiss_cheeseburger_with_mushroom_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "jeffreyw",
+      "authorUrl": "https://www.flickr.com/people/7927684@N03",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2011-02-11 17:13",
+      "credit": "Mmm...Swiss cheese burger with mushroom sauce Uploaded by Fæ",
+      "downloadedSha256": "fc1687ce284891daa5be08e716401952a103b23f45feb15b39ef4378311d24c1"
+    },
+    {
+      "id": "friedchicken-new-1",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Fried Chicken (Unsplash).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fried_Chicken_(Unsplash).jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Fried_Chicken_%28Unsplash%29.jpg/1280px-Fried_Chicken_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Brian Chan tigerrulezzz",
+      "authorUrl": "https://unsplash.com/@tigerrulezzz",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "2015-03-20",
+      "credit": "https://unsplash.com/photos/NbXjZomyNEM Image at the Wayback Machine Gallery at the Wayback Machine",
+      "downloadedSha256": "6ed863d5ed13d775171acf9012c4a6b23ba4a6c2eda14406dea65bc885e46733"
+    },
+    {
+      "id": "jollibee-meals-5",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "2pcs Chicken Joy Bohol.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2pcs_Chicken_Joy_Bohol.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/2pcs_Chicken_Joy_Bohol.jpg/1280px-2pcs_Chicken_Joy_Bohol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "punctuated from Los Angeles",
+      "authorUrl": "https://www.flickr.com/people/8567662@N02",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2011-05-06 09:32",
+      "credit": "Flickr",
+      "downloadedSha256": "1471d572d1b15d7d386f615d9e2e3d94c7238a51287b1860b035ca7cb69ad302"
+    },
+    {
+      "id": "friedchicken-new-2",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Fried drumstick and wing chicken 1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fried_drumstick_and_wing_chicken_1.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Fried_drumstick_and_wing_chicken_1.jpg/1280px-Fried_drumstick_and_wing_chicken_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Photographer not recorded; uploaded by Baoothersks",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Baoothersks",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "Capture date not recorded; uploaded to Commons on 8 November 2020",
+      "credit": "CC0 self-publication. The Commons page does not identify a photographer; upload metadata identifies Baoothersks as the uploader.",
+      "downloadedSha256": "fd3444fcd88029465b3e9a1ced00fe8aa6bcf35f76552bbbe652317e0eaf6656"
+    },
+    {
+      "id": "chicken-fillet-rice-meal-3",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Simple Chicken Fillet with Rice and a bowl of soup.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Simple_Chicken_Fillet_with_Rice_and_a_bowl_of_soup.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Simple_Chicken_Fillet_with_Rice_and_a_bowl_of_soup.jpg/1280px-Simple_Chicken_Fillet_with_Rice_and_a_bowl_of_soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Sinchen.Lin",
+      "authorUrl": "https://www.flickr.com/photos/linsinchen/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2017-02-18 11:58:09",
+      "credit": "https://www.flickr.com/photos/linsinchen/32896951480/",
+      "downloadedSha256": "bae2c5fada364c9da5f409b192a0e1d994148a55c8bfd16e1a36a34219087d3a"
+    },
+    {
+      "id": "burgersteak-openverse-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Comfort food - Burger Steak with Mushroom Gravy and Soft Rice from Jollibee #pinoystyle",
+      "pageUrl": "https://www.flickr.com/photos/51854834@N00/10771330525",
+      "downloadUrl": "https://live.staticflickr.com/3701/10771330525_f2b61bdb21.jpg",
+      "author": "raramaurina",
+      "authorUrl": "https://www.flickr.com/photos/51854834@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "takenOn": "Date shown on original photographer page",
+      "credit": "\"Comfort food - Burger Steak with Mushroom Gravy and Soft Rice from Jollibee #pinoystyle\" by raramaurina is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "downloadedSha256": "802dc82e174b51d844285876644572f39abf9c044bd42afa4a172bf3a7e7aa03"
+    },
+    {
+      "id": "pork-sisig-new-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Philippine Sisig.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Philippine_Sisig.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Philippine_Sisig.jpg/1280px-Philippine_Sisig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Theglennpalacio",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Theglennpalacio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2015-03-06 19:14:14",
+      "credit": "Own work",
+      "downloadedSha256": "e26b8436afe273510bbe9713d1730ff96e42cc178574fb9f85ce61dadd0c6b17"
+    },
+    {
+      "id": "chicken-sisig-bowl-5",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Chicken Sisig, Mar 2024.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Sisig,_Mar_2024.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Chicken_Sisig%2C_Mar_2024.jpg/1280px-Chicken_Sisig%2C_Mar_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ralff Nestor Nacor",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Ralffralff",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2024-03-01 12:06:20",
+      "credit": "Own work",
+      "downloadedSha256": "931ec52d50d07d0d03ecab12b463c1175f3ff2666638785fa6cca55749a02cba"
+    },
+    {
+      "id": "chicken-teriyaki-bowl-1",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Chicken Teriyaki (with rice and slaw) at Toshi’s Teriyaki Grill, Seattle, Washington.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Teriyaki_(with_rice_and_slaw)_at_Toshi%E2%80%99s_Teriyaki_Grill,_Seattle,_Washington.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Chicken_Teriyaki_%28with_rice_and_slaw%29_at_Toshi%E2%80%99s_Teriyaki_Grill%2C_Seattle%2C_Washington.jpg/1280px-Chicken_Teriyaki_%28with_rice_and_slaw%29_at_Toshi%E2%80%99s_Teriyaki_Grill%2C_Seattle%2C_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zheng Zhou",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Zheng_Zhou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2024-06-17 13:26:35",
+      "credit": "Own work",
+      "downloadedSha256": "24cc93bb51aa53fb3a4f705bb0c1e85466336400a8c767c2ec0d2c2a440a606e"
+    },
+    {
+      "id": "garlic-rice-1",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Garlic Fried Rice (4552331796).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Garlic_Fried_Rice_(4552331796).jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Garlic_Fried_Rice_%284552331796%29.jpg/1280px-Garlic_Fried_Rice_%284552331796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Arnold Gatilao from Oakland, CA, USA",
+      "authorUrl": "https://www.flickr.com/people/58819758@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2010-04-24 21:40",
+      "credit": "Garlic Fried Rice",
+      "downloadedSha256": "87497967bbaac861d9c96961620f2d68873fc811f58a4ba68e6d17a293afaba3"
+    },
+    {
+      "id": "filipino-style-spaghetti-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Filipino style spaghetti.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Filipino_style_spaghetti.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Filipino_style_spaghetti.jpg/1280px-Filipino_style_spaghetti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "RightCowLeftCoast",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:RightCowLeftCoast",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2017-11-20 21:18:18",
+      "credit": "Own work",
+      "downloadedSha256": "95c677552fe928ad952c512e3102e891011871213824005d308d7d2931eb7f52"
+    },
+    {
+      "id": "creamy-carbonara-4",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Creamy bacon carbonara31.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Creamy_bacon_carbonara31.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Creamy_bacon_carbonara31.jpg/1280px-Creamy_bacon_carbonara31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zarate123",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Zarate123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2023-02-24 15:32:16",
+      "credit": "Own work",
+      "downloadedSha256": "8c54e2891b31aaf05d20f9f89bd2639e6ea9b257030a6b10d5a5f8f5213bc496"
+    },
+    {
+      "id": "chicken-baked-pasta-1",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Baked chicken steak pasta with tomato sauce.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Baked_chicken_steak_pasta_with_tomato_sauce.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Baked_chicken_steak_pasta_with_tomato_sauce.jpg/1280px-Baked_chicken_steak_pasta_with_tomato_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Apeach316",
+      "authorUrl": "",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2019-12-09 12:45:59",
+      "credit": "https://www.flickr.com/photos/164848124@N08/49192434857/",
+      "downloadedSha256": "75e5d88dccb80bcc772f683f8dc7c409bbff24443bba3176b1df5dc9b5625891"
+    },
+    {
+      "id": "baked-exact-openverse-4",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "baked spaghetti",
+      "pageUrl": "https://www.flickr.com/photos/45875023@N05/5088842470",
+      "downloadUrl": "https://live.staticflickr.com/4148/5088842470_c3750c08a6_b.jpg",
+      "author": "mrsrobot0",
+      "authorUrl": "https://www.flickr.com/photos/45875023@N05",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "takenOn": "Date shown on original photographer page",
+      "credit": "\"baked spaghetti\" by mrsrobot0 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "downloadedSha256": "0a30e63d455a7aa6cdec153358e5408284a4ecb15ca8e7569957bb74e219e847"
+    },
+    {
+      "id": "creamy-mushroom-pasta-1",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Creamy Mushroom Pasta.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Creamy_Mushroom_Pasta.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Creamy_Mushroom_Pasta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Sharon Chen",
+      "authorUrl": "",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "takenOn": "2018-09-15 01:21:25",
+      "credit": "http://www.foodista.com/recipe/342ZJ7MC/creamy-mushroom-pasta-recipe",
+      "downloadedSha256": "68901a7940313bf0f1d5b3c8b8f287c628a8981a4f77f306668ab96f80e69004"
+    },
+    {
+      "id": "spicy-chicken-spaghetti-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Phoenix chicken spaghetti dish Old Spaghetti Factory restaurant.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_chicken_spaghetti_dish_Old_Spaghetti_Factory_restaurant.JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Phoenix_chicken_spaghetti_dish_Old_Spaghetti_Factory_restaurant.JPG/1280px-Phoenix_chicken_spaghetti_dish_Old_Spaghetti_Factory_restaurant.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Tomwsulcer",
+      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Tomwsulcer&amp;action=edit&amp;redlink=1",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "2015-03-18 22:35:34",
+      "credit": "Own work",
+      "downloadedSha256": "29615e4492a2327b4e9ace7fe9dd8b408e2c6987d2cdbe4466e754a2679cb426"
+    },
+    {
+      "id": "french-fries-3",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "French Fries.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/French_Fries.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "StockSnap",
+      "authorUrl": "https://pixabay.com/users/stocksnap-894430/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "2014-11-18",
+      "credit": "pixabay.com/photos/french-fries-salt-food-brown-food-923687/",
+      "downloadedSha256": "fabdabea1f924f6abaa38070d6e81f86dcf8ec32ca64db1225f1cf59333aeba6"
+    },
+    {
+      "id": "cheesy-fries-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Cheese Fries.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheese_Fries.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Cheese_Fries.jpg/1280px-Cheese_Fries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "David Goehring",
+      "authorUrl": "https://www.flickr.com/photos/15923063@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2007-04-14 13:14:22",
+      "credit": "originally posted to Flickr as Cheese Fries",
+      "downloadedSha256": "ac4f6ca65b42d11c4891076ab4338aea2d26615567bc2eba4104e851e661df92"
+    },
+    {
+      "id": "chicken-nuggets-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Chicken Nuggets.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Chicken_Nuggets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "James Palinsad",
+      "authorUrl": "",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2013-09-23 15:58:10",
+      "credit": "https://web.archive.org/web/20211211233758/https://www.flickr.com/photos/99329675@N02/11064781215",
+      "downloadedSha256": "8a6c84027371a99490e71e556e21665d878adcbfd4bafbf201d4884c3f82d59a"
+    },
+    {
+      "id": "onion-rings-3",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Onion rings 2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Onion_rings_2.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Onion_rings_2.jpg/1280px-Onion_rings_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Radhika41",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Radhika41",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "11 October 2022 (according to Exif data)",
+      "credit": "Own work",
+      "downloadedSha256": "e14535c57c3034c0f68a574fa8941fc1bdf718758698cf64fd8889cd33615751"
+    },
+    {
+      "id": "loaded-bacon-fries-2",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Cheese Fries and Bacon.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheese_Fries_and_Bacon.JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Cheese_Fries_and_Bacon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Davidcaballero864",
+      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Davidcaballero864&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "takenOn": "2013-10-04 19:11:29",
+      "credit": "Own work",
+      "downloadedSha256": "61ee62c72cc430cd38362b7d786ddd0f3759969b178b68343a6f7c1cbcd650e4"
+    },
+    {
+      "id": "garlic-bread-3",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Garlic bread - on plate, ready to eat.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Garlic_bread_-_on_plate,_ready_to_eat.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Garlic_bread_-_on_plate%2C_ready_to_eat.jpg/1280px-Garlic_bread_-_on_plate%2C_ready_to_eat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Infrogmation of New Orleans",
+      "authorUrl": "",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2024-11-27 16:34:28",
+      "credit": "https://www.flickr.com/photos/infrogmation/54169209458/",
+      "downloadedSha256": "98f05d3bf6500f8fb60201425536539cb2f2c6088c8e4c65ceaff79548ae134a"
+    },
+    {
+      "id": "house-iced-tea-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Glass of Iced Tea.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Glass_of_Iced_Tea.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Glass_of_Iced_Tea.jpg/1280px-Glass_of_Iced_Tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "No machine-readable author provided. Zantastik~commonswiki assumed (based on copyright claims).",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Zantastik~commonswiki",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "takenOn": "20 March 2005 (according to Exif data)",
+      "credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+      "downloadedSha256": "cf39736074b94d0d607533dee1f2692e85c9b28526957d1996701b022d7d5c4e"
+    },
+    {
+      "id": "mango-cooler-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Glass of Mango Juice.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Glass_of_Mango_Juice.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Glass_of_Mango_Juice.jpg/1280px-Glass_of_Mango_Juice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lisa Pinehill",
+      "authorUrl": "",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2013-01-20",
+      "credit": "https://www.flickr.com/photos/ginkgraph/8397119665/in/photolist-dN2r8g-fKJJfK-7XpPMg-eP6vFt-9s7nŭ-jSvMds-dna8BB/",
+      "downloadedSha256": "b337aa23f688a4246f685764276d820d5a2bd2c723133e890d283dce32389474"
+    },
+    {
+      "id": "calamansi-juice-3",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Calamansi juice (Filipino lemonade).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Calamansi_juice_(Filipino_lemonade).jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Calamansi_juice_%28Filipino_lemonade%29.jpg/1280px-Calamansi_juice_%28Filipino_lemonade%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Obsidian Soul",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Obsidian_Soul",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "takenOn": "2020-04-06 14:33:08",
+      "credit": "Own work",
+      "downloadedSha256": "121b2a41177b81f740808bc1bccca7bda57cdf65f4f18d244b096fb2a25ad3fe"
+    },
+    {
+      "id": "lemonade-photo-1",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "LemonadeJuly2006.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:LemonadeJuly2006.JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/LemonadeJuly2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "User:Polylerus",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Polylerus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "takenOn": "2006-07-19",
+      "credit": "Own work",
+      "downloadedSha256": "de7f2829728471a81ddb5477d4cfd3ded38c854d7e06d5740be3fbf7612660a1"
+    },
+    {
+      "id": "chocolate-milkshake-4",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Chocolate Milkshake (52354323549).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_Milkshake_(52354323549).jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Chocolate_Milkshake_%2852354323549%29.jpg/1280px-Chocolate_Milkshake_%2852354323549%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Steve Rainwater from Irving, US",
+      "authorUrl": "https://www.flickr.com/people/8386148@N06",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2022-09-10 20:42",
+      "credit": "2022-09-12_10-27-39",
+      "downloadedSha256": "f1e45bb0f037cb13953ed3ceeb64f34257bfa60584a2243298b1adacd7d662f5"
+    },
+    {
+      "id": "vanilla-milkshake-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Vanilla milkshake at Lunchbox Laboratories.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_milkshake_at_Lunchbox_Laboratories.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Vanilla_milkshake_at_Lunchbox_Laboratories.jpg/1280px-Vanilla_milkshake_at_Lunchbox_Laboratories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "jencu from bay area, usa",
+      "authorUrl": "https://www.flickr.com/people/10581108@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2009-05-03 12:50",
+      "credit": "vanilla milkshake Uploaded by JohnnyMrNinja",
+      "downloadedSha256": "8cc791c4591b8df3bf43b9fef701a7d8f8e5bfa7ad1d3a2c1c065311bc03c85e"
+    },
+    {
+      "id": "fudge-sundae-1",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Tony's Cable Car Restaurant Hot Fudge Sundae (28440589022).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tony%27s_Cable_Car_Restaurant_Hot_Fudge_Sundae_(28440589022).jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Tony%27s_Cable_Car_Restaurant_Hot_Fudge_Sundae_%2828440589022%29.jpg/1280px-Tony%27s_Cable_Car_Restaurant_Hot_Fudge_Sundae_%2828440589022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Willis Lam",
+      "authorUrl": "https://www.flickr.com/people/85567416@N03",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "takenOn": "2016-07-21 20:14",
+      "credit": "Tony's Cable Car Restaurant Hot Fudge Sundae",
+      "downloadedSha256": "416e9b6ead9c68898e02749a98f9934883c96f13e5660b0bc985c830e739c676"
+    },
+    {
+      "id": "halo-halo-cup-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Halo halo1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Halo_halo1.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Halo_halo1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "bingbing from Quezon City, Philippines",
+      "authorUrl": "https://www.flickr.com/people/bingramos/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2005-07-31",
+      "credit": "Flickr",
+      "downloadedSha256": "67ae5aeaddf9cf53297efa564c10af234b10c24b53bb551129a8f3bdaaa71437"
+    },
+    {
+      "id": "peach-mango-pie-4",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Peach Mango Pie, Apr 2025.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Peach_Mango_Pie,_Apr_2025.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Peach_Mango_Pie%2C_Apr_2025.jpg/1280px-Peach_Mango_Pie%2C_Apr_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ralff Nestor Nacor",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Ralffralff",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2025-04-18 19:40:10",
+      "credit": "Own work",
+      "downloadedSha256": "0cee309840c62b7360495a8fa884a78b4454d89c3e152b589bb6b5c224b7ab04"
+    },
+    {
+      "id": "ube-icecream-openverse-9",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Ube ice cream at #mvblfeast",
+      "pageUrl": "https://www.flickr.com/photos/73889777@N00/14279824935",
+      "downloadUrl": "https://live.staticflickr.com/3755/14279824935_f0b4d7ea3a.jpg",
+      "author": "kerotab",
+      "authorUrl": "https://www.flickr.com/photos/73889777@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "takenOn": "Date shown on original photographer page",
+      "credit": "\"Ube ice cream at #mvblfeast\" by kerotab is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "downloadedSha256": "089b6ec1e1c3545dc9ba5cff64681dddf0bce2fe4260ac987e579c9c5d098c13"
+    },
+    {
+      "id": "caramel-sundae-exact-0",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Ice Cream Sundae 1 2013-03-28.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ice_Cream_Sundae_1_2013-03-28.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Ice_Cream_Sundae_1_2013-03-28.jpg/1280px-Ice_Cream_Sundae_1_2013-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "F ASTILY (TALK)",
+      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Fastily&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "takenOn": "2013-03-28 00:15:25",
+      "credit": "Own work",
+      "downloadedSha256": "82e2b7087c92eb69eea3f8afe0040097a0beb641a85aa937f13718981993e1de"
+    },
+    {
+      "id": "chocolate-brownie-6",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Chocolate-brownie-hachatw.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chocolate-brownie-hachatw.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Chocolate-brownie-hachatw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "JefferySAC",
+      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:JefferySAC&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2022-10-27",
+      "credit": "Own work",
+      "downloadedSha256": "b2ee8a46afef6c47ef6658ff2d40f34cc7559f6f665813cfdab5c049807dc2d4"
+    },
+    {
+      "id": "friedchicken-new-3",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Fried chicken (25163375255).jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fried_chicken_(25163375255).jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Fried_chicken_%2825163375255%29.jpg/1280px-Fried_chicken_%2825163375255%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "T.Tseng",
+      "authorUrl": "https://www.flickr.com/people/68147320@N02",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "takenOn": "2016-02-11 11:48",
+      "credit": "Fried chicken",
+      "downloadedSha256": "9d33d0376c6df2f3b72e4dd21e70aceb62f04da19fe7e6b242d48192cb8b6f2d"
+    },
+    {
+      "id": "chicken-spaghetti-exact-7",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Pinoy spaghetti and fried chicken.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pinoy_spaghetti_and_fried_chicken.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Pinoy_spaghetti_and_fried_chicken.jpg/1280px-Pinoy_spaghetti_and_fried_chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Aerous",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Aerous",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2024-05-05 23:13:13",
+      "credit": "Own work",
+      "downloadedSha256": "bdbb1c3ce7c67a14dcce8fbe8d4e902527d7b18a54829ec158f61200b573dea7"
+    }
+  ],
+  "products": [
+    {
+      "slug": "classic-cheeseburger",
+      "name": "Classic Cheeseburger",
+      "sourceId": "classic-cheeseburger-2",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "double-beef-burger",
+      "name": "Double Beef Burger",
+      "sourceId": "double-beef-burger-1",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "chicken-fillet-sandwich",
+      "name": "Chicken Fillet Sandwich",
+      "sourceId": "chicken-fillet-sandwich-2",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "smoky-bbq-burger",
+      "name": "Smoky BBQ Burger",
+      "sourceId": "smoky-bbq-burger-7",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "crispy-fried-chicken",
+      "name": "Crispy Fried Chicken",
+      "sourceId": "friedchicken-new-1",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "two-piece-chicken-meal",
+      "name": "2-Piece Chicken Meal",
+      "sourceId": "jollibee-meals-5",
+      "depicts": "dish-reference",
+      "crop": [
+        0,
+        0.13,
+        1,
+        0.82
+      ]
+    },
+    {
+      "slug": "spicy-chicken-meal",
+      "name": "Spicy Chicken Meal",
+      "sourceId": "jollibee-meals-5",
+      "depicts": "dish-reference",
+      "crop": [
+        0.26,
+        0.2,
+        0.43,
+        0.57
+      ]
+    },
+    {
+      "slug": "chicken-rice-meal",
+      "name": "Chicken Rice Meal",
+      "sourceId": "friedchicken-new-2",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "burger-steak-meal",
+      "name": "Burger Steak Meal",
+      "sourceId": "burgersteak-openverse-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "pork-sisig-bowl",
+      "name": "Pork Sisig Bowl",
+      "sourceId": "pork-sisig-new-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "chicken-teriyaki-bowl",
+      "name": "Chicken Teriyaki Bowl",
+      "sourceId": "chicken-teriyaki-bowl-1",
+      "depicts": "dish-reference",
+      "crop": [
+        0.02,
+        0.2,
+        0.73,
+        0.78
+      ]
+    },
+    {
+      "slug": "garlic-rice",
+      "name": "Garlic Rice",
+      "sourceId": "garlic-rice-1",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "filipino-style-spaghetti",
+      "name": "Filipino-Style Spaghetti",
+      "sourceId": "filipino-style-spaghetti-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "creamy-carbonara",
+      "name": "Creamy Carbonara",
+      "sourceId": "creamy-carbonara-4",
+      "depicts": "dish-reference",
+      "crop": [
+        0.03,
+        0.12,
+        0.91,
+        0.7
+      ]
+    },
+    {
+      "slug": "chicken-baked-pasta",
+      "name": "Chicken Baked Pasta",
+      "sourceId": "chicken-baked-pasta-1",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "french-fries",
+      "name": "French Fries",
+      "sourceId": "french-fries-3",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "cheesy-fries",
+      "name": "Cheesy Fries",
+      "sourceId": "cheesy-fries-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "chicken-nuggets",
+      "name": "Chicken Nuggets",
+      "sourceId": "chicken-nuggets-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "onion-rings",
+      "name": "Onion Rings",
+      "sourceId": "onion-rings-3",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "house-iced-tea",
+      "name": "House Iced Tea",
+      "sourceId": "house-iced-tea-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "mango-cooler",
+      "name": "Mango Cooler",
+      "sourceId": "mango-cooler-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "calamansi-juice",
+      "name": "Calamansi Juice",
+      "sourceId": "calamansi-juice-3",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "classic-lemonade",
+      "name": "Classic Lemonade",
+      "sourceId": "lemonade-photo-1",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "chocolate-sundae",
+      "name": "Chocolate Sundae",
+      "sourceId": "fudge-sundae-1",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "halo-halo-cup",
+      "name": "Halo-Halo Cup",
+      "sourceId": "halo-halo-cup-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "peach-mango-pie",
+      "name": "Peach Mango Pie",
+      "sourceId": "peach-mango-pie-4",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "ube-soft-serve",
+      "name": "Ube Soft Serve",
+      "sourceId": "ube-icecream-openverse-9",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "burger-fries-combo",
+      "name": "Burger & Fries Combo",
+      "sourceId": "classic-cheeseburger-2",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "chicken-spaghetti-combo",
+      "name": "Chicken & Spaghetti Combo",
+      "sourceId": "chicken-spaghetti-exact-7",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "double-burger-feast",
+      "name": "Double Burger Feast",
+      "sourceId": "double-beef-burger-1",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "family-chicken-bundle",
+      "name": "Family Chicken Bundle",
+      "sourceId": "friedchicken-new-3",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "barkada-burger-box",
+      "name": "Barkada Burger Box",
+      "sourceId": "classic-cheeseburger-2",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "family-spaghetti-tray",
+      "name": "Family Spaghetti Tray",
+      "sourceId": "filipino-style-spaghetti-0",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "bacon-cheeseburger",
+      "name": "Bacon Cheeseburger",
+      "sourceId": "classic-cheeseburger-4",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "mushroom-swiss-burger",
+      "name": "Mushroom Swiss Burger",
+      "sourceId": "mushroom-swiss-burger-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "chicken-fillet-rice-meal",
+      "name": "Chicken Fillet Rice Meal",
+      "sourceId": "chicken-fillet-rice-meal-3",
+      "depicts": "dish-reference",
+      "crop": [
+        0.05,
+        0.1,
+        0.7,
+        0.83
+      ]
+    },
+    {
+      "slug": "nuggets-rice-meal",
+      "name": "Chicken Nuggets Rice Meal",
+      "sourceId": "chicken-nuggets-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "beef-mushroom-rice-bowl",
+      "name": "Beef Mushroom Rice Bowl",
+      "sourceId": "burgersteak-openverse-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "chicken-sisig-bowl",
+      "name": "Chicken Sisig Bowl",
+      "sourceId": "chicken-sisig-bowl-5",
+      "depicts": "dish-reference",
+      "crop": [
+        0.2,
+        0.12,
+        0.7,
+        0.72
+      ]
+    },
+    {
+      "slug": "cheesy-baked-spaghetti",
+      "name": "Cheesy Baked Spaghetti",
+      "sourceId": "baked-exact-openverse-4",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "creamy-mushroom-pasta",
+      "name": "Creamy Mushroom Pasta",
+      "sourceId": "creamy-mushroom-pasta-1",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "spicy-chicken-spaghetti",
+      "name": "Spicy Chicken Spaghetti",
+      "sourceId": "spicy-chicken-spaghetti-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "loaded-bacon-fries",
+      "name": "Loaded Bacon Fries",
+      "sourceId": "loaded-bacon-fries-2",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "garlic-bread",
+      "name": "Garlic Bread",
+      "sourceId": "garlic-bread-3",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "chocolate-milkshake",
+      "name": "Chocolate Milkshake",
+      "sourceId": "chocolate-milkshake-4",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "vanilla-milkshake",
+      "name": "Vanilla Milkshake",
+      "sourceId": "vanilla-milkshake-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "caramel-sundae",
+      "name": "Caramel Sundae",
+      "sourceId": "caramel-sundae-exact-0",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "chocolate-brownie",
+      "name": "Chocolate Brownie",
+      "sourceId": "chocolate-brownie-6",
+      "depicts": "dish-reference"
+    },
+    {
+      "slug": "nuggets-fries-combo",
+      "name": "Nuggets & Fries Combo",
+      "sourceId": "chicken-nuggets-0",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "chicken-rice-drink-combo",
+      "name": "Chicken Rice & Drink Combo",
+      "sourceId": "friedchicken-new-1",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "spaghetti-drink-combo",
+      "name": "Spaghetti & Drink Combo",
+      "sourceId": "filipino-style-spaghetti-0",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "family-carbonara-tray",
+      "name": "Family Carbonara Tray",
+      "sourceId": "creamy-carbonara-4",
+      "depicts": "main-dish",
+      "crop": [
+        0.03,
+        0.12,
+        0.91,
+        0.7
+      ]
+    },
+    {
+      "slug": "chicken-pasta-party-set",
+      "name": "Chicken & Pasta Party Set",
+      "sourceId": "friedchicken-new-3",
+      "depicts": "main-dish"
+    },
+    {
+      "slug": "family-burger-chicken-box",
+      "name": "Family Burger & Chicken Box",
+      "sourceId": "classic-cheeseburger-2",
+      "depicts": "main-dish"
+    }
+  ]
+}

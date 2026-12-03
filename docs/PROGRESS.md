@@ -34,3 +34,12 @@ Supabase compatibility verification on 1 December 2026: 32 automated unit/integr
 - [x] Verify release idempotency and new combo reservations; 36 unit/integration tests passed.
 - [x] Pass five Chrome workflows, including all product images and a mobile drink combo.
 - [x] Apply the ws security patch; npm audit reports zero vulnerabilities.
+
+## Real product photographs ? 3 December 2026
+
+- [x] Preserve all 54 products, their prices, recipes and serving descriptions.
+- [x] Replace all 162 generated-image variants with reviewed real photographs.
+- [x] Use one main-dish photograph for combos and family meals, as requested.
+- [x] Record source authors, reusable licenses and source checksums for 41 real photographs.
+- [x] Add public photo attribution links and remove the retired generation-prompt file.
+- [x] Pass 36 unit/integration checks, five Chrome workflows, lint and the production build for the real-photo update.

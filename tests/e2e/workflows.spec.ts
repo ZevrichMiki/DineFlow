@@ -179,7 +179,7 @@ test('Cashier and kitchen accounts cannot enter administrator pages', async ({ b
   }
 });
 
-test('All 54 product photos load and a new drink combo works on mobile', async ({
+test('All 54 real product photos, mobile combo checkout and source credits work', async ({
   page,
   request,
 }) => {
@@ -228,4 +228,15 @@ test('All 54 product photos load and a new drink combo works on mobile', async (
   await page.getByRole('link', { name: 'Continue to checkout' }).click();
   await expect(page.getByRole('button', { name: 'Place my order', exact: true })).toBeEnabled();
   await expect(page.locator('main')).toContainText('249.00');
+  await page.goto('/photo-credits#nuggets-fries-combo');
+  await expect(page.getByRole('heading', { name: 'Photo credits', exact: true })).toBeVisible();
+  await expect(page.locator('.photo-credit-card')).toHaveCount(54);
+  const credit = page.locator('#nuggets-fries-combo');
+  await expect(credit).toContainText('Main dish shown');
+  await expect(credit.getByRole('link').first()).toHaveAttribute('href', /^https:/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(
+    true,
+  );
+  await credit.scrollIntoViewIfNeeded();
+  await page.screenshot({ path: 'outputs/screenshots/photo-credits-mobile.png', fullPage: false });
 });

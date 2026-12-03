@@ -49,22 +49,31 @@ test('Expanded menu has six distinct products per category and valid inventory r
   assert.equal(catalogProducts.find((p) => p.slug === 'family-chicken-bundle')!.recipe.chicken, 6);
 });
 
-test('Every menu item has its own photograph and three valid responsive WebP files', async () => {
-  const prompts = JSON.parse(await readFile('docs/assets/product-image-prompts.json', 'utf8'));
+test('All 54 products use sourced real photographs and valid responsive WebP files', async () => {
   const manifest = JSON.parse(await readFile('docs/assets/product-image-manifest.json', 'utf8'));
-  assert.equal(prompts.products.length, 54);
+  assert.equal(manifest.mediaType, 'real-photographs');
+  const credits = JSON.parse(await readFile('client/src/data/product-photo-credits.json', 'utf8'));
+  assert.equal(credits.products.length, 54);
+  const sourceIds = new Set(manifest.sources.map((source: { id: string }) => source.id));
+  assert.equal(sourceIds.size, manifest.sources.length);
+  for (const source of manifest.sources) {
+    assert.equal(source.type, 'photograph');
+    assert.equal(source.visuallyReviewed, true);
+    assert(source.author && source.title && source.downloadedSha256);
+    assert.match(source.pageUrl, /^https:\/\//);
+    assert.match(source.licenseUrl, /^https:\/\/creativecommons\.org\//);
+    assert.match(source.license, /^(CC BY(?:-SA)? (?:2\.0|2\.5|3\.0|4\.0)|CC0|Public domain)$/);
+  }
   assert.equal(manifest.products.length, 54);
-  const originals = new Set<string>();
   for (const product of catalogProducts) {
     const entry = manifest.products.find((image: { slug: string }) => image.slug === product.slug);
     assert(entry, product.name);
-    assert(
-      prompts.products.some(
-        (image: { slug: string; name: string }) =>
-          image.slug === product.slug && image.name === product.name,
-      ),
+    assert(sourceIds.has(entry.sourceId), product.name);
+    const attribution = credits.products.find(
+      (image: { slug: string }) => image.slug === product.slug,
     );
-    originals.add(entry.originalSha256);
+    assert.equal(attribution.sourceId, entry.sourceId);
+    if (product.category >= 7) assert.equal(entry.depicts, 'main-dish');
     assert.equal(entry.variants.length, 3);
     assert.equal(entry.variants[2].url, catalogImage(product.slug));
     for (const variant of entry.variants) {
@@ -77,5 +86,4 @@ test('Every menu item has its own photograph and three valid responsive WebP fil
       assert(buffer.length < 160000, `${variant.url} should stay light enough for the menu`);
     }
   }
-  assert.equal(originals.size, 54, 'Product photos must be unique.');
 });
