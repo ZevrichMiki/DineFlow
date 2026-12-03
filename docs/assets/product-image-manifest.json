@@ -1,217 +1,167 @@
 {
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-04",
   "mediaType": "real-photographs",
   "note": "Real photographs of the corresponding dishes. Combo and family-meal images show the main dish, as requested. Menu descriptions state the complete inclusions and serving counts.",
   "sources": [
     {
-      "id": "classic-cheeseburger-2",
+      "id": "pexels-1556698",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Cheeseburger With Lettuce, Tomato and Onion free creative commons (4006382370).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheeseburger_With_Lettuce,_Tomato_and_Onion_free_creative_commons_(4006382370).jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cheeseburger_With_Lettuce%2C_Tomato_and_Onion_free_creative_commons_%284006382370%29.jpg/1280px-Cheeseburger_With_Lettuce%2C_Tomato_and_Onion_free_creative_commons_%284006382370%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Pink Sherbet Photography from USA",
-      "authorUrl": "https://www.flickr.com/people/40645538@N00",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "takenOn": "2009-10-12 14:46",
-      "credit": "Cheeseburger With Lettuce, Tomato and Onion free creative commons",
-      "downloadedSha256": "92a0a8c7b2b39d0ecedadd090b49bf73889daa3c57138696cbe523aa23d0d144"
-    },
-    {
-      "id": "double-beef-burger-1",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "McDonald's McDouble burger.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:McDonald%27s_McDouble_burger.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/McDonald%27s_McDouble_burger.jpg/1280px-McDonald%27s_McDouble_burger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Evan-Amos",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Evan-Amos",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "takenOn": "2011-11-05",
-      "credit": "Own work",
-      "downloadedSha256": "295e712efd75ea8361d202c0f43d5df801c86e31690ae6cb67866c49356d50d1"
-    },
-    {
-      "id": "chicken-fillet-sandwich-2",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "McDonalds Buttermilk Crispy Chicken Sandwich.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:McDonalds_Buttermilk_Crispy_Chicken_Sandwich.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/McDonalds_Buttermilk_Crispy_Chicken_Sandwich.jpg/1280px-McDonalds_Buttermilk_Crispy_Chicken_Sandwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Checkingfax",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Checkingfax",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "takenOn": "21 September 2016 (according to Exif data)",
-      "credit": "Own work",
-      "downloadedSha256": "72cd5bdfa7022c6024271823c87cc8b42d0a4cd8b3bbdb8acebe3ed81f9d0114"
-    },
-    {
-      "id": "smoky-bbq-burger-7",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Burger 3.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Burger_3.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Burger_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "author": "Personal Creations",
+      "title": "Close-up Photo of a Cheeseburger",
+      "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-a-cheeseburger-1556698/",
+      "downloadUrl": "https://images.pexels.com/photos/1556698/pexels-photo-1556698.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Daniel Reche",
       "authorUrl": "",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "takenOn": "2016-07-19",
-      "credit": "https://www.flickr.com/photos/personalcreations/27801929444/",
-      "downloadedSha256": "ef0bbd67faaccb909c97bab2137ea1cd9a43dc08d2e58f44aa2c9cb2a041ff1d"
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Jul 27, 2016",
+      "camera": "NIKON D610",
+      "credit": "Daniel Reche / Pexels",
+      "downloadedSha256": "143db1a07fd7983e7992611a29cb4fa167c5805737ee1706b904a572bcb990f5"
     },
     {
-      "id": "classic-cheeseburger-4",
+      "id": "pexels-2089717",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Bacon Cheeseburger on plate.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bacon_Cheeseburger_on_plate.JPG",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bacon_Cheeseburger_on_plate.JPG/1280px-Bacon_Cheeseburger_on_plate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Ceeseven",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Ceeseven",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "takenOn": "2016-04-30 11:31:51",
-      "credit": "Own work",
-      "downloadedSha256": "68464503769a95816f217bab2d3a57895e824347c9b8a6defdd55d63c3ac1042"
+      "title": "Cheeseburger on Table",
+      "pageUrl": "https://www.pexels.com/photo/cheeseburger-on-table-2089717/",
+      "downloadUrl": "https://images.pexels.com/photos/2089717/pexels-photo-2089717.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Adrian Dorobantu",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "",
+      "camera": "",
+      "credit": "Adrian Dorobantu / Pexels",
+      "downloadedSha256": "6a7fc219c4ab1f0320248d54e3722d85f9641045f435908a2eef51690862f091"
     },
     {
-      "id": "mushroom-swiss-burger-0",
+      "id": "pexels-19737927",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Swiss cheeseburger with mushroom sauce.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Swiss_cheeseburger_with_mushroom_sauce.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Swiss_cheeseburger_with_mushroom_sauce.jpg/1280px-Swiss_cheeseburger_with_mushroom_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "jeffreyw",
-      "authorUrl": "https://www.flickr.com/people/7927684@N03",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "takenOn": "2011-02-11 17:13",
-      "credit": "Mmm...Swiss cheese burger with mushroom sauce Uploaded by Fæ",
-      "downloadedSha256": "fc1687ce284891daa5be08e716401952a103b23f45feb15b39ef4378311d24c1"
+      "title": "Close-up of a Chicken Burger with Lettuce and Tomato",
+      "pageUrl": "https://www.pexels.com/photo/close-up-of-a-chicken-burger-with-lettuce-and-tomato-19737927/",
+      "downloadUrl": "https://images.pexels.com/photos/19737927/pexels-photo-19737927.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Manav Chahal",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Mar 10, 2018",
+      "camera": "ILCE-7M3",
+      "credit": "Manav Chahal / Pexels",
+      "downloadedSha256": "6724d7505d8804fdecf60311fdd5855aff078a43addbb05410aa39da6406e10f"
     },
     {
-      "id": "friedchicken-new-1",
+      "id": "pexels-2702674",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Fried Chicken (Unsplash).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fried_Chicken_(Unsplash).jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Fried_Chicken_%28Unsplash%29.jpg/1280px-Fried_Chicken_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Brian Chan tigerrulezzz",
-      "authorUrl": "https://unsplash.com/@tigerrulezzz",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "takenOn": "2015-03-20",
-      "credit": "https://unsplash.com/photos/NbXjZomyNEM Image at the Wayback Machine Gallery at the Wayback Machine",
-      "downloadedSha256": "6ed863d5ed13d775171acf9012c4a6b23ba4a6c2eda14406dea65bc885e46733"
+      "title": "Burger With Sliced Vegetables Close-up Photography",
+      "pageUrl": "https://www.pexels.com/photo/burger-with-sliced-vegetables-close-up-photography-2702674/",
+      "downloadUrl": "https://images.pexels.com/photos/2702674/pexels-photo-2702674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Anna Tukhfatullina Food Photographer/Stylist",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Feb 20, 2018",
+      "camera": "Canon EOS 5D Mark III",
+      "credit": "Anna Tukhfatullina Food Photographer/Stylist / Pexels",
+      "downloadedSha256": "79103ebf12835cd89c858f39f6dd0eb9c949101d17008f34fe57c7b252443f95"
     },
     {
-      "id": "jollibee-meals-5",
+      "id": "pexels-10560076",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "2pcs Chicken Joy Bohol.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:2pcs_Chicken_Joy_Bohol.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/2pcs_Chicken_Joy_Bohol.jpg/1280px-2pcs_Chicken_Joy_Bohol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "punctuated from Los Angeles",
-      "authorUrl": "https://www.flickr.com/people/8567662@N02",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "takenOn": "2011-05-06 09:32",
-      "credit": "Flickr",
-      "downloadedSha256": "1471d572d1b15d7d386f615d9e2e3d94c7238a51287b1860b035ca7cb69ad302"
+      "title": "Hamburger on Plate",
+      "pageUrl": "https://www.pexels.com/photo/hamburger-on-plate-10560076/",
+      "downloadUrl": "https://images.pexels.com/photos/10560076/pexels-photo-10560076.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Ata Ebem",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Dec 6, 2021",
+      "camera": "Canon EOS 200D",
+      "credit": "Ata Ebem / Pexels",
+      "downloadedSha256": "5fb47847f9714597b29df3b863d35ec57866f84fd1097b5370296ee3668a72de"
     },
     {
-      "id": "friedchicken-new-2",
+      "id": "pexels-3926125",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Fried drumstick and wing chicken 1.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fried_drumstick_and_wing_chicken_1.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Fried_drumstick_and_wing_chicken_1.jpg/1280px-Fried_drumstick_and_wing_chicken_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Photographer not recorded; uploaded by Baoothersks",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Baoothersks",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "takenOn": "Capture date not recorded; uploaded to Commons on 8 November 2020",
-      "credit": "CC0 self-publication. The Commons page does not identify a photographer; upload metadata identifies Baoothersks as the uploader.",
-      "downloadedSha256": "fd3444fcd88029465b3e9a1ced00fe8aa6bcf35f76552bbbe652317e0eaf6656"
+      "title": "Fried Chicken On A Plate",
+      "pageUrl": "https://www.pexels.com/photo/fried-chicken-on-a-plate-3926125/",
+      "downloadUrl": "https://images.pexels.com/photos/3926125/pexels-photo-3926125.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "bishop tamrakar",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Dec 26, 2019",
+      "camera": "Canon EOS 7D",
+      "credit": "bishop tamrakar / Pexels",
+      "downloadedSha256": "752a51ca52ec16ea33f08032f43a2aa7fa3d084b5603c8024b16f21a64ee72d8"
     },
     {
-      "id": "chicken-fillet-rice-meal-3",
+      "id": "pexels-12916867",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Simple Chicken Fillet with Rice and a bowl of soup.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Simple_Chicken_Fillet_with_Rice_and_a_bowl_of_soup.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Simple_Chicken_Fillet_with_Rice_and_a_bowl_of_soup.jpg/1280px-Simple_Chicken_Fillet_with_Rice_and_a_bowl_of_soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Sinchen.Lin",
-      "authorUrl": "https://www.flickr.com/photos/linsinchen/",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "takenOn": "2017-02-18 11:58:09",
-      "credit": "https://www.flickr.com/photos/linsinchen/32896951480/",
-      "downloadedSha256": "bae2c5fada364c9da5f409b192a0e1d994148a55c8bfd16e1a36a34219087d3a"
+      "title": "Fried Chicken and White Rice on a Plate",
+      "pageUrl": "https://www.pexels.com/photo/fried-chicken-and-white-rice-on-a-plate-12916867/",
+      "downloadUrl": "https://images.pexels.com/photos/12916867/pexels-photo-12916867.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Denys Gromov",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "",
+      "camera": "",
+      "credit": "Denys Gromov / Pexels",
+      "downloadedSha256": "4aaa15081a7eb0646cb1b98a23b855862a4970bd208c2edb4c01f59436cf5d80"
     },
     {
-      "id": "burgersteak-openverse-0",
+      "id": "pexels-18188572",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Comfort food - Burger Steak with Mushroom Gravy and Soft Rice from Jollibee #pinoystyle",
-      "pageUrl": "https://www.flickr.com/photos/51854834@N00/10771330525",
-      "downloadUrl": "https://live.staticflickr.com/3701/10771330525_f2b61bdb21.jpg",
-      "author": "raramaurina",
-      "authorUrl": "https://www.flickr.com/photos/51854834@N00",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "takenOn": "Date shown on original photographer page",
-      "credit": "\"Comfort food - Burger Steak with Mushroom Gravy and Soft Rice from Jollibee #pinoystyle\" by raramaurina is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
-      "downloadedSha256": "802dc82e174b51d844285876644572f39abf9c044bd42afa4a172bf3a7e7aa03"
+      "title": "Fried Chicken Nuggets",
+      "pageUrl": "https://www.pexels.com/photo/fried-chicken-nuggets-18188572/",
+      "downloadUrl": "https://images.pexels.com/photos/18188572/pexels-photo-18188572.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Vilnis Husko",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "",
+      "camera": "",
+      "credit": "Vilnis Husko / Pexels",
+      "downloadedSha256": "ee5e7226270be9a53532c8b0a8ec4d2b17883150c81332bc660dcf2472fac447"
     },
     {
-      "id": "pork-sisig-new-0",
+      "id": "pexels-32754807",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Philippine Sisig.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Philippine_Sisig.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Philippine_Sisig.jpg/1280px-Philippine_Sisig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Theglennpalacio",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Theglennpalacio",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "takenOn": "2015-03-06 19:14:14",
-      "credit": "Own work",
-      "downloadedSha256": "e26b8436afe273510bbe9713d1730ff96e42cc178574fb9f85ce61dadd0c6b17"
+      "title": "Exquisite Sisig Dish with Citrus Garnish",
+      "pageUrl": "https://www.pexels.com/photo/exquisite-sisig-dish-with-citrus-garnish-32754807/",
+      "downloadUrl": "https://images.pexels.com/photos/32754807/pexels-photo-32754807.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Deane Bayas",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "May 4, 2025",
+      "camera": "X-H2S",
+      "credit": "Deane Bayas / Pexels",
+      "downloadedSha256": "29e3a5ae4b9250cf496dda8579e61a98a2ac781f35ec4cd69ede3b5b8299270c"
     },
     {
-      "id": "chicken-sisig-bowl-5",
+      "id": "pexels-15985538",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Chicken Sisig, Mar 2024.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Sisig,_Mar_2024.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Chicken_Sisig%2C_Mar_2024.jpg/1280px-Chicken_Sisig%2C_Mar_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Ralff Nestor Nacor",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Ralffralff",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "takenOn": "2024-03-01 12:06:20",
-      "credit": "Own work",
-      "downloadedSha256": "931ec52d50d07d0d03ecab12b463c1175f3ff2666638785fa6cca55749a02cba"
-    },
-    {
-      "id": "chicken-teriyaki-bowl-1",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Chicken Teriyaki (with rice and slaw) at Toshi’s Teriyaki Grill, Seattle, Washington.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Teriyaki_(with_rice_and_slaw)_at_Toshi%E2%80%99s_Teriyaki_Grill,_Seattle,_Washington.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Chicken_Teriyaki_%28with_rice_and_slaw%29_at_Toshi%E2%80%99s_Teriyaki_Grill%2C_Seattle%2C_Washington.jpg/1280px-Chicken_Teriyaki_%28with_rice_and_slaw%29_at_Toshi%E2%80%99s_Teriyaki_Grill%2C_Seattle%2C_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Zheng Zhou",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Zheng_Zhou",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "takenOn": "2024-06-17 13:26:35",
-      "credit": "Own work",
-      "downloadedSha256": "24cc93bb51aa53fb3a4f705bb0c1e85466336400a8c767c2ec0d2c2a440a606e"
+      "title": "Slices of Katsu Teriyaki and White Rice in a Bowl",
+      "pageUrl": "https://www.pexels.com/photo/slices-of-katsu-teriyaki-and-white-rice-in-a-bowl-15985538/",
+      "downloadUrl": "https://images.pexels.com/photos/15985538/pexels-photo-15985538.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Cohesion Singapore",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Dec 31, 2022",
+      "camera": "Canon EOS 6D",
+      "credit": "Cohesion Singapore / Pexels",
+      "downloadedSha256": "398408de51a3bccc596e2a68ed28c93ccfdd94b938c0a26d46f55db17cb69991"
     },
     {
       "id": "garlic-rice-1",
@@ -229,109 +179,131 @@
       "downloadedSha256": "87497967bbaac861d9c96961620f2d68873fc811f58a4ba68e6d17a293afaba3"
     },
     {
-      "id": "filipino-style-spaghetti-0",
+      "id": "chicken-sisig-bowl-5",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Filipino style spaghetti.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Filipino_style_spaghetti.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Filipino_style_spaghetti.jpg/1280px-Filipino_style_spaghetti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "RightCowLeftCoast",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:RightCowLeftCoast",
+      "title": "Chicken Sisig, Mar 2024.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Sisig,_Mar_2024.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Chicken_Sisig%2C_Mar_2024.jpg/1280px-Chicken_Sisig%2C_Mar_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ralff Nestor Nacor",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Ralffralff",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "takenOn": "2017-11-20 21:18:18",
+      "takenOn": "2024-03-01 12:06:20",
       "credit": "Own work",
-      "downloadedSha256": "95c677552fe928ad952c512e3102e891011871213824005d308d7d2931eb7f52"
+      "downloadedSha256": "931ec52d50d07d0d03ecab12b463c1175f3ff2666638785fa6cca55749a02cba"
     },
     {
-      "id": "creamy-carbonara-4",
+      "id": "pexels-7094340",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Creamy bacon carbonara31.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Creamy_bacon_carbonara31.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Creamy_bacon_carbonara31.jpg/1280px-Creamy_bacon_carbonara31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Zarate123",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Zarate123",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "takenOn": "2023-02-24 15:32:16",
-      "credit": "Own work",
-      "downloadedSha256": "8c54e2891b31aaf05d20f9f89bd2639e6ea9b257030a6b10d5a5f8f5213bc496"
-    },
-    {
-      "id": "chicken-baked-pasta-1",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Baked chicken steak pasta with tomato sauce.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Baked_chicken_steak_pasta_with_tomato_sauce.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Baked_chicken_steak_pasta_with_tomato_sauce.jpg/1280px-Baked_chicken_steak_pasta_with_tomato_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Apeach316",
+      "title": "A Spaghetti with Parmesan Cheese on a Ceramic Plate",
+      "pageUrl": "https://www.pexels.com/photo/a-spaghetti-with-parmesan-cheese-on-a-ceramic-plate-7094340/",
+      "downloadUrl": "https://images.pexels.com/photos/7094340/pexels-photo-7094340.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Muhammed Emin TOPALOĞLU",
       "authorUrl": "",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "takenOn": "2019-12-09 12:45:59",
-      "credit": "https://www.flickr.com/photos/164848124@N08/49192434857/",
-      "downloadedSha256": "75e5d88dccb80bcc772f683f8dc7c409bbff24443bba3176b1df5dc9b5625891"
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Jun 11, 2020",
+      "camera": "Canon EOS 2000D",
+      "credit": "Muhammed Emin TOPALOĞLU / Pexels",
+      "downloadedSha256": "bd9c920c1f3858253749ad8f13e2fc0753a394280e0565962adc3086520fd344"
     },
     {
-      "id": "baked-exact-openverse-4",
+      "id": "pexels-12557543",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "baked spaghetti",
-      "pageUrl": "https://www.flickr.com/photos/45875023@N05/5088842470",
-      "downloadUrl": "https://live.staticflickr.com/4148/5088842470_c3750c08a6_b.jpg",
-      "author": "mrsrobot0",
-      "authorUrl": "https://www.flickr.com/photos/45875023@N05",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "takenOn": "Date shown on original photographer page",
-      "credit": "\"baked spaghetti\" by mrsrobot0 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
-      "downloadedSha256": "0a30e63d455a7aa6cdec153358e5408284a4ecb15ca8e7569957bb74e219e847"
-    },
-    {
-      "id": "creamy-mushroom-pasta-1",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Creamy Mushroom Pasta.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Creamy_Mushroom_Pasta.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Creamy_Mushroom_Pasta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "author": "Sharon Chen",
+      "title": "Overhead Shot of a Plate of Carbonara",
+      "pageUrl": "https://www.pexels.com/photo/overhead-shot-of-a-plate-of-carbonara-12557543/",
+      "downloadUrl": "https://images.pexels.com/photos/12557543/pexels-photo-12557543.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Alejandro Aznar",
       "authorUrl": "",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "takenOn": "2018-09-15 01:21:25",
-      "credit": "http://www.foodista.com/recipe/342ZJ7MC/creamy-mushroom-pasta-recipe",
-      "downloadedSha256": "68901a7940313bf0f1d5b3c8b8f287c628a8981a4f77f306668ab96f80e69004"
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Jun 9, 2022",
+      "camera": "NIKON D610",
+      "credit": "Alejandro Aznar / Pexels",
+      "downloadedSha256": "12c5c03f3599b8258bcd2c0e1ea983f3010a309035a90e69b8eb629f8752e3da"
     },
     {
-      "id": "spicy-chicken-spaghetti-0",
+      "id": "pexels-16966992",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Phoenix chicken spaghetti dish Old Spaghetti Factory restaurant.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_chicken_spaghetti_dish_Old_Spaghetti_Factory_restaurant.JPG",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Phoenix_chicken_spaghetti_dish_Old_Spaghetti_Factory_restaurant.JPG/1280px-Phoenix_chicken_spaghetti_dish_Old_Spaghetti_Factory_restaurant.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Tomwsulcer",
-      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Tomwsulcer&amp;action=edit&amp;redlink=1",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "takenOn": "2015-03-18 22:35:34",
-      "credit": "Own work",
-      "downloadedSha256": "29615e4492a2327b4e9ace7fe9dd8b408e2c6987d2cdbe4466e754a2679cb426"
+      "title": "Meal on Plate",
+      "pageUrl": "https://www.pexels.com/photo/meal-on-plate-16966992/",
+      "downloadUrl": "https://images.pexels.com/photos/16966992/pexels-photo-16966992.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Valeria Boltneva",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "May 20, 2023",
+      "camera": "Canon EOS R5",
+      "credit": "Valeria Boltneva / Pexels",
+      "downloadedSha256": "85290686babb729d3753391be9855f456e46ffe3365474a9aa2d255d44a11746"
     },
     {
-      "id": "french-fries-3",
+      "id": "pexels-14930731",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "French Fries.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/French_Fries.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "author": "StockSnap",
-      "authorUrl": "https://pixabay.com/users/stocksnap-894430/",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "takenOn": "2014-11-18",
-      "credit": "pixabay.com/photos/french-fries-salt-food-brown-food-923687/",
-      "downloadedSha256": "fabdabea1f924f6abaa38070d6e81f86dcf8ec32ca64db1225f1cf59333aeba6"
+      "title": "A foil pan with pasta and cheese on top",
+      "pageUrl": "https://www.pexels.com/photo/a-foil-pan-with-pasta-and-cheese-on-top-14930731/",
+      "downloadUrl": "https://images.pexels.com/photos/14930731/pexels-photo-14930731.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Shameel mukkath",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Dec 26, 2022",
+      "camera": "Canon EOS R",
+      "credit": "Shameel mukkath / Pexels",
+      "downloadedSha256": "0402673af98186d17f8f02d6232f9c7dd549f4b8154f47989598e2fd11719f87"
+    },
+    {
+      "id": "pexels-14930718",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "A black plate with pasta and mushrooms",
+      "pageUrl": "https://www.pexels.com/photo/a-black-plate-with-pasta-and-mushrooms-14930718/",
+      "downloadUrl": "https://images.pexels.com/photos/14930718/pexels-photo-14930718.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Shameel mukkath",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Dec 26, 2022",
+      "camera": "Canon EOS R",
+      "credit": "Shameel mukkath / Pexels",
+      "downloadedSha256": "9a3b4f48896deaf292f1e234de90d2f21bf7b0283484fb4fe800e60744afe22d"
+    },
+    {
+      "id": "pexels-13443376",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Chicken Parmigiana",
+      "pageUrl": "https://www.pexels.com/photo/chicken-parmigiana-13443376/",
+      "downloadUrl": "https://images.pexels.com/photos/13443376/pexels-photo-13443376.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Reynaldo Yodia",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Nov 14, 2021",
+      "camera": "M2007J20CG",
+      "credit": "Reynaldo Yodia / Pexels",
+      "downloadedSha256": "863b7b7a4b85d8db8ef98bbcd0540b3f4d70d3e1a20016100f554e4bf02baec0"
+    },
+    {
+      "id": "pexels-28992238",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Crispy French Fries in Basket with Ketchup",
+      "pageUrl": "https://www.pexels.com/photo/crispy-french-fries-in-basket-with-ketchup-28992238/",
+      "downloadUrl": "https://images.pexels.com/photos/28992238/pexels-photo-28992238.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "pedro furtado",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Oct 17, 2024",
+      "camera": "ILCE-7M3",
+      "credit": "pedro furtado / Pexels",
+      "downloadedSha256": "e7d5a82ca098ea40e7701ae773862f41f278231966593af33da25e81bc615238"
     },
     {
       "id": "cheesy-fries-0",
@@ -349,94 +321,84 @@
       "downloadedSha256": "ac4f6ca65b42d11c4891076ab4338aea2d26615567bc2eba4104e851e661df92"
     },
     {
-      "id": "chicken-nuggets-0",
+      "id": "pexels-37140049",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Chicken Nuggets.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Chicken_Nuggets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "author": "James Palinsad",
+      "title": "Crispy Onion Rings with Dipping Sauce on Rustic Tray",
+      "pageUrl": "https://www.pexels.com/photo/crispy-onion-rings-with-dipping-sauce-on-rustic-tray-37140049/",
+      "downloadUrl": "https://images.pexels.com/photos/37140049/pexels-photo-37140049.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Anya Dunes",
       "authorUrl": "",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "takenOn": "2013-09-23 15:58:10",
-      "credit": "https://web.archive.org/web/20211211233758/https://www.flickr.com/photos/99329675@N02/11064781215",
-      "downloadedSha256": "8a6c84027371a99490e71e556e21665d878adcbfd4bafbf201d4884c3f82d59a"
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Feb 27, 2026",
+      "camera": "iPhone 13 Pro Max",
+      "credit": "Anya Dunes / Pexels",
+      "downloadedSha256": "e210d53a0dee1f3f4174ab81c5113d58594aa932907b313bfd8ef29e5c2e19ab"
     },
     {
-      "id": "onion-rings-3",
+      "id": "pexels-17035133",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Onion rings 2.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Onion_rings_2.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Onion_rings_2.jpg/1280px-Onion_rings_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Radhika41",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Radhika41",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "takenOn": "11 October 2022 (according to Exif data)",
-      "credit": "Own work",
-      "downloadedSha256": "e14535c57c3034c0f68a574fa8941fc1bdf718758698cf64fd8889cd33615751"
-    },
-    {
-      "id": "loaded-bacon-fries-2",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Cheese Fries and Bacon.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheese_Fries_and_Bacon.JPG",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Cheese_Fries_and_Bacon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "author": "Davidcaballero864",
-      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Davidcaballero864&amp;action=edit&amp;redlink=1",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "takenOn": "2013-10-04 19:11:29",
-      "credit": "Own work",
-      "downloadedSha256": "61ee62c72cc430cd38362b7d786ddd0f3759969b178b68343a6f7c1cbcd650e4"
-    },
-    {
-      "id": "garlic-bread-3",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Garlic bread - on plate, ready to eat.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Garlic_bread_-_on_plate,_ready_to_eat.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Garlic_bread_-_on_plate%2C_ready_to_eat.jpg/1280px-Garlic_bread_-_on_plate%2C_ready_to_eat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Infrogmation of New Orleans",
+      "title": "Fries in Melted Cheese",
+      "pageUrl": "https://www.pexels.com/photo/fries-in-melted-cheese-17035133/",
+      "downloadUrl": "https://images.pexels.com/photos/17035133/pexels-photo-17035133.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Valeria Boltneva",
       "authorUrl": "",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "takenOn": "2024-11-27 16:34:28",
-      "credit": "https://www.flickr.com/photos/infrogmation/54169209458/",
-      "downloadedSha256": "98f05d3bf6500f8fb60201425536539cb2f2c6088c8e4c65ceaff79548ae134a"
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "May 12, 2023",
+      "camera": "Canon EOS R5",
+      "credit": "Valeria Boltneva / Pexels",
+      "downloadedSha256": "c3e5f03fa76826bb85df7d3bbc11f5b5ce0e1104e4df84364064a26e7a6c92d7"
     },
     {
-      "id": "house-iced-tea-0",
+      "id": "pexels-27126839",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Glass of Iced Tea.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Glass_of_Iced_Tea.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Glass_of_Iced_Tea.jpg/1280px-Glass_of_Iced_Tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "No machine-readable author provided. Zantastik~commonswiki assumed (based on copyright claims).",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Zantastik~commonswiki",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "takenOn": "20 March 2005 (according to Exif data)",
-      "credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
-      "downloadedSha256": "cf39736074b94d0d607533dee1f2692e85c9b28526957d1996701b022d7d5c4e"
-    },
-    {
-      "id": "mango-cooler-0",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Glass of Mango Juice.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Glass_of_Mango_Juice.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Glass_of_Mango_Juice.jpg/1280px-Glass_of_Mango_Juice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Lisa Pinehill",
+      "title": "Cream Cheese Garlic Bread on a Plate",
+      "pageUrl": "https://www.pexels.com/photo/cream-cheese-garlic-bread-on-a-plate-27126839/",
+      "downloadUrl": "https://images.pexels.com/photos/27126839/pexels-photo-27126839.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Vitor Diniz",
       "authorUrl": "",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "takenOn": "2013-01-20",
-      "credit": "https://www.flickr.com/photos/ginkgraph/8397119665/in/photolist-dN2r8g-fKJJfK-7XpPMg-eP6vFt-9s7nŭ-jSvMds-dna8BB/",
-      "downloadedSha256": "b337aa23f688a4246f685764276d820d5a2bd2c723133e890d283dce32389474"
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "",
+      "camera": "",
+      "credit": "Vitor Diniz / Pexels",
+      "downloadedSha256": "ed381332241be00da267555a432cd2404967939756f2c45b51e833f53eb2769d"
+    },
+    {
+      "id": "pexels-18263138",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Glass of Iced Tea",
+      "pageUrl": "https://www.pexels.com/photo/glass-of-iced-tea-18263138/",
+      "downloadUrl": "https://images.pexels.com/photos/18263138/pexels-photo-18263138.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Ebru DOĞAN",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "",
+      "camera": "",
+      "credit": "Ebru DOĞAN / Pexels",
+      "downloadedSha256": "9793ccd52f19a600e429ef3e4f86d944b9e08be7798af8ae9e09c01bf41da5bf"
+    },
+    {
+      "id": "pexels-17612822",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "A glass of mango juice with a spoon and a piece of fruit",
+      "pageUrl": "https://www.pexels.com/photo/a-glass-of-mango-juice-with-a-spoon-and-a-piece-of-fruit-17612822/",
+      "downloadUrl": "https://images.pexels.com/photos/17612822/pexels-photo-17612822.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Shameel mukkath",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Jul 15, 2023",
+      "camera": "Canon EOS R",
+      "credit": "Shameel mukkath / Pexels",
+      "downloadedSha256": "455127586782132c94fca5be06ffa70f6635e3acbc04a7207cdcf48f758b182b"
     },
     {
       "id": "calamansi-juice-3",
@@ -454,79 +416,68 @@
       "downloadedSha256": "121b2a41177b81f740808bc1bccca7bda57cdf65f4f18d244b096fb2a25ad3fe"
     },
     {
-      "id": "lemonade-photo-1",
+      "id": "pexels-11161394",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "LemonadeJuly2006.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:LemonadeJuly2006.JPG",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/LemonadeJuly2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "author": "User:Polylerus",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Polylerus",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "takenOn": "2006-07-19",
-      "credit": "Own work",
-      "downloadedSha256": "de7f2829728471a81ddb5477d4cfd3ded38c854d7e06d5740be3fbf7612660a1"
+      "title": "Drinking Glass with Lemonade",
+      "pageUrl": "https://www.pexels.com/photo/drinking-glass-with-lemonade-11161394/",
+      "downloadUrl": "https://images.pexels.com/photos/11161394/pexels-photo-11161394.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Shameel mukkath",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "",
+      "camera": "",
+      "credit": "Shameel mukkath / Pexels",
+      "downloadedSha256": "36ac0ca0346ceb7c793ceffb8e57c1012c5b0c65daa6e5369ef41bf8318855d2"
     },
     {
-      "id": "chocolate-milkshake-4",
+      "id": "pexels-3727250",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Chocolate Milkshake (52354323549).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_Milkshake_(52354323549).jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Chocolate_Milkshake_%2852354323549%29.jpg/1280px-Chocolate_Milkshake_%2852354323549%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Steve Rainwater from Irving, US",
-      "authorUrl": "https://www.flickr.com/people/8386148@N06",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "takenOn": "2022-09-10 20:42",
-      "credit": "2022-09-12_10-27-39",
-      "downloadedSha256": "f1e45bb0f037cb13953ed3ceeb64f34257bfa60584a2243298b1adacd7d662f5"
+      "title": "Chocolate Milkshake",
+      "pageUrl": "https://www.pexels.com/photo/chocolate-milkshake-3727250/",
+      "downloadUrl": "https://images.pexels.com/photos/3727250/pexels-photo-3727250.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Horizon Content",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Jan 31, 2020",
+      "camera": "Canon EOS REBEL T3i",
+      "credit": "Horizon Content / Pexels",
+      "downloadedSha256": "96fc54314f63aa69b837e6f74ff39ae97792633155c2e352d224bef9e3a41434"
     },
     {
-      "id": "vanilla-milkshake-0",
+      "id": "pexels-28525197",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Vanilla milkshake at Lunchbox Laboratories.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_milkshake_at_Lunchbox_Laboratories.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Vanilla_milkshake_at_Lunchbox_Laboratories.jpg/1280px-Vanilla_milkshake_at_Lunchbox_Laboratories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "jencu from bay area, usa",
-      "authorUrl": "https://www.flickr.com/people/10581108@N00",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "takenOn": "2009-05-03 12:50",
-      "credit": "vanilla milkshake Uploaded by JohnnyMrNinja",
-      "downloadedSha256": "8cc791c4591b8df3bf43b9fef701a7d8f8e5bfa7ad1d3a2c1c065311bc03c85e"
+      "title": "Refreshing Vanilla Milkshake on Wooden Table",
+      "pageUrl": "https://www.pexels.com/photo/refreshing-vanilla-milkshake-on-wooden-table-28525197/",
+      "downloadUrl": "https://images.pexels.com/photos/28525197/pexels-photo-28525197.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Alejandro Aznar",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Aug 28, 2024",
+      "camera": "ILCE-6400",
+      "credit": "Alejandro Aznar / Pexels",
+      "downloadedSha256": "e66d78993e568536e7f86e69d55fc7affdc4c57e82c842e1ac55d516a18aa0f7"
     },
     {
-      "id": "fudge-sundae-1",
+      "id": "pexels-37088097",
       "type": "photograph",
       "visuallyReviewed": true,
-      "title": "Tony's Cable Car Restaurant Hot Fudge Sundae (28440589022).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tony%27s_Cable_Car_Restaurant_Hot_Fudge_Sundae_(28440589022).jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Tony%27s_Cable_Car_Restaurant_Hot_Fudge_Sundae_%2828440589022%29.jpg/1280px-Tony%27s_Cable_Car_Restaurant_Hot_Fudge_Sundae_%2828440589022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Willis Lam",
-      "authorUrl": "https://www.flickr.com/people/85567416@N03",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "takenOn": "2016-07-21 20:14",
-      "credit": "Tony's Cable Car Restaurant Hot Fudge Sundae",
-      "downloadedSha256": "416e9b6ead9c68898e02749a98f9934883c96f13e5660b0bc985c830e739c676"
-    },
-    {
-      "id": "halo-halo-cup-0",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Halo halo1.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Halo_halo1.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Halo_halo1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "author": "bingbing from Quezon City, Philippines",
-      "authorUrl": "https://www.flickr.com/people/bingramos/",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "takenOn": "2005-07-31",
-      "credit": "Flickr",
-      "downloadedSha256": "67ae5aeaddf9cf53297efa564c10af234b10c24b53bb551129a8f3bdaaa71437"
+      "title": "Decadent Chocolate Sundae with Drizzling Sauce",
+      "pageUrl": "https://www.pexels.com/photo/decadent-chocolate-sundae-with-drizzling-sauce-37088097/",
+      "downloadUrl": "https://images.pexels.com/photos/37088097/pexels-photo-37088097.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Eileen D.",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "",
+      "camera": "",
+      "credit": "Eileen D. / Pexels",
+      "downloadedSha256": "6c45501a67165f9d029f1c8300ed40d9a8efa4d742312687e2d4783932ae24b4"
     },
     {
       "id": "peach-mango-pie-4",
@@ -544,416 +495,466 @@
       "downloadedSha256": "0cee309840c62b7360495a8fa884a78b4454d89c3e152b589bb6b5c224b7ab04"
     },
     {
-      "id": "ube-icecream-openverse-9",
+      "id": "pexels-34452172",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Delicious Caramel Drizzled Ice Cream Bowl",
+      "pageUrl": "https://www.pexels.com/photo/delicious-caramel-drizzled-ice-cream-bowl-34452172/",
+      "downloadUrl": "https://images.pexels.com/photos/34452172/pexels-photo-34452172.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Kunal Lakhotia",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "",
+      "camera": "",
+      "credit": "Kunal Lakhotia / Pexels",
+      "downloadedSha256": "d7055338e2eede07e71a95bcbd1481be034fbae81965e3cdd744fb265579af3b"
+    },
+    {
+      "id": "pexels-38028992",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Rich Chocolate Brownie on Ceramic Plate",
+      "pageUrl": "https://www.pexels.com/photo/rich-chocolate-brownie-on-ceramic-plate-38028992/",
+      "downloadUrl": "https://images.pexels.com/photos/38028992/pexels-photo-38028992.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "author": "Elle Kwee",
+      "authorUrl": "",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "takenOn": "Apr 5, 2023",
+      "camera": "DC-GH5",
+      "credit": "Elle Kwee / Pexels",
+      "downloadedSha256": "7f2d109e662fc5f55bb68e41e7f5d0b66bb59cd408320471bcc141e0901d8b0c"
+    },
+    {
+      "id": "hamburg-steak-full",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Hamburg-Steak.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hamburg-Steak.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Hamburg-Steak.jpg/1280px-Hamburg-Steak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "MaedaAkihiko",
+      "authorUrl": "",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "takenOn": "2021-05-07 19:17:02",
+      "credit": "Own work",
+      "downloadedSha256": "d2bb21825da69a6e782043d7b4f1b6d328eb4f5b2c7c54c50f2d1eb2c2684217"
+    },
+    {
+      "id": "halo-halo-full-cup",
+      "type": "photograph",
+      "visuallyReviewed": true,
+      "title": "Snoice Halo Halo with Ube Ice Cream",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=63204884",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Snoice_Halo_Halo_with_Ube_Ice_Cream.jpg",
+      "author": "RightCowLeftCoast",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:RightCowLeftCoast",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "takenOn": "",
+      "credit": "RightCowLeftCoast / Wikimedia Commons",
+      "downloadedSha256": "aec15f1a63fc48060aeb4e3e454217ad4024b69ad9418113e755ecda65e55604"
+    },
+    {
+      "id": "ube-cone-full",
       "type": "photograph",
       "visuallyReviewed": true,
       "title": "Ube ice cream at #mvblfeast",
       "pageUrl": "https://www.flickr.com/photos/73889777@N00/14279824935",
-      "downloadUrl": "https://live.staticflickr.com/3755/14279824935_f0b4d7ea3a.jpg",
+      "downloadUrl": "https://live.staticflickr.com/3755/14279824935_f0b4d7ea3a_b.jpg",
       "author": "kerotab",
       "authorUrl": "https://www.flickr.com/photos/73889777@N00",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "takenOn": "Date shown on original photographer page",
       "credit": "\"Ube ice cream at #mvblfeast\" by kerotab is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
-      "downloadedSha256": "089b6ec1e1c3545dc9ba5cff64681dddf0bce2fe4260ac987e579c9c5d098c13"
-    },
-    {
-      "id": "caramel-sundae-exact-0",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Ice Cream Sundae 1 2013-03-28.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ice_Cream_Sundae_1_2013-03-28.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Ice_Cream_Sundae_1_2013-03-28.jpg/1280px-Ice_Cream_Sundae_1_2013-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "F ASTILY (TALK)",
-      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Fastily&amp;action=edit&amp;redlink=1",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "takenOn": "2013-03-28 00:15:25",
-      "credit": "Own work",
-      "downloadedSha256": "82e2b7087c92eb69eea3f8afe0040097a0beb641a85aa937f13718981993e1de"
-    },
-    {
-      "id": "chocolate-brownie-6",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Chocolate-brownie-hachatw.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chocolate-brownie-hachatw.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Chocolate-brownie-hachatw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "author": "JefferySAC",
-      "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:JefferySAC&amp;action=edit&amp;redlink=1",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "takenOn": "2022-10-27",
-      "credit": "Own work",
-      "downloadedSha256": "b2ee8a46afef6c47ef6658ff2d40f34cc7559f6f665813cfdab5c049807dc2d4"
-    },
-    {
-      "id": "friedchicken-new-3",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Fried chicken (25163375255).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fried_chicken_(25163375255).jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Fried_chicken_%2825163375255%29.jpg/1280px-Fried_chicken_%2825163375255%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "T.Tseng",
-      "authorUrl": "https://www.flickr.com/people/68147320@N02",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "takenOn": "2016-02-11 11:48",
-      "credit": "Fried chicken",
-      "downloadedSha256": "9d33d0376c6df2f3b72e4dd21e70aceb62f04da19fe7e6b242d48192cb8b6f2d"
-    },
-    {
-      "id": "chicken-spaghetti-exact-7",
-      "type": "photograph",
-      "visuallyReviewed": true,
-      "title": "Pinoy spaghetti and fried chicken.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pinoy_spaghetti_and_fried_chicken.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Pinoy_spaghetti_and_fried_chicken.jpg/1280px-Pinoy_spaghetti_and_fried_chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Aerous",
-      "authorUrl": "https://commons.wikimedia.org/wiki/User:Aerous",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "takenOn": "2024-05-05 23:13:13",
-      "credit": "Own work",
-      "downloadedSha256": "bdbb1c3ce7c67a14dcce8fbe8d4e902527d7b18a54829ec158f61200b573dea7"
+      "downloadedSha256": "a559b18d83b16fca7550b2e5126f4ca353e0a4ab83b34f2e6382125b84015a87"
     }
   ],
   "products": [
     {
       "slug": "classic-cheeseburger",
       "name": "Classic Cheeseburger",
-      "sourceId": "classic-cheeseburger-2",
+      "sourceId": "pexels-1556698",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "92a0a8c7b2b39d0ecedadd090b49bf73889daa3c57138696cbe523aa23d0d144",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "143db1a07fd7983e7992611a29cb4fa167c5805737ee1706b904a572bcb990f5",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/classic-cheeseburger-320.webp",
           "width": 320,
-          "bytes": 7802,
-          "sha256": "d571e2bf7734add966673c01fdf023d466346b7537a712cfa52c7722e0ae6fe1"
+          "height": 213,
+          "bytes": 4586,
+          "sha256": "5301a7eb0ba8ea8af264923a0aed83633efa4a6094883416e2b250a371a5ea0c"
         },
         {
           "url": "/assets/products/classic-cheeseburger-640.webp",
           "width": 640,
-          "bytes": 20674,
-          "sha256": "ef1e7851525d2ccfef383309ad94c9132f823c8e8ea908833b0ba1274552c845"
+          "height": 427,
+          "bytes": 12054,
+          "sha256": "4cb07e4262bc7e0713ac41519acc95613987c1e62d398dc405301760e6d9d1a8"
         },
         {
           "url": "/assets/products/classic-cheeseburger.webp",
           "width": 960,
-          "bytes": 37458,
-          "sha256": "e483d9fc94ea143d5ef768723e5335e8f3d062f8a9c6f5195dd52602089d80ad"
+          "height": 640,
+          "bytes": 21606,
+          "sha256": "65ecd41ef50632caecb8f297cc6b373e480d15d89cfb6b80aafb9e35acf1d9b3"
         }
       ]
     },
     {
       "slug": "double-beef-burger",
       "name": "Double Beef Burger",
-      "sourceId": "double-beef-burger-1",
+      "sourceId": "pexels-2089717",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "295e712efd75ea8361d202c0f43d5df801c86e31690ae6cb67866c49356d50d1",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "6a7fc219c4ab1f0320248d54e3722d85f9641045f435908a2eef51690862f091",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1280,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/double-beef-burger-320.webp",
           "width": 320,
-          "bytes": 7272,
-          "sha256": "ad43638fe564ed2c1adaff05e86a0c40a6d4c7f0cc83dc0e2fe26c25ecff8cf3"
+          "height": 256,
+          "bytes": 11280,
+          "sha256": "c5967c51d014c49fda3d5adeacb86eaee123b5c935403a6ab0054d7bc1daf4ab"
         },
         {
           "url": "/assets/products/double-beef-burger-640.webp",
           "width": 640,
-          "bytes": 26444,
-          "sha256": "ba76c70814a45c500ff0a70a02a73451312c66fc2ca0ff0a465986231b51a5bf"
+          "height": 512,
+          "bytes": 33420,
+          "sha256": "493884f59afa7989f19a827df7d7f870f68b679cde370b1749d76cfea84d95d7"
         },
         {
           "url": "/assets/products/double-beef-burger.webp",
           "width": 960,
-          "bytes": 62324,
-          "sha256": "3db1115bf659db32f652adacb1e87e321541b30487ff9cc9c4b9caabecfaa8fd"
+          "height": 768,
+          "bytes": 63804,
+          "sha256": "589f890260c9ebc65010f410edbeacd0f2571cf8ed5d2ab4908d2e63c6fe1cd4"
         }
       ]
     },
     {
       "slug": "chicken-fillet-sandwich",
       "name": "Chicken Fillet Sandwich",
-      "sourceId": "chicken-fillet-sandwich-2",
+      "sourceId": "pexels-19737927",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "72cd5bdfa7022c6024271823c87cc8b42d0a4cd8b3bbdb8acebe3ed81f9d0114",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "6724d7505d8804fdecf60311fdd5855aff078a43addbb05410aa39da6406e10f",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 2000,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-fillet-sandwich-320.webp",
           "width": 320,
-          "bytes": 11826,
-          "sha256": "cd9da7bcf9754e1c534a890ae6209824f19875388feee6f13be18609c28d6d5e"
+          "height": 400,
+          "bytes": 17606,
+          "sha256": "56a0f6ab6c820b5786afbef5a76e05a58931f37e9afd14b9c10d60ac44ec2098"
         },
         {
           "url": "/assets/products/chicken-fillet-sandwich-640.webp",
           "width": 640,
-          "bytes": 47410,
-          "sha256": "85e88d3ef866175d8fefdd6a315183a4cc9773e72164439a866bde5752d74061"
+          "height": 800,
+          "bytes": 44802,
+          "sha256": "6ab69cd73125888421b3cc9e26ac3c278dc47b9e03c2ccde434a0ed7127477f1"
         },
         {
           "url": "/assets/products/chicken-fillet-sandwich.webp",
           "width": 960,
-          "bytes": 106756,
-          "sha256": "855cad39c670a07b1b02bd779bed1c32be394517ffda0a8d282d7cfdd7c23072"
+          "height": 1200,
+          "bytes": 76492,
+          "sha256": "735858df5184a7d8d081e9829fe85653b567e50038705928027a416e6fb2ec63"
         }
       ]
     },
     {
       "slug": "smoky-bbq-burger",
       "name": "Smoky BBQ Burger",
-      "sourceId": "smoky-bbq-burger-7",
+      "sourceId": "pexels-2702674",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "ef0bbd67faaccb909c97bab2137ea1cd9a43dc08d2e58f44aa2c9cb2a041ff1d",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "79103ebf12835cd89c858f39f6dd0eb9c949101d17008f34fe57c7b252443f95",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 2000,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/smoky-bbq-burger-320.webp",
           "width": 320,
-          "bytes": 4990,
-          "sha256": "6ccc859edd17bdf17d3b7a3a6a9022e682bd1f87fe6b0bc6596fbeed270988b5"
+          "height": 400,
+          "bytes": 10152,
+          "sha256": "151fff9a8c929c4ddb97972dcb953dc56ed37cd3991cf231b7d51c0f839bf9ea"
         },
         {
           "url": "/assets/products/smoky-bbq-burger-640.webp",
           "width": 640,
-          "bytes": 14688,
-          "sha256": "405b82d08350dc18f3665be00386b5262d80b36930894c7896bf8eba9a6335b8"
+          "height": 800,
+          "bytes": 31414,
+          "sha256": "fa051391a24d292fe14a73bfc23200303e1b24121150cd0486741870e3f673be"
         },
         {
           "url": "/assets/products/smoky-bbq-burger.webp",
           "width": 960,
-          "bytes": 27606,
-          "sha256": "e84779b10944922ad4b7d43d54f264f01dd39421d26d1fb774b2e1ecb71bb1f4"
+          "height": 1200,
+          "bytes": 61534,
+          "sha256": "e1a583ea7c761c7eca437c118b24115ca7953c8563eca8459b043a5aa7cc58a3"
         }
       ]
     },
     {
       "slug": "crispy-fried-chicken",
       "name": "Crispy Fried Chicken",
-      "sourceId": "friedchicken-new-1",
+      "sourceId": "pexels-3926125",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "6ed863d5ed13d775171acf9012c4a6b23ba4a6c2eda14406dea65bc885e46733",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "752a51ca52ec16ea33f08032f43a2aa7fa3d084b5603c8024b16f21a64ee72d8",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1060,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/crispy-fried-chicken-320.webp",
           "width": 320,
-          "bytes": 15230,
-          "sha256": "2684c5d1b4098da7b480b84d4adb0f139d0368f6aab8a8f18b2999d405ff8c80"
+          "height": 212,
+          "bytes": 9470,
+          "sha256": "c49959609f1d66ff69d67c0abc63f7f4567e78eba5781e78ee56ac11b0027006"
         },
         {
           "url": "/assets/products/crispy-fried-chicken-640.webp",
           "width": 640,
-          "bytes": 41580,
-          "sha256": "4f4e6b5f5b019274a777746c4e35273cb8238c2a79cf000ea7f7ddfd38ee5ccc"
+          "height": 424,
+          "bytes": 30824,
+          "sha256": "ea4a1c69b2d3215a0b689915b2e276723e4bccb8120be99d33da6db59eb19995"
         },
         {
           "url": "/assets/products/crispy-fried-chicken.webp",
           "width": 960,
-          "bytes": 71514,
-          "sha256": "ea9df7b70921f62a6e7f275052ee5cec222021e292b4870905bc67210d0ab819"
+          "height": 636,
+          "bytes": 62016,
+          "sha256": "d3a3630fcc6ca955a8bb2267219e18423bbd38d75643b07e24ac7b933bc1de56"
         }
       ]
     },
     {
       "slug": "two-piece-chicken-meal",
       "name": "2-Piece Chicken Meal",
-      "sourceId": "jollibee-meals-5",
+      "sourceId": "pexels-3926125",
       "depicts": "dish-reference",
-      "crop": [
-        0,
-        0.13,
-        1,
-        0.82
-      ],
       "source": "Real camera photograph",
-      "originalSha256": "1471d572d1b15d7d386f615d9e2e3d94c7238a51287b1860b035ca7cb69ad302",
-      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "752a51ca52ec16ea33f08032f43a2aa7fa3d084b5603c8024b16f21a64ee72d8",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1060,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/two-piece-chicken-meal-320.webp",
           "width": 320,
-          "bytes": 9264,
-          "sha256": "06036938175fcf11a563f403fe10e398143034f90dfea3fb3fab5af190051101"
+          "height": 212,
+          "bytes": 9470,
+          "sha256": "c49959609f1d66ff69d67c0abc63f7f4567e78eba5781e78ee56ac11b0027006"
         },
         {
           "url": "/assets/products/two-piece-chicken-meal-640.webp",
           "width": 640,
-          "bytes": 27054,
-          "sha256": "2144bd4923dc32a40b5f1bad5023d0ae4a9d5b28088006ac95d6ac928f3399da"
+          "height": 424,
+          "bytes": 30824,
+          "sha256": "ea4a1c69b2d3215a0b689915b2e276723e4bccb8120be99d33da6db59eb19995"
         },
         {
           "url": "/assets/products/two-piece-chicken-meal.webp",
           "width": 960,
-          "bytes": 54936,
-          "sha256": "166a8d9083da2a5914939afb1ad1353026183dd2b17919b7c791d865ffd7aa01"
+          "height": 636,
+          "bytes": 62016,
+          "sha256": "d3a3630fcc6ca955a8bb2267219e18423bbd38d75643b07e24ac7b933bc1de56"
         }
       ]
     },
     {
       "slug": "spicy-chicken-meal",
       "name": "Spicy Chicken Meal",
-      "sourceId": "jollibee-meals-5",
+      "sourceId": "pexels-3926125",
       "depicts": "dish-reference",
-      "crop": [
-        0.26,
-        0.2,
-        0.43,
-        0.57
-      ],
       "source": "Real camera photograph",
-      "originalSha256": "1471d572d1b15d7d386f615d9e2e3d94c7238a51287b1860b035ca7cb69ad302",
-      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "752a51ca52ec16ea33f08032f43a2aa7fa3d084b5603c8024b16f21a64ee72d8",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1060,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/spicy-chicken-meal-320.webp",
           "width": 320,
-          "bytes": 10764,
-          "sha256": "23c3881fe195cac047ef9cd17094939c52293c13fd5b02f8b0196725bbb85b9f"
+          "height": 212,
+          "bytes": 9470,
+          "sha256": "c49959609f1d66ff69d67c0abc63f7f4567e78eba5781e78ee56ac11b0027006"
         },
         {
           "url": "/assets/products/spicy-chicken-meal-640.webp",
           "width": 640,
-          "bytes": 32468,
-          "sha256": "74ce5a77fb80d329ae8f05db1df54e9bf834a9ddf4bfb0ae955c62d6f5fa3476"
+          "height": 424,
+          "bytes": 30824,
+          "sha256": "ea4a1c69b2d3215a0b689915b2e276723e4bccb8120be99d33da6db59eb19995"
         },
         {
           "url": "/assets/products/spicy-chicken-meal.webp",
           "width": 960,
-          "bytes": 55506,
-          "sha256": "11b61915b595f1d495ad6e02890ac2b731ffd37ceb60eb120e0122de65108beb"
+          "height": 636,
+          "bytes": 62016,
+          "sha256": "d3a3630fcc6ca955a8bb2267219e18423bbd38d75643b07e24ac7b933bc1de56"
         }
       ]
     },
     {
       "slug": "chicken-rice-meal",
       "name": "Chicken Rice Meal",
-      "sourceId": "friedchicken-new-2",
+      "sourceId": "pexels-12916867",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "fd3444fcd88029465b3e9a1ced00fe8aa6bcf35f76552bbbe652317e0eaf6656",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "4aaa15081a7eb0646cb1b98a23b855862a4970bd208c2edb4c01f59436cf5d80",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-rice-meal-320.webp",
           "width": 320,
-          "bytes": 10196,
-          "sha256": "a9038d3d6cda4cf518a4e9557fbb5ed4cf2e58af7319c28fd7c55703e19eeaad"
+          "height": 213,
+          "bytes": 8582,
+          "sha256": "db773c3f2c0672769b314ac729aaae90d28bbc012dd2108e3ea48b992e18f443"
         },
         {
           "url": "/assets/products/chicken-rice-meal-640.webp",
           "width": 640,
-          "bytes": 37456,
-          "sha256": "481182abc2135dd84452c41dbecaba40a5ce59d2608572eaba25644c72f28b7f"
+          "height": 427,
+          "bytes": 26804,
+          "sha256": "cc0b5726a5e8ac33b3d7a47a40fb8c8b1e240e29bf96c348ad0a355c9b4a50f3"
         },
         {
           "url": "/assets/products/chicken-rice-meal.webp",
           "width": 960,
-          "bytes": 77862,
-          "sha256": "6d0b9c08d96f97e52b43b4745f5729a882489f3b8bfc3e9680332413f89227eb"
+          "height": 640,
+          "bytes": 50334,
+          "sha256": "2c87ecffb9be43eb294b4c100f51783839eb89055495cad0bb0a12edb6ec4b5e"
         }
       ]
     },
     {
       "slug": "burger-steak-meal",
       "name": "Burger Steak Meal",
-      "sourceId": "burgersteak-openverse-0",
+      "sourceId": "hamburg-steak-full",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "802dc82e174b51d844285876644572f39abf9c044bd42afa4a172bf3a7e7aa03",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "d2bb21825da69a6e782043d7b4f1b6d328eb4f5b2c7c54c50f2d1eb2c2684217",
+      "framing": "entire-source",
+      "sourceWidth": 1280,
+      "sourceHeight": 853,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/burger-steak-meal-320.webp",
           "width": 320,
-          "bytes": 5270,
-          "sha256": "a4335dd42a711b72876af67a0ed462e03f71ee3293e58c360ac87a835708e325"
+          "height": 213,
+          "bytes": 14570,
+          "sha256": "7f9844b96b8fec672ca4140ac9f8df58147b35b3753eb6982b1831c2b10886b8"
         },
         {
           "url": "/assets/products/burger-steak-meal-640.webp",
           "width": 640,
-          "bytes": 14546,
-          "sha256": "f8d6804523cf4801b4916386732003cb54288db037a14baeefb38a9f0cb1be2d"
+          "height": 427,
+          "bytes": 51236,
+          "sha256": "f952ec5467db055cff82d89bef75f7988e7a5697d99b74019e6bc752156632b8"
         },
         {
           "url": "/assets/products/burger-steak-meal.webp",
           "width": 960,
-          "bytes": 24440,
-          "sha256": "d9fb6ca50e67feac942d43062398aa66b81ff0d05a3349fa4d316c8879843a8c"
+          "height": 640,
+          "bytes": 103268,
+          "sha256": "aeb6de5f914839fc6adf68c317c71c037b5ef4c49abb48c8edc35438cb1aadf6"
         }
       ]
     },
     {
       "slug": "pork-sisig-bowl",
       "name": "Pork Sisig Bowl",
-      "sourceId": "pork-sisig-new-0",
+      "sourceId": "pexels-32754807",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "e26b8436afe273510bbe9713d1730ff96e42cc178574fb9f85ce61dadd0c6b17",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "29e3a5ae4b9250cf496dda8579e61a98a2ac781f35ec4cd69ede3b5b8299270c",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/pork-sisig-bowl-320.webp",
           "width": 320,
-          "bytes": 16230,
-          "sha256": "5d194b6f139e7ff85d063c37e3cd1a2328ba0cffa761a3d06ed4f21453971926"
+          "height": 213,
+          "bytes": 10520,
+          "sha256": "840bdd950e17aa86c5c0562b0fb281f3019358bc188c89ae7100e9f01ee15472"
         },
         {
           "url": "/assets/products/pork-sisig-bowl-640.webp",
           "width": 640,
-          "bytes": 55918,
-          "sha256": "f60168aa862f7e732e8dd471e9ea3103f5f58c9e8e1965e595478693671288c0"
+          "height": 427,
+          "bytes": 28976,
+          "sha256": "60da3c86abbe6b2d7da69e8af0ef3179c57e125e119ab3ffe62ff4969c9c60c9"
         },
         {
           "url": "/assets/products/pork-sisig-bowl.webp",
           "width": 960,
-          "bytes": 129796,
-          "sha256": "bda0f18e02d7f707634560c794f54f006e687c94c0531440c98faca9a68f5894"
+          "height": 640,
+          "bytes": 51538,
+          "sha256": "9fc00d7ae0f0dfe1cc43417d5ed0e52fe59dfaa7ae4811b238e94aeab1701a7e"
         }
       ]
     },
     {
       "slug": "chicken-teriyaki-bowl",
       "name": "Chicken Teriyaki Bowl",
-      "sourceId": "chicken-teriyaki-bowl-1",
+      "sourceId": "pexels-15985538",
       "depicts": "dish-reference",
-      "crop": [
-        0.02,
-        0.2,
-        0.73,
-        0.78
-      ],
       "source": "Real camera photograph",
-      "originalSha256": "24cc93bb51aa53fb3a4f705bb0c1e85466336400a8c767c2ec0d2c2a440a606e",
-      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "398408de51a3bccc596e2a68ed28c93ccfdd94b938c0a26d46f55db17cb69991",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-teriyaki-bowl-320.webp",
           "width": 320,
-          "bytes": 12268,
-          "sha256": "59a6b656028d131ef72d4571f5dcd4264d8ddcf8966b35bec7f4199167cba5f2"
+          "height": 213,
+          "bytes": 5388,
+          "sha256": "be75c02e20128628c57fd3d2cda2e72be7edc71ffd5fcf8949fd76295a3c34ff"
         },
         {
           "url": "/assets/products/chicken-teriyaki-bowl-640.webp",
           "width": 640,
-          "bytes": 42350,
-          "sha256": "77bca65200130febc289d33c294dccd999cf813bd63b054b36510775b300c71d"
+          "height": 427,
+          "bytes": 14840,
+          "sha256": "9bcd761bef1e23dcade4d29cd448a1963c458202a8120e6ca3e99a5abd9c9c78"
         },
         {
           "url": "/assets/products/chicken-teriyaki-bowl.webp",
           "width": 960,
-          "bytes": 95864,
-          "sha256": "cbd2242ee8163ce73160055a58d176a5130caef5386d0402d90f850bf41df24f"
+          "height": 640,
+          "bytes": 26670,
+          "sha256": "4639416b39b8ce8994b665769c2b4371fe682e4f052f996ecc9a27352decb8bc"
         }
       ]
     },
@@ -964,147 +965,171 @@
       "depicts": "dish-reference",
       "source": "Real camera photograph",
       "originalSha256": "87497967bbaac861d9c96961620f2d68873fc811f58a4ba68e6d17a293afaba3",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "framing": "entire-source",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/garlic-rice-320.webp",
           "width": 320,
-          "bytes": 11592,
-          "sha256": "bb230fca388a321a92f3a27217916c8df82ded500f1261e7b1e80824d92ba6c3"
+          "height": 180,
+          "bytes": 11456,
+          "sha256": "e6150d330de145f76d8ff2ab848eb51ab9f02e5372ded983a7d3a8b59458c8a2"
         },
         {
           "url": "/assets/products/garlic-rice-640.webp",
           "width": 640,
-          "bytes": 32038,
-          "sha256": "6467116cdc6b97f4aebe9b1759180dc039d03d6044fae12bb1c93f26dadcee16"
+          "height": 360,
+          "bytes": 32632,
+          "sha256": "f4c2f426f2012e67dc0dc5427e901ffc38f4d341af70ccbe3790cabde48e67e9"
         },
         {
           "url": "/assets/products/garlic-rice.webp",
           "width": 960,
-          "bytes": 65758,
-          "sha256": "176eefcfd8af1c008caf0ea9f5877e040aef9c8bdb3b8c443b368320fa8bb8c6"
+          "height": 540,
+          "bytes": 67442,
+          "sha256": "6759f04227196f8ab9f94c5f5264f9296718802b0f50a4ae9fc76b5aff9bbce2"
         }
       ]
     },
     {
       "slug": "filipino-style-spaghetti",
       "name": "Filipino-Style Spaghetti",
-      "sourceId": "filipino-style-spaghetti-0",
+      "sourceId": "pexels-7094340",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "95c677552fe928ad952c512e3102e891011871213824005d308d7d2931eb7f52",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "bd9c920c1f3858253749ad8f13e2fc0753a394280e0565962adc3086520fd344",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/filipino-style-spaghetti-320.webp",
           "width": 320,
-          "bytes": 12418,
-          "sha256": "8fec454c7b9ffb3505a5e0fbb26fe624ca3552cad52fda4b54b34f9d5150b8bb"
+          "height": 213,
+          "bytes": 11990,
+          "sha256": "d528b87345f50d2030ab8995c5f447eca3d67b4bea163bf4cbaa507a34840c89"
         },
         {
           "url": "/assets/products/filipino-style-spaghetti-640.webp",
           "width": 640,
-          "bytes": 32208,
-          "sha256": "b0a6d35ab3a14e52751a97959de5361430b304fc52977ace71237e6b96634b2b"
+          "height": 427,
+          "bytes": 35412,
+          "sha256": "69e1f38fafda8bd823cf57c9de656eb343661276c9878af2eba30cfd8cc1c163"
         },
         {
           "url": "/assets/products/filipino-style-spaghetti.webp",
           "width": 960,
-          "bytes": 58194,
-          "sha256": "37e21dfeb1146239f1732f654c06d0e71a917f090a2ffb2e49317c0af939a247"
+          "height": 640,
+          "bytes": 63928,
+          "sha256": "46d118fbfcfda5bfb7fae082cd6b16712abbe4a798590302cd40016392d46f63"
         }
       ]
     },
     {
       "slug": "creamy-carbonara",
       "name": "Creamy Carbonara",
-      "sourceId": "creamy-carbonara-4",
+      "sourceId": "pexels-12557543",
       "depicts": "dish-reference",
-      "crop": [
-        0.03,
-        0.12,
-        0.91,
-        0.7
-      ],
       "source": "Real camera photograph",
-      "originalSha256": "8c54e2891b31aaf05d20f9f89bd2639e6ea9b257030a6b10d5a5f8f5213bc496",
-      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "12c5c03f3599b8258bcd2c0e1ea983f3010a309035a90e69b8eb629f8752e3da",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1068,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/creamy-carbonara-320.webp",
           "width": 320,
-          "bytes": 11082,
-          "sha256": "3d9fed5c6fe73d6e4004b9d5dbed23e1e7a5428e28bf424f75bff3a25dd94ad4"
+          "height": 214,
+          "bytes": 10964,
+          "sha256": "ee2e4561eb34a1bdc21b7ccb717e1c96bbd1ab339d8417c222df7f69794fd462"
         },
         {
           "url": "/assets/products/creamy-carbonara-640.webp",
           "width": 640,
-          "bytes": 32522,
-          "sha256": "7debc6861348cedda780a49d55702c54ebc1b7a8a76031dd8b2219d3143a7f83"
+          "height": 427,
+          "bytes": 35998,
+          "sha256": "da128d3508251823fbc2a3582f748db83d5b8e98eb5af3362e6964b93187e0d8"
         },
         {
           "url": "/assets/products/creamy-carbonara.webp",
           "width": 960,
-          "bytes": 67546,
-          "sha256": "bad834007bbef2bf17b07659a6cc507ebf1318c2fe660df51d1c46d280f7177e"
+          "height": 641,
+          "bytes": 70420,
+          "sha256": "4a06a31e4c1bc84297d783f053790aac97ccd6287aefb34a95ab846573289da9"
         }
       ]
     },
     {
       "slug": "chicken-baked-pasta",
       "name": "Chicken Baked Pasta",
-      "sourceId": "chicken-baked-pasta-1",
+      "sourceId": "pexels-16966992",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "75e5d88dccb80bcc772f683f8dc7c409bbff24443bba3176b1df5dc9b5625891",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "85290686babb729d3753391be9855f456e46ffe3365474a9aa2d255d44a11746",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 2399,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-baked-pasta-320.webp",
           "width": 320,
-          "bytes": 11070,
-          "sha256": "9325d9bf7712c2a6295c2dc9f4bdba9ecb24d3d078d4548354eb9b8074b7ff46"
+          "height": 480,
+          "bytes": 23394,
+          "sha256": "33703205f6694fdac54eab767cb971a7c58469ff28d684db6c6de7a72acde76d"
         },
         {
           "url": "/assets/products/chicken-baked-pasta-640.webp",
           "width": 640,
-          "bytes": 34014,
-          "sha256": "577a6a04301defb13edd4464e0a315439e0f19f1bf6c527b00772e7e4d26628c"
+          "height": 960,
+          "bytes": 59420,
+          "sha256": "8fd5d63f0d019ff76af4afea99e4b70b5494f37457857cdd4ae945774860c170"
         },
         {
           "url": "/assets/products/chicken-baked-pasta.webp",
           "width": 960,
-          "bytes": 66900,
-          "sha256": "4d69a800fea574224eb4dce4c00e56388811ebf9b0f047f396fdd959023958da"
+          "height": 1439,
+          "bytes": 101024,
+          "sha256": "03e323e7f9d2981eabe9e45ff3b07f195792b061936a6406cfceb21884d5adb4"
         }
       ]
     },
     {
       "slug": "french-fries",
       "name": "French Fries",
-      "sourceId": "french-fries-3",
+      "sourceId": "pexels-28992238",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "fabdabea1f924f6abaa38070d6e81f86dcf8ec32ca64db1225f1cf59333aeba6",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "e7d5a82ca098ea40e7701ae773862f41f278231966593af33da25e81bc615238",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/french-fries-320.webp",
           "width": 320,
-          "bytes": 12938,
-          "sha256": "63893baa9edbc8222d36e547da42a65ff048f87e61080e44d8215351281c5f9c"
+          "height": 213,
+          "bytes": 15962,
+          "sha256": "ab384fcff52db32cc8b7b60227bc92883b0453e6a1fbf313a57dd1b39b642bcb"
         },
         {
           "url": "/assets/products/french-fries-640.webp",
           "width": 640,
-          "bytes": 32896,
-          "sha256": "47dc4e8e36e2abd1a7a52d650e1926b4566371a668020a201e173f22190f4f44"
+          "height": 427,
+          "bytes": 50406,
+          "sha256": "986806dd2a16b5453a3792439034b38dd94e2d9dcc0cdd66759351bad6437e69"
         },
         {
           "url": "/assets/products/french-fries.webp",
           "width": 960,
-          "bytes": 53572,
-          "sha256": "fa4ee7bbdc9d0e5ee52fc249b8da8e33e4781aeb0b70f7b155fe0523ed7f139a"
+          "height": 640,
+          "bytes": 94146,
+          "sha256": "0eaad8e76d723bbefb85dba3cd18e8520aae9d93d2a43beaa54abf085f4cf2de"
         }
       ]
     },
@@ -1115,141 +1140,171 @@
       "depicts": "dish-reference",
       "source": "Real camera photograph",
       "originalSha256": "ac4f6ca65b42d11c4891076ab4338aea2d26615567bc2eba4104e851e661df92",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "framing": "entire-source",
+      "sourceWidth": 1280,
+      "sourceHeight": 837,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/cheesy-fries-320.webp",
           "width": 320,
-          "bytes": 7720,
-          "sha256": "11d1d80017e6ddca1102b715abb800f515ce2646de972faa2509590002aae7b1"
+          "height": 209,
+          "bytes": 7624,
+          "sha256": "fbadf0a803c69a0f5f30faa5665d78aec6f08c8679e3a621a23d4a68fd417975"
         },
         {
           "url": "/assets/products/cheesy-fries-640.webp",
           "width": 640,
-          "bytes": 18742,
-          "sha256": "365df7ef900eaf92221bd964213fc77d09fa01ada2e145454d8fcb47e48f470e"
+          "height": 419,
+          "bytes": 18482,
+          "sha256": "bf6448268998aa9081a58d19d3fdfc0b6171dc7b468786768df1f4fb55f67a19"
         },
         {
           "url": "/assets/products/cheesy-fries.webp",
           "width": 960,
-          "bytes": 31000,
-          "sha256": "1c8883eabb32cb943aa0956fc88c120f446c1ef86c5fe58231b5d6e2fb6633c4"
+          "height": 628,
+          "bytes": 30778,
+          "sha256": "e16a21a838687841ff32116d89d10c750758a6e0c0b253ab0bbe08ba0df9f068"
         }
       ]
     },
     {
       "slug": "chicken-nuggets",
       "name": "Chicken Nuggets",
-      "sourceId": "chicken-nuggets-0",
+      "sourceId": "pexels-18188572",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "8a6c84027371a99490e71e556e21665d878adcbfd4bafbf201d4884c3f82d59a",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "ee5e7226270be9a53532c8b0a8ec4d2b17883150c81332bc660dcf2472fac447",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-nuggets-320.webp",
           "width": 320,
-          "bytes": 7824,
-          "sha256": "4a6224f370e6631da42445db7febff5c75570cf9263e4a3cb91bdd6290b4d5cd"
+          "height": 213,
+          "bytes": 10352,
+          "sha256": "b70253851bf5c38dce48745ab55421f493402b4ea931d6094d63e67d28e970fe"
         },
         {
           "url": "/assets/products/chicken-nuggets-640.webp",
           "width": 640,
-          "bytes": 22530,
-          "sha256": "7122ca6480b9feb6fe0b6de75c47683bbb8eb66acd5a5d1946bfd174c387b129"
+          "height": 427,
+          "bytes": 29592,
+          "sha256": "a61317c6723d3c85129928fce4b29b56ce0925d6e084a51e140a50569bbcf48c"
         },
         {
           "url": "/assets/products/chicken-nuggets.webp",
           "width": 960,
-          "bytes": 40796,
-          "sha256": "614b6a10cf9e72b02077441e35406ad090ee7625c6a692ec5cd1d142e1c3b75a"
+          "height": 640,
+          "bytes": 50788,
+          "sha256": "2edb44006522c224fcb40c7f29d7c6c11bffaa78bfb5f87abf160a0d2076180b"
         }
       ]
     },
     {
       "slug": "onion-rings",
       "name": "Onion Rings",
-      "sourceId": "onion-rings-3",
+      "sourceId": "pexels-37140049",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "e14535c57c3034c0f68a574fa8941fc1bdf718758698cf64fd8889cd33615751",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "e210d53a0dee1f3f4174ab81c5113d58594aa932907b313bfd8ef29e5c2e19ab",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 2133,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/onion-rings-320.webp",
           "width": 320,
-          "bytes": 6976,
-          "sha256": "0f4ad9b34ba690c4b3dd959e5659a9f5a76db32e6764f2f56753fecc0e14af0b"
+          "height": 427,
+          "bytes": 16100,
+          "sha256": "071fd1fcf06383ed3822e67af02c4bf5f8029c15f7d63e9d4c4c99411876c1fb"
         },
         {
           "url": "/assets/products/onion-rings-640.webp",
           "width": 640,
-          "bytes": 24086,
-          "sha256": "b1b7b0b3ad2521e856f1f912df5caadbc9b3b6cf18eed5feb5a3407a92f30635"
+          "height": 853,
+          "bytes": 53888,
+          "sha256": "8bb6f6c8b2b1e2866461bd36a953651cf98483006e62e301092a282341d54f08"
         },
         {
           "url": "/assets/products/onion-rings.webp",
           "width": 960,
-          "bytes": 52452,
-          "sha256": "a039c4549d0102ea4d0f5ecc7f2034ee4e1ffd8a21d773b1cdcfdccb97361f2f"
+          "height": 1280,
+          "bytes": 108504,
+          "sha256": "9242c98d27a49bbe146b2a5f0a11dcc58451154cbc5838c9d218b06864ac0e88"
         }
       ]
     },
     {
       "slug": "house-iced-tea",
       "name": "House Iced Tea",
-      "sourceId": "house-iced-tea-0",
+      "sourceId": "pexels-18263138",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "cf39736074b94d0d607533dee1f2692e85c9b28526957d1996701b022d7d5c4e",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "9793ccd52f19a600e429ef3e4f86d944b9e08be7798af8ae9e09c01bf41da5bf",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 2400,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/house-iced-tea-320.webp",
           "width": 320,
-          "bytes": 3228,
-          "sha256": "601e0ba67114939b3b3ae8d0682533b7238ce41424174f5b13f52c54d003c1a7"
+          "height": 480,
+          "bytes": 12830,
+          "sha256": "6f20dd2d66221670a278de030b347361c787e862fc6eec0b507f88136694d2e9"
         },
         {
           "url": "/assets/products/house-iced-tea-640.webp",
           "width": 640,
-          "bytes": 10426,
-          "sha256": "8b97a06739066d9aa025d5810535617579c1d49dfa858540786af0d8c9920db8"
+          "height": 960,
+          "bytes": 40038,
+          "sha256": "aa510ed8ba348b77110c304dd95071e94d2ccb6aefb1d13b3c695c511b408b49"
         },
         {
           "url": "/assets/products/house-iced-tea.webp",
           "width": 960,
-          "bytes": 19498,
-          "sha256": "7791971d6b8b170bfa7b9eb46a5b7406998cf746e2a4badd90d6918ae7f278aa"
+          "height": 1440,
+          "bytes": 78156,
+          "sha256": "206e72e81147f3baba67e1d1bc3f804d022072b9da8d7ea0ed2440c444cf925f"
         }
       ]
     },
     {
       "slug": "mango-cooler",
       "name": "Mango Cooler",
-      "sourceId": "mango-cooler-0",
+      "sourceId": "pexels-17612822",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "b337aa23f688a4246f685764276d820d5a2bd2c723133e890d283dce32389474",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "455127586782132c94fca5be06ffa70f6635e3acbc04a7207cdcf48f758b182b",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/mango-cooler-320.webp",
           "width": 320,
-          "bytes": 7008,
-          "sha256": "e2b86ec689aa07bb2e90445542790996bcfdf067c80ae228ac74f1bbe3108bfc"
+          "height": 213,
+          "bytes": 5398,
+          "sha256": "23a279bc00ec6f8a9cb3d1c04097c415e54998997dd6cd4f72cdd97411e35243"
         },
         {
           "url": "/assets/products/mango-cooler-640.webp",
           "width": 640,
-          "bytes": 15706,
-          "sha256": "df739e364c4b9157aeea1e086653951b130237c02f62b99112408542aa6cef4c"
+          "height": 427,
+          "bytes": 14906,
+          "sha256": "800bbe40e1b109455ebabb9799c8a366b8b7a330cd199e13d121deac1f183a5f"
         },
         {
           "url": "/assets/products/mango-cooler.webp",
           "width": 960,
-          "bytes": 26350,
-          "sha256": "b915607b27d4e17bd67f76f3ac6157f9bc611c3bf0b120a25c12fad5fda85c82"
+          "height": 640,
+          "bytes": 26068,
+          "sha256": "7fd067de0fdbfea702e321c9a0ad6e873e6ad302271bdc991d6b64ee767f001b"
         }
       ]
     },
@@ -1260,112 +1315,136 @@
       "depicts": "dish-reference",
       "source": "Real camera photograph",
       "originalSha256": "121b2a41177b81f740808bc1bccca7bda57cdf65f4f18d244b096fb2a25ad3fe",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "framing": "entire-source",
+      "sourceWidth": 1280,
+      "sourceHeight": 943,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/calamansi-juice-320.webp",
           "width": 320,
-          "bytes": 9470,
-          "sha256": "87ba91f7c8105be7b85dc01dfa1ecc59afe1013dd19d0fc10980df204e5f8e0c"
+          "height": 236,
+          "bytes": 11058,
+          "sha256": "ce3085d05c742d355736f762d5201cbbab80e83c8eac88bc15722baa41a7deba"
         },
         {
           "url": "/assets/products/calamansi-juice-640.webp",
           "width": 640,
-          "bytes": 33438,
-          "sha256": "c8acab824b042d2b567fbe5d775fb3b01278b4172b4387becdbd777bfdf6b65d"
+          "height": 472,
+          "bytes": 40764,
+          "sha256": "6bc92af407b522dc22c5b013e28409b2ef83da43efe85658026a06f8d8fe8ad6"
         },
         {
           "url": "/assets/products/calamansi-juice.webp",
           "width": 960,
-          "bytes": 72926,
-          "sha256": "56cb7556118206eb7fe66f34994f3e0a5602352af43ffe93b399d71f3ec5a912"
+          "height": 707,
+          "bytes": 89386,
+          "sha256": "cd4e40d39b2e57ebba2d8f3f17ddd87f8eafda1852ca92172317e0cfdc4c24e9"
         }
       ]
     },
     {
       "slug": "classic-lemonade",
       "name": "Classic Lemonade",
-      "sourceId": "lemonade-photo-1",
+      "sourceId": "pexels-11161394",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "de7f2829728471a81ddb5477d4cfd3ded38c854d7e06d5740be3fbf7612660a1",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "36ac0ca0346ceb7c793ceffb8e57c1012c5b0c65daa6e5369ef41bf8318855d2",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/classic-lemonade-320.webp",
           "width": 320,
-          "bytes": 6598,
-          "sha256": "5bfe74a9550785a7ff948d7ee1eebbeddc9b16ea4bae52561967494af7470425"
+          "height": 213,
+          "bytes": 6192,
+          "sha256": "2e946fdc261b66708932651439d8059f4518ed474231a16ae072e99fdcd951b1"
         },
         {
           "url": "/assets/products/classic-lemonade-640.webp",
           "width": 640,
-          "bytes": 16046,
-          "sha256": "73be2ed96b3a751e24a941c02f506d5ad934455bf7edf4d032846beaf30961d5"
+          "height": 427,
+          "bytes": 17358,
+          "sha256": "71ce76790a70c2409ad085140f17fb209f217cb15b784cc9a4ef4024ba603382"
         },
         {
           "url": "/assets/products/classic-lemonade.webp",
           "width": 960,
-          "bytes": 25550,
-          "sha256": "04b79986e8cf8e6fb8a5c1a8f0c447b9866d272522b7d2846d178de02a6b85ab"
+          "height": 640,
+          "bytes": 38114,
+          "sha256": "758fe87a140122beb1c2d9a8cb024268ba789cae7c78cfb22cc943e620e0906c"
         }
       ]
     },
     {
       "slug": "chocolate-sundae",
       "name": "Chocolate Sundae",
-      "sourceId": "fudge-sundae-1",
+      "sourceId": "pexels-37088097",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "416e9b6ead9c68898e02749a98f9934883c96f13e5660b0bc985c830e739c676",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "6c45501a67165f9d029f1c8300ed40d9a8efa4d742312687e2d4783932ae24b4",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1401,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chocolate-sundae-320.webp",
           "width": 320,
-          "bytes": 4654,
-          "sha256": "02f3da6ffde75e7e95d6a2cb1c7f2495b7d7515342aa5b56194f4eaa4889199d"
+          "height": 280,
+          "bytes": 10034,
+          "sha256": "392ce5cf021f5e3ddb43ae4016ae4f0568797f5da26c00fdeaa943d2017d6d1c"
         },
         {
           "url": "/assets/products/chocolate-sundae-640.webp",
           "width": 640,
-          "bytes": 12562,
-          "sha256": "51388951783c450bada4926020fc7c5bde10e6e90d981ba1dca2c831bd61cc37"
+          "height": 560,
+          "bytes": 27128,
+          "sha256": "65cbf787321059ca791574e179c01a0612a17c7838d74902a78c9152e9eca288"
         },
         {
           "url": "/assets/products/chocolate-sundae.webp",
           "width": 960,
-          "bytes": 24064,
-          "sha256": "02c3316b8cfb607d3667e1f33c2253eabd3322dcd915c94bad26aa4e031ff9c7"
+          "height": 841,
+          "bytes": 52068,
+          "sha256": "d9cd89c893fe18b783b21bab7b58cace2f9d03853eed01ac140ad0330d8488a2"
         }
       ]
     },
     {
       "slug": "halo-halo-cup",
       "name": "Halo-Halo Cup",
-      "sourceId": "halo-halo-cup-0",
+      "sourceId": "halo-halo-full-cup",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "67ae5aeaddf9cf53297efa564c10af234b10c24b53bb551129a8f3bdaaa71437",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "aec15f1a63fc48060aeb4e3e454217ad4024b69ad9418113e755ecda65e55604",
+      "framing": "entire-source",
+      "sourceWidth": 2472,
+      "sourceHeight": 4624,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/halo-halo-cup-320.webp",
           "width": 320,
-          "bytes": 14542,
-          "sha256": "c9824d34580813499ea911db6f744630a8a573a1c90137b44d6c074105ac0848"
+          "height": 599,
+          "bytes": 14766,
+          "sha256": "73a995d24e90ca13ce97a26b0d7971c112156d89fba0edb0e8bf09b4d5f480cd"
         },
         {
           "url": "/assets/products/halo-halo-cup-640.webp",
           "width": 640,
-          "bytes": 45328,
-          "sha256": "17f079c61cee26e5659c25dec9a82aa15a3cc5c4a8624a99491988207d2415e6"
+          "height": 1197,
+          "bytes": 35172,
+          "sha256": "fe534b6080fec71624c5b4f2ca1b0d53a6498e821a54a6dbc1054b22807dea81"
         },
         {
           "url": "/assets/products/halo-halo-cup.webp",
           "width": 960,
-          "bytes": 90902,
-          "sha256": "10ed15cd3a72c3879b14ae6b582b709aa469cb5281c9f59ef49860ac69adf8b0"
+          "height": 1796,
+          "bytes": 61640,
+          "sha256": "a03793b82da47794696e4d8ad650b43d5003d1758971293ec8b6588386b84806"
         }
       ]
     },
@@ -1376,379 +1455,451 @@
       "depicts": "dish-reference",
       "source": "Real camera photograph",
       "originalSha256": "0cee309840c62b7360495a8fa884a78b4454d89c3e152b589bb6b5c224b7ab04",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "framing": "entire-source",
+      "sourceWidth": 1280,
+      "sourceHeight": 964,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/peach-mango-pie-320.webp",
           "width": 320,
-          "bytes": 5286,
-          "sha256": "da25f4e69f895216ef0366eb7dda69af8e8a5593fb6c910b34a172be61c63503"
+          "height": 241,
+          "bytes": 6146,
+          "sha256": "1907c9eccb6e974351ce5050b3419140e19b4b68b4aa24878ba386c0ca8a9a9c"
         },
         {
           "url": "/assets/products/peach-mango-pie-640.webp",
           "width": 640,
-          "bytes": 16672,
-          "sha256": "7f2872ce8ecc04b5f8e62d0b9bd48f6e56ffb8ecb9b82a2cf4a4f6dc2e806b5a"
+          "height": 482,
+          "bytes": 20120,
+          "sha256": "b272484c94044fd97c181eebdd8ad56a2f4726b710d25318289f9d0fd65ff738"
         },
         {
           "url": "/assets/products/peach-mango-pie.webp",
           "width": 960,
-          "bytes": 32538,
-          "sha256": "f61553a9a7ac7c8c75d0cd5125073acf147d8f7e6f8e7a71b3de144776845dbd"
+          "height": 723,
+          "bytes": 39586,
+          "sha256": "45e29a15a380c61e14e937b18b3992424b86e00ffc12b71d106e00f5b499cf76"
         }
       ]
     },
     {
       "slug": "ube-soft-serve",
       "name": "Ube Soft Serve",
-      "sourceId": "ube-icecream-openverse-9",
+      "sourceId": "ube-cone-full",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "089b6ec1e1c3545dc9ba5cff64681dddf0bce2fe4260ac987e579c9c5d098c13",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "a559b18d83b16fca7550b2e5126f4ca353e0a4ab83b34f2e6382125b84015a87",
+      "framing": "entire-source",
+      "sourceWidth": 640,
+      "sourceHeight": 640,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/ube-soft-serve-320.webp",
           "width": 320,
-          "bytes": 8526,
-          "sha256": "69630981debf71e41512130b654e54f3bd1a0559443248558ceb15e52f4a4ecb"
+          "height": 320,
+          "bytes": 15040,
+          "sha256": "9df3d93a7ae1ae4facbaa3f48946dfd8fc8c2b39e545fcb74571908e7fd76512"
         },
         {
           "url": "/assets/products/ube-soft-serve-640.webp",
           "width": 640,
-          "bytes": 21796,
-          "sha256": "66dd6b73d75fe067f78c5ad9fe22ec47f893cf7c28b8ac933f689d0eda5fbe9d"
+          "height": 640,
+          "bytes": 41288,
+          "sha256": "f4af688c6b9d33d56fd02dae6bfe18bad95ac333dd4bc1f16f3dd8c2071dc239"
         },
         {
           "url": "/assets/products/ube-soft-serve.webp",
-          "width": 960,
-          "bytes": 35064,
-          "sha256": "999b65cf6867240c6901591fb9108941e575db9b43a9a3b44d46b9b4230dc61b"
+          "width": 640,
+          "height": 640,
+          "bytes": 41288,
+          "sha256": "f4af688c6b9d33d56fd02dae6bfe18bad95ac333dd4bc1f16f3dd8c2071dc239"
         }
       ]
     },
     {
       "slug": "burger-fries-combo",
       "name": "Burger & Fries Combo",
-      "sourceId": "classic-cheeseburger-2",
+      "sourceId": "pexels-1556698",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "92a0a8c7b2b39d0ecedadd090b49bf73889daa3c57138696cbe523aa23d0d144",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "143db1a07fd7983e7992611a29cb4fa167c5805737ee1706b904a572bcb990f5",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/burger-fries-combo-320.webp",
           "width": 320,
-          "bytes": 7802,
-          "sha256": "d571e2bf7734add966673c01fdf023d466346b7537a712cfa52c7722e0ae6fe1"
+          "height": 213,
+          "bytes": 4586,
+          "sha256": "5301a7eb0ba8ea8af264923a0aed83633efa4a6094883416e2b250a371a5ea0c"
         },
         {
           "url": "/assets/products/burger-fries-combo-640.webp",
           "width": 640,
-          "bytes": 20674,
-          "sha256": "ef1e7851525d2ccfef383309ad94c9132f823c8e8ea908833b0ba1274552c845"
+          "height": 427,
+          "bytes": 12054,
+          "sha256": "4cb07e4262bc7e0713ac41519acc95613987c1e62d398dc405301760e6d9d1a8"
         },
         {
           "url": "/assets/products/burger-fries-combo.webp",
           "width": 960,
-          "bytes": 37458,
-          "sha256": "e483d9fc94ea143d5ef768723e5335e8f3d062f8a9c6f5195dd52602089d80ad"
+          "height": 640,
+          "bytes": 21606,
+          "sha256": "65ecd41ef50632caecb8f297cc6b373e480d15d89cfb6b80aafb9e35acf1d9b3"
         }
       ]
     },
     {
       "slug": "chicken-spaghetti-combo",
       "name": "Chicken & Spaghetti Combo",
-      "sourceId": "chicken-spaghetti-exact-7",
+      "sourceId": "pexels-13443376",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "bdbb1c3ce7c67a14dcce8fbe8d4e902527d7b18a54829ec158f61200b573dea7",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "863b7b7a4b85d8db8ef98bbcd0540b3f4d70d3e1a20016100f554e4bf02baec0",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1000,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-spaghetti-combo-320.webp",
           "width": 320,
-          "bytes": 8140,
-          "sha256": "d250c5f2b584712efbd30f2ff90ff9eb8e9d165139955790f089580d0c1c685d"
+          "height": 200,
+          "bytes": 16584,
+          "sha256": "9ee12ab20b7a445c503dfef350348c631631be38abf1333dc3bc9faed8dcb7af"
         },
         {
           "url": "/assets/products/chicken-spaghetti-combo-640.webp",
           "width": 640,
-          "bytes": 23664,
-          "sha256": "1c1588e1c047a03d603ed030f030b84d38421e8f86f4723ee04ea289f699f642"
+          "height": 400,
+          "bytes": 54934,
+          "sha256": "507a5531f6e41c86bf7d145010e64abe580680de99cc24dbd31c61c44fe1a68a"
         },
         {
           "url": "/assets/products/chicken-spaghetti-combo.webp",
           "width": 960,
-          "bytes": 43056,
-          "sha256": "296023098e01eae7c9389d7faa12216f8fa5015cb593878b02c9dae29fd59ce3"
+          "height": 600,
+          "bytes": 107462,
+          "sha256": "991edc5e14d5d1ab632eb366281dadc72855f53dbd38e61b95e39e6d895254b9"
         }
       ]
     },
     {
       "slug": "double-burger-feast",
       "name": "Double Burger Feast",
-      "sourceId": "double-beef-burger-1",
+      "sourceId": "pexels-2089717",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "295e712efd75ea8361d202c0f43d5df801c86e31690ae6cb67866c49356d50d1",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "6a7fc219c4ab1f0320248d54e3722d85f9641045f435908a2eef51690862f091",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1280,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/double-burger-feast-320.webp",
           "width": 320,
-          "bytes": 7272,
-          "sha256": "ad43638fe564ed2c1adaff05e86a0c40a6d4c7f0cc83dc0e2fe26c25ecff8cf3"
+          "height": 256,
+          "bytes": 11280,
+          "sha256": "c5967c51d014c49fda3d5adeacb86eaee123b5c935403a6ab0054d7bc1daf4ab"
         },
         {
           "url": "/assets/products/double-burger-feast-640.webp",
           "width": 640,
-          "bytes": 26444,
-          "sha256": "ba76c70814a45c500ff0a70a02a73451312c66fc2ca0ff0a465986231b51a5bf"
+          "height": 512,
+          "bytes": 33420,
+          "sha256": "493884f59afa7989f19a827df7d7f870f68b679cde370b1749d76cfea84d95d7"
         },
         {
           "url": "/assets/products/double-burger-feast.webp",
           "width": 960,
-          "bytes": 62324,
-          "sha256": "3db1115bf659db32f652adacb1e87e321541b30487ff9cc9c4b9caabecfaa8fd"
+          "height": 768,
+          "bytes": 63804,
+          "sha256": "589f890260c9ebc65010f410edbeacd0f2571cf8ed5d2ab4908d2e63c6fe1cd4"
         }
       ]
     },
     {
       "slug": "family-chicken-bundle",
       "name": "Family Chicken Bundle",
-      "sourceId": "friedchicken-new-3",
+      "sourceId": "pexels-3926125",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "9d33d0376c6df2f3b72e4dd21e70aceb62f04da19fe7e6b242d48192cb8b6f2d",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "752a51ca52ec16ea33f08032f43a2aa7fa3d084b5603c8024b16f21a64ee72d8",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1060,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/family-chicken-bundle-320.webp",
           "width": 320,
-          "bytes": 13444,
-          "sha256": "48e859ab0bea3b381cbb1c9884625f831a8ff30783047294aa75e6c901fd602f"
+          "height": 212,
+          "bytes": 9470,
+          "sha256": "c49959609f1d66ff69d67c0abc63f7f4567e78eba5781e78ee56ac11b0027006"
         },
         {
           "url": "/assets/products/family-chicken-bundle-640.webp",
           "width": 640,
-          "bytes": 42534,
-          "sha256": "93d6ed15dcaeefca60896eb0f8945f645cf1cda38b77e43f2c3537318eff7eb3"
+          "height": 424,
+          "bytes": 30824,
+          "sha256": "ea4a1c69b2d3215a0b689915b2e276723e4bccb8120be99d33da6db59eb19995"
         },
         {
           "url": "/assets/products/family-chicken-bundle.webp",
           "width": 960,
-          "bytes": 85222,
-          "sha256": "7cbd362cc4a1a4ee615e1ee42c97e7c017a25ab686163a304abcdc3a2fe2d426"
+          "height": 636,
+          "bytes": 62016,
+          "sha256": "d3a3630fcc6ca955a8bb2267219e18423bbd38d75643b07e24ac7b933bc1de56"
         }
       ]
     },
     {
       "slug": "barkada-burger-box",
       "name": "Barkada Burger Box",
-      "sourceId": "classic-cheeseburger-2",
+      "sourceId": "pexels-1556698",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "92a0a8c7b2b39d0ecedadd090b49bf73889daa3c57138696cbe523aa23d0d144",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "143db1a07fd7983e7992611a29cb4fa167c5805737ee1706b904a572bcb990f5",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/barkada-burger-box-320.webp",
           "width": 320,
-          "bytes": 7802,
-          "sha256": "d571e2bf7734add966673c01fdf023d466346b7537a712cfa52c7722e0ae6fe1"
+          "height": 213,
+          "bytes": 4586,
+          "sha256": "5301a7eb0ba8ea8af264923a0aed83633efa4a6094883416e2b250a371a5ea0c"
         },
         {
           "url": "/assets/products/barkada-burger-box-640.webp",
           "width": 640,
-          "bytes": 20674,
-          "sha256": "ef1e7851525d2ccfef383309ad94c9132f823c8e8ea908833b0ba1274552c845"
+          "height": 427,
+          "bytes": 12054,
+          "sha256": "4cb07e4262bc7e0713ac41519acc95613987c1e62d398dc405301760e6d9d1a8"
         },
         {
           "url": "/assets/products/barkada-burger-box.webp",
           "width": 960,
-          "bytes": 37458,
-          "sha256": "e483d9fc94ea143d5ef768723e5335e8f3d062f8a9c6f5195dd52602089d80ad"
+          "height": 640,
+          "bytes": 21606,
+          "sha256": "65ecd41ef50632caecb8f297cc6b373e480d15d89cfb6b80aafb9e35acf1d9b3"
         }
       ]
     },
     {
       "slug": "family-spaghetti-tray",
       "name": "Family Spaghetti Tray",
-      "sourceId": "filipino-style-spaghetti-0",
+      "sourceId": "pexels-7094340",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "95c677552fe928ad952c512e3102e891011871213824005d308d7d2931eb7f52",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "bd9c920c1f3858253749ad8f13e2fc0753a394280e0565962adc3086520fd344",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/family-spaghetti-tray-320.webp",
           "width": 320,
-          "bytes": 12418,
-          "sha256": "8fec454c7b9ffb3505a5e0fbb26fe624ca3552cad52fda4b54b34f9d5150b8bb"
+          "height": 213,
+          "bytes": 11990,
+          "sha256": "d528b87345f50d2030ab8995c5f447eca3d67b4bea163bf4cbaa507a34840c89"
         },
         {
           "url": "/assets/products/family-spaghetti-tray-640.webp",
           "width": 640,
-          "bytes": 32208,
-          "sha256": "b0a6d35ab3a14e52751a97959de5361430b304fc52977ace71237e6b96634b2b"
+          "height": 427,
+          "bytes": 35412,
+          "sha256": "69e1f38fafda8bd823cf57c9de656eb343661276c9878af2eba30cfd8cc1c163"
         },
         {
           "url": "/assets/products/family-spaghetti-tray.webp",
           "width": 960,
-          "bytes": 58194,
-          "sha256": "37e21dfeb1146239f1732f654c06d0e71a917f090a2ffb2e49317c0af939a247"
+          "height": 640,
+          "bytes": 63928,
+          "sha256": "46d118fbfcfda5bfb7fae082cd6b16712abbe4a798590302cd40016392d46f63"
         }
       ]
     },
     {
       "slug": "bacon-cheeseburger",
       "name": "Bacon Cheeseburger",
-      "sourceId": "classic-cheeseburger-4",
+      "sourceId": "pexels-2089717",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "68464503769a95816f217bab2d3a57895e824347c9b8a6defdd55d63c3ac1042",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "6a7fc219c4ab1f0320248d54e3722d85f9641045f435908a2eef51690862f091",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1280,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/bacon-cheeseburger-320.webp",
           "width": 320,
-          "bytes": 11006,
-          "sha256": "fdcee76b441ca37117381ed8841baa60ac4bf506d7fca53edc05c0cd7eb9d6c2"
+          "height": 256,
+          "bytes": 11280,
+          "sha256": "c5967c51d014c49fda3d5adeacb86eaee123b5c935403a6ab0054d7bc1daf4ab"
         },
         {
           "url": "/assets/products/bacon-cheeseburger-640.webp",
           "width": 640,
-          "bytes": 31380,
-          "sha256": "e94cadad69d654e183e372367263989eb3ec3928a34aaa38fc0d18d95f28fbd6"
+          "height": 512,
+          "bytes": 33420,
+          "sha256": "493884f59afa7989f19a827df7d7f870f68b679cde370b1749d76cfea84d95d7"
         },
         {
           "url": "/assets/products/bacon-cheeseburger.webp",
           "width": 960,
-          "bytes": 57518,
-          "sha256": "c283bcf87694c86ea23681eadb1c636c7ec863c68f9dde0b7afff1367c30e9a9"
+          "height": 768,
+          "bytes": 63804,
+          "sha256": "589f890260c9ebc65010f410edbeacd0f2571cf8ed5d2ab4908d2e63c6fe1cd4"
         }
       ]
     },
     {
       "slug": "mushroom-swiss-burger",
       "name": "Mushroom Swiss Burger",
-      "sourceId": "mushroom-swiss-burger-0",
+      "sourceId": "pexels-10560076",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "fc1687ce284891daa5be08e716401952a103b23f45feb15b39ef4378311d24c1",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "5fb47847f9714597b29df3b863d35ec57866f84fd1097b5370296ee3668a72de",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 2000,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/mushroom-swiss-burger-320.webp",
           "width": 320,
-          "bytes": 18482,
-          "sha256": "f2231e8e330f94c93a3829b2e580126d1906d9a800f0fad623d55829d261af1d"
+          "height": 400,
+          "bytes": 11416,
+          "sha256": "31fe8fbd85ed057cdbf9c8eddfbf24021fb773a8b7853d2db4a72c72acd3fcc0"
         },
         {
           "url": "/assets/products/mushroom-swiss-burger-640.webp",
           "width": 640,
-          "bytes": 60560,
-          "sha256": "bb1a2eb4920af210c55c948642fc8d5a6245da0f5affdc30247e05fa312415e0"
+          "height": 800,
+          "bytes": 29028,
+          "sha256": "1adc1efb33131721087b13d319000b0cbced93302dbf53022d3c9cc7f3baf308"
         },
         {
           "url": "/assets/products/mushroom-swiss-burger.webp",
           "width": 960,
-          "bytes": 122176,
-          "sha256": "8c1e5d8d16559561abb905accb8a13f116994fb4db59388ff1a11afce151ce17"
+          "height": 1200,
+          "bytes": 50492,
+          "sha256": "fbfa848f3dc4805c3945fab19e0b4fed6e5c43728af1160e36c3b2724c30860d"
         }
       ]
     },
     {
       "slug": "chicken-fillet-rice-meal",
       "name": "Chicken Fillet Rice Meal",
-      "sourceId": "chicken-fillet-rice-meal-3",
+      "sourceId": "pexels-12916867",
       "depicts": "dish-reference",
-      "crop": [
-        0.05,
-        0.1,
-        0.7,
-        0.83
-      ],
       "source": "Real camera photograph",
-      "originalSha256": "bae2c5fada364c9da5f409b192a0e1d994148a55c8bfd16e1a36a34219087d3a",
-      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "4aaa15081a7eb0646cb1b98a23b855862a4970bd208c2edb4c01f59436cf5d80",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-fillet-rice-meal-320.webp",
           "width": 320,
-          "bytes": 6246,
-          "sha256": "c9c650c0b8b63ec660138b27fc5137c9c7f63ca59a752b052f12cbafdd443351"
+          "height": 213,
+          "bytes": 8582,
+          "sha256": "db773c3f2c0672769b314ac729aaae90d28bbc012dd2108e3ea48b992e18f443"
         },
         {
           "url": "/assets/products/chicken-fillet-rice-meal-640.webp",
           "width": 640,
-          "bytes": 17666,
-          "sha256": "9413751574e4515727014d271264e193f4839acce74f73bb7bb046e3ca1503b4"
+          "height": 427,
+          "bytes": 26804,
+          "sha256": "cc0b5726a5e8ac33b3d7a47a40fb8c8b1e240e29bf96c348ad0a355c9b4a50f3"
         },
         {
           "url": "/assets/products/chicken-fillet-rice-meal.webp",
           "width": 960,
-          "bytes": 34602,
-          "sha256": "6afc588db48b3b9e25addcb5bc95c874e41a0385ae5295caf676fd1c569dd262"
+          "height": 640,
+          "bytes": 50334,
+          "sha256": "2c87ecffb9be43eb294b4c100f51783839eb89055495cad0bb0a12edb6ec4b5e"
         }
       ]
     },
     {
       "slug": "nuggets-rice-meal",
       "name": "Chicken Nuggets Rice Meal",
-      "sourceId": "chicken-nuggets-0",
+      "sourceId": "pexels-18188572",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "8a6c84027371a99490e71e556e21665d878adcbfd4bafbf201d4884c3f82d59a",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "ee5e7226270be9a53532c8b0a8ec4d2b17883150c81332bc660dcf2472fac447",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/nuggets-rice-meal-320.webp",
           "width": 320,
-          "bytes": 7824,
-          "sha256": "4a6224f370e6631da42445db7febff5c75570cf9263e4a3cb91bdd6290b4d5cd"
+          "height": 213,
+          "bytes": 10352,
+          "sha256": "b70253851bf5c38dce48745ab55421f493402b4ea931d6094d63e67d28e970fe"
         },
         {
           "url": "/assets/products/nuggets-rice-meal-640.webp",
           "width": 640,
-          "bytes": 22530,
-          "sha256": "7122ca6480b9feb6fe0b6de75c47683bbb8eb66acd5a5d1946bfd174c387b129"
+          "height": 427,
+          "bytes": 29592,
+          "sha256": "a61317c6723d3c85129928fce4b29b56ce0925d6e084a51e140a50569bbcf48c"
         },
         {
           "url": "/assets/products/nuggets-rice-meal.webp",
           "width": 960,
-          "bytes": 40796,
-          "sha256": "614b6a10cf9e72b02077441e35406ad090ee7625c6a692ec5cd1d142e1c3b75a"
+          "height": 640,
+          "bytes": 50788,
+          "sha256": "2edb44006522c224fcb40c7f29d7c6c11bffaa78bfb5f87abf160a0d2076180b"
         }
       ]
     },
     {
       "slug": "beef-mushroom-rice-bowl",
       "name": "Beef Mushroom Rice Bowl",
-      "sourceId": "burgersteak-openverse-0",
+      "sourceId": "hamburg-steak-full",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "802dc82e174b51d844285876644572f39abf9c044bd42afa4a172bf3a7e7aa03",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "d2bb21825da69a6e782043d7b4f1b6d328eb4f5b2c7c54c50f2d1eb2c2684217",
+      "framing": "entire-source",
+      "sourceWidth": 1280,
+      "sourceHeight": 853,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/beef-mushroom-rice-bowl-320.webp",
           "width": 320,
-          "bytes": 5270,
-          "sha256": "a4335dd42a711b72876af67a0ed462e03f71ee3293e58c360ac87a835708e325"
+          "height": 213,
+          "bytes": 14570,
+          "sha256": "7f9844b96b8fec672ca4140ac9f8df58147b35b3753eb6982b1831c2b10886b8"
         },
         {
           "url": "/assets/products/beef-mushroom-rice-bowl-640.webp",
           "width": 640,
-          "bytes": 14546,
-          "sha256": "f8d6804523cf4801b4916386732003cb54288db037a14baeefb38a9f0cb1be2d"
+          "height": 427,
+          "bytes": 51236,
+          "sha256": "f952ec5467db055cff82d89bef75f7988e7a5697d99b74019e6bc752156632b8"
         },
         {
           "url": "/assets/products/beef-mushroom-rice-bowl.webp",
           "width": 960,
-          "bytes": 24440,
-          "sha256": "d9fb6ca50e67feac942d43062398aa66b81ff0d05a3349fa4d316c8879843a8c"
+          "height": 640,
+          "bytes": 103268,
+          "sha256": "aeb6de5f914839fc6adf68c317c71c037b5ef4c49abb48c8edc35438cb1aadf6"
         }
       ]
     },
@@ -1757,474 +1908,558 @@
       "name": "Chicken Sisig Bowl",
       "sourceId": "chicken-sisig-bowl-5",
       "depicts": "dish-reference",
-      "crop": [
-        0.2,
-        0.12,
-        0.7,
-        0.72
-      ],
       "source": "Real camera photograph",
       "originalSha256": "931ec52d50d07d0d03ecab12b463c1175f3ff2666638785fa6cca55749a02cba",
-      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding.",
+      "framing": "entire-source",
+      "sourceWidth": 1280,
+      "sourceHeight": 964,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-sisig-bowl-320.webp",
           "width": 320,
-          "bytes": 14270,
-          "sha256": "151d2b91c0dd2cd5b187400e519f5814e69ad892dd795c1cbc6ba9c69bb5a62f"
+          "height": 241,
+          "bytes": 14412,
+          "sha256": "2095b49ecec267187e09fb724035fba5de8e25a39d464d8c3bed7c8a8def452b"
         },
         {
           "url": "/assets/products/chicken-sisig-bowl-640.webp",
           "width": 640,
-          "bytes": 36602,
-          "sha256": "382f32ba5ec3c2b9f70eaa6783ee49a49ab93e2f86cbd5781c11849a6fc5be1d"
+          "height": 482,
+          "bytes": 36648,
+          "sha256": "66792d048014baf9294e214dcc75c30c07304a1b43ac8497be3cf5182f5cac05"
         },
         {
           "url": "/assets/products/chicken-sisig-bowl.webp",
           "width": 960,
-          "bytes": 63044,
-          "sha256": "ce3baff04b5e86019a905b3f89d5a34e53a52b94853308ba1c34fc9ed9eb7f4f"
+          "height": 723,
+          "bytes": 61050,
+          "sha256": "d6c5232d9feaf7394c55642b269e1b4bf566be03e05a988173e32d60edd1e7ab"
         }
       ]
     },
     {
       "slug": "cheesy-baked-spaghetti",
       "name": "Cheesy Baked Spaghetti",
-      "sourceId": "baked-exact-openverse-4",
+      "sourceId": "pexels-14930731",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "0a30e63d455a7aa6cdec153358e5408284a4ecb15ca8e7569957bb74e219e847",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "0402673af98186d17f8f02d6232f9c7dd549f4b8154f47989598e2fd11719f87",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/cheesy-baked-spaghetti-320.webp",
           "width": 320,
-          "bytes": 7656,
-          "sha256": "7ca39d07736dab4dc5a1aa21741b08f1e251041912f17494b1fff2c74d20d8e3"
+          "height": 213,
+          "bytes": 25914,
+          "sha256": "e332535ed97fbe48a57c138597ed27e34d4c8f372db31391d0217ee1ab35c67c"
         },
         {
           "url": "/assets/products/cheesy-baked-spaghetti-640.webp",
           "width": 640,
-          "bytes": 17458,
-          "sha256": "8a2daaba12a495d5c21ebde7e95c838a4e8e235b03f9a443c148b6abd2e2404a"
+          "height": 427,
+          "bytes": 82268,
+          "sha256": "319273ba3d6d5ba0457b67d127706cce9d9397fc1b138d291ee12cee9b821a2b"
         },
         {
           "url": "/assets/products/cheesy-baked-spaghetti.webp",
           "width": 960,
-          "bytes": 29850,
-          "sha256": "184a752a9490dcaddc96e5b3ac7840f056643a9683ae190586ce8afbf70724cf"
+          "height": 640,
+          "bytes": 143238,
+          "sha256": "f35eb81043ce9dece2f85989528afe29c5582315e9714ea9ebef9c2f590daba1"
         }
       ]
     },
     {
       "slug": "creamy-mushroom-pasta",
       "name": "Creamy Mushroom Pasta",
-      "sourceId": "creamy-mushroom-pasta-1",
+      "sourceId": "pexels-14930718",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "68901a7940313bf0f1d5b3c8b8f287c628a8981a4f77f306668ab96f80e69004",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "9a3b4f48896deaf292f1e234de90d2f21bf7b0283484fb4fe800e60744afe22d",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/creamy-mushroom-pasta-320.webp",
           "width": 320,
-          "bytes": 11110,
-          "sha256": "003d185baedcf3ac9c12258bdee62f0046add7a4c2420a85e2d05ed80a1198eb"
+          "height": 213,
+          "bytes": 24742,
+          "sha256": "209ca66214e6444eb88060f8d3aefa6308f64ddd4c2b88f5e12741554eb9537e"
         },
         {
           "url": "/assets/products/creamy-mushroom-pasta-640.webp",
           "width": 640,
-          "bytes": 33396,
-          "sha256": "ba3a7d3f498dbc506c15b92e1c994e0e7d56b4370ff2f19530dea784b74145d3"
+          "height": 427,
+          "bytes": 73042,
+          "sha256": "9a74c548f929c69b3d2de7c532fee2ad78252f0a21da77116bc9bdec17e0e37c"
         },
         {
           "url": "/assets/products/creamy-mushroom-pasta.webp",
           "width": 960,
-          "bytes": 61170,
-          "sha256": "a6fe597780c674bafc28d38ac7e0fc30ddcd7dca865d339d634b4fb7056ec5e3"
+          "height": 640,
+          "bytes": 122474,
+          "sha256": "e21bd3580af6c6c97bbaa5e31322ceb9428a3413098e7cb6da8bf0b6dc7e5759"
         }
       ]
     },
     {
       "slug": "spicy-chicken-spaghetti",
       "name": "Spicy Chicken Spaghetti",
-      "sourceId": "spicy-chicken-spaghetti-0",
+      "sourceId": "pexels-13443376",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "29615e4492a2327b4e9ace7fe9dd8b408e2c6987d2cdbe4466e754a2679cb426",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "863b7b7a4b85d8db8ef98bbcd0540b3f4d70d3e1a20016100f554e4bf02baec0",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1000,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/spicy-chicken-spaghetti-320.webp",
           "width": 320,
-          "bytes": 10052,
-          "sha256": "672f1fa4103e406b71d0dadfc0013447c0959a74d91c97f61ba65112a5d1542f"
+          "height": 200,
+          "bytes": 16584,
+          "sha256": "9ee12ab20b7a445c503dfef350348c631631be38abf1333dc3bc9faed8dcb7af"
         },
         {
           "url": "/assets/products/spicy-chicken-spaghetti-640.webp",
           "width": 640,
-          "bytes": 28422,
-          "sha256": "ad79112e236c6596382269b08e05c0ac60f16d367936f5d2e4d8cf15b1346618"
+          "height": 400,
+          "bytes": 54934,
+          "sha256": "507a5531f6e41c86bf7d145010e64abe580680de99cc24dbd31c61c44fe1a68a"
         },
         {
           "url": "/assets/products/spicy-chicken-spaghetti.webp",
           "width": 960,
-          "bytes": 56264,
-          "sha256": "8f1e2bea8f8c1d37dede0ef2a09c86e3792b5850664af79c36eb2f854e59b3e3"
+          "height": 600,
+          "bytes": 107462,
+          "sha256": "991edc5e14d5d1ab632eb366281dadc72855f53dbd38e61b95e39e6d895254b9"
         }
       ]
     },
     {
       "slug": "loaded-bacon-fries",
       "name": "Loaded Bacon Fries",
-      "sourceId": "loaded-bacon-fries-2",
+      "sourceId": "pexels-17035133",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "61ee62c72cc430cd38362b7d786ddd0f3759969b178b68343a6f7c1cbcd650e4",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "c3e5f03fa76826bb85df7d3bbc11f5b5ce0e1104e4df84364064a26e7a6c92d7",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 2399,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/loaded-bacon-fries-320.webp",
           "width": 320,
-          "bytes": 11658,
-          "sha256": "b2e886a1bc8588c516f4dfdbae66ee5f282cd691fc2a9c5140145059593a5505"
+          "height": 480,
+          "bytes": 15920,
+          "sha256": "3a38827fe4219e10a4383ee8ddff74244d2d1cd5ef9862a996197d141757bce8"
         },
         {
           "url": "/assets/products/loaded-bacon-fries-640.webp",
           "width": 640,
-          "bytes": 33548,
-          "sha256": "912886256fefad97ccfb2f29bb8cbce8a60ec111a5382db79a139a2049e2eb6f"
+          "height": 960,
+          "bytes": 38576,
+          "sha256": "3ba9dd113fbec2d2f4d9da1ecbf5a3a3114ef5debbb86e29864c22bc3fc04e4c"
         },
         {
           "url": "/assets/products/loaded-bacon-fries.webp",
           "width": 960,
-          "bytes": 66418,
-          "sha256": "d371098db7b4faf3c07f033412d0f719ceaffced8ef00af4e32522912c943cb6"
+          "height": 1439,
+          "bytes": 63044,
+          "sha256": "615b3fd9c25ade82210d199385e6fc866c2f400022ffeb5bb4b2b3c684e8bf96"
         }
       ]
     },
     {
       "slug": "garlic-bread",
       "name": "Garlic Bread",
-      "sourceId": "garlic-bread-3",
+      "sourceId": "pexels-27126839",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "98f05d3bf6500f8fb60201425536539cb2f2c6088c8e4c65ceaff79548ae134a",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "ed381332241be00da267555a432cd2404967939756f2c45b51e833f53eb2769d",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 2400,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/garlic-bread-320.webp",
           "width": 320,
-          "bytes": 7850,
-          "sha256": "1d214b4ec7d30e084593bbe67b499a8b73d30cdaa956639851ad38a5b50219d6"
+          "height": 480,
+          "bytes": 7490,
+          "sha256": "0b9bd5b62eec2b6dd9b4394f3fa1f556fd089608ff12f1c2a0e99741498897a1"
         },
         {
           "url": "/assets/products/garlic-bread-640.webp",
           "width": 640,
-          "bytes": 26070,
-          "sha256": "d7e7c4c2c65a95c49877eb1e88cd95aa068a03a75405d81a5be8681364288815"
+          "height": 960,
+          "bytes": 19422,
+          "sha256": "a92e03bad44aaeac938e94e3bc1c7f4e8e0254433218e70a076d5968edfa4115"
         },
         {
           "url": "/assets/products/garlic-bread.webp",
           "width": 960,
-          "bytes": 54786,
-          "sha256": "d98e3bbd20a6682b8f1943f1b1d9106f3e83ccb515abf0b39ac9c7a58ce66bcf"
+          "height": 1440,
+          "bytes": 36342,
+          "sha256": "94dfba905cad432520a7a6c79d9c23974a0f23af80c6f9457633b93b174334eb"
         }
       ]
     },
     {
       "slug": "chocolate-milkshake",
       "name": "Chocolate Milkshake",
-      "sourceId": "chocolate-milkshake-4",
+      "sourceId": "pexels-3727250",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "f1e45bb0f037cb13953ed3ceeb64f34257bfa60584a2243298b1adacd7d662f5",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "96fc54314f63aa69b837e6f74ff39ae97792633155c2e352d224bef9e3a41434",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chocolate-milkshake-320.webp",
           "width": 320,
-          "bytes": 6826,
-          "sha256": "f59863ddd00509679629e1ca480a1dee6f927e50fe1c57385c7a677d7cd8797f"
+          "height": 213,
+          "bytes": 8112,
+          "sha256": "6fed636c169b5c1a4fa2154ab8417e121c91dfb287fd3cddb6e0dcb3206177fc"
         },
         {
           "url": "/assets/products/chocolate-milkshake-640.webp",
           "width": 640,
-          "bytes": 26854,
-          "sha256": "961cc53350e1ab28fb2f60261e70e43e4f7b4a742c4352e7b57162a8f6974034"
+          "height": 427,
+          "bytes": 27406,
+          "sha256": "f95acc8971c0b67e3b2b71a0d973a7de01a7ab3dcb312952b88e9e6aed39d640"
         },
         {
           "url": "/assets/products/chocolate-milkshake.webp",
           "width": 960,
-          "bytes": 58648,
-          "sha256": "e2887c6e2a95e3e7fcaaf8e8ea65c7f9bab96f9cef5a8ed6e29e1352881855c7"
+          "height": 640,
+          "bytes": 58464,
+          "sha256": "6f0ce81a002b9e6373648e974edcb46d6a54ffd5c809b570737d0ab91a1acdaf"
         }
       ]
     },
     {
       "slug": "vanilla-milkshake",
       "name": "Vanilla Milkshake",
-      "sourceId": "vanilla-milkshake-0",
+      "sourceId": "pexels-28525197",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "8cc791c4591b8df3bf43b9fef701a7d8f8e5bfa7ad1d3a2c1c065311bc03c85e",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "e66d78993e568536e7f86e69d55fc7affdc4c57e82c842e1ac55d516a18aa0f7",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/vanilla-milkshake-320.webp",
           "width": 320,
-          "bytes": 3708,
-          "sha256": "64a1b1933c74b07b26d830492860f0e2f52092ebe6a38ae0066bf4034dba03b9"
+          "height": 213,
+          "bytes": 6808,
+          "sha256": "ebeb7f11a7102f4c7f3c44ba9d87a2f52199a46eef80ef0f8ced59bfa01423f3"
         },
         {
           "url": "/assets/products/vanilla-milkshake-640.webp",
           "width": 640,
-          "bytes": 9880,
-          "sha256": "85bd47c21da557c18ad2c23d4e4e0608f450ab075b7c69ab9ec676ed1e8bd164"
+          "height": 427,
+          "bytes": 19518,
+          "sha256": "49bce03b1b49908baf46bd51ea9438edb03809b4ac98aabf5bf5f4c50c17a185"
         },
         {
           "url": "/assets/products/vanilla-milkshake.webp",
           "width": 960,
-          "bytes": 18304,
-          "sha256": "2fdd3a4ad6b0a553af1ef40e794d15c90a4bbabe8d7a6c7579a84766d9b5694b"
+          "height": 640,
+          "bytes": 36772,
+          "sha256": "da83e19d24895e833e19347ac1c63d5b57db8f6454290b4890b659cff176476b"
         }
       ]
     },
     {
       "slug": "caramel-sundae",
       "name": "Caramel Sundae",
-      "sourceId": "caramel-sundae-exact-0",
+      "sourceId": "pexels-34452172",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "82e2b7087c92eb69eea3f8afe0040097a0beb641a85aa937f13718981993e1de",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "d7055338e2eede07e71a95bcbd1481be034fbae81965e3cdd744fb265579af3b",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 2400,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/caramel-sundae-320.webp",
           "width": 320,
-          "bytes": 4456,
-          "sha256": "28c78cda6a16682512ecba2387c06ffe256de0e7243b88aae47814d009cb45d6"
+          "height": 480,
+          "bytes": 6514,
+          "sha256": "f17a72c67b31326db2b9f93a2e78bdba26a321119feba3483ee4a81b01a1c572"
         },
         {
           "url": "/assets/products/caramel-sundae-640.webp",
           "width": 640,
-          "bytes": 11128,
-          "sha256": "14064fcc19f0062c6de477ed4673f800d2e4b642c5dcf7955e2c384a6dd4a957"
+          "height": 960,
+          "bytes": 17164,
+          "sha256": "7a7a7cd76f9935a39ebb82aea5df52a22ed23fe55168ba67188e5c4fad4069a2"
         },
         {
           "url": "/assets/products/caramel-sundae.webp",
           "width": 960,
-          "bytes": 19404,
-          "sha256": "077a97b93fbb988f8f05dec44ecaae216baddb88dcaae6c0345a2ebdf1edf78a"
+          "height": 1440,
+          "bytes": 30038,
+          "sha256": "eae5f7e185820cffbd56d73752e0af1ce1cea4385044060ac3d96fe373bd3681"
         }
       ]
     },
     {
       "slug": "chocolate-brownie",
       "name": "Chocolate Brownie",
-      "sourceId": "chocolate-brownie-6",
+      "sourceId": "pexels-38028992",
       "depicts": "dish-reference",
       "source": "Real camera photograph",
-      "originalSha256": "b2ee8a46afef6c47ef6658ff2d40f34cc7559f6f665813cfdab5c049807dc2d4",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "7f2d109e662fc5f55bb68e41e7f5d0b66bb59cd408320471bcc141e0901d8b0c",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1600,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chocolate-brownie-320.webp",
           "width": 320,
-          "bytes": 7928,
-          "sha256": "c0f7e284175c4ad8f6c68c8a22cf92083078d4191f69efbc1efc94a5f8cfd987"
+          "height": 320,
+          "bytes": 4792,
+          "sha256": "875629399e0a96da7da9cdf7ab9768b6c9eaf439ad38f430d41659977cb840a0"
         },
         {
           "url": "/assets/products/chocolate-brownie-640.webp",
           "width": 640,
-          "bytes": 21374,
-          "sha256": "06c7d5d77319ef134049f437db12ec45cb728356692c36f249cc0dccbc7b4728"
+          "height": 640,
+          "bytes": 16316,
+          "sha256": "2cc99d48c8b4609932d73be23235863b306d873e180e8680b607425c0b5e1b63"
         },
         {
           "url": "/assets/products/chocolate-brownie.webp",
           "width": 960,
-          "bytes": 34446,
-          "sha256": "abf3728d26158b4cf92cd1eca8964a52d5e29e537c576aa274bbcc97cda68485"
+          "height": 960,
+          "bytes": 32180,
+          "sha256": "c2b7aa947e9fe55d4200ff9fed4482d5ef601c63cb5a3f79da108e99c625081d"
         }
       ]
     },
     {
       "slug": "nuggets-fries-combo",
       "name": "Nuggets & Fries Combo",
-      "sourceId": "chicken-nuggets-0",
+      "sourceId": "pexels-18188572",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "8a6c84027371a99490e71e556e21665d878adcbfd4bafbf201d4884c3f82d59a",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "ee5e7226270be9a53532c8b0a8ec4d2b17883150c81332bc660dcf2472fac447",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/nuggets-fries-combo-320.webp",
           "width": 320,
-          "bytes": 7824,
-          "sha256": "4a6224f370e6631da42445db7febff5c75570cf9263e4a3cb91bdd6290b4d5cd"
+          "height": 213,
+          "bytes": 10352,
+          "sha256": "b70253851bf5c38dce48745ab55421f493402b4ea931d6094d63e67d28e970fe"
         },
         {
           "url": "/assets/products/nuggets-fries-combo-640.webp",
           "width": 640,
-          "bytes": 22530,
-          "sha256": "7122ca6480b9feb6fe0b6de75c47683bbb8eb66acd5a5d1946bfd174c387b129"
+          "height": 427,
+          "bytes": 29592,
+          "sha256": "a61317c6723d3c85129928fce4b29b56ce0925d6e084a51e140a50569bbcf48c"
         },
         {
           "url": "/assets/products/nuggets-fries-combo.webp",
           "width": 960,
-          "bytes": 40796,
-          "sha256": "614b6a10cf9e72b02077441e35406ad090ee7625c6a692ec5cd1d142e1c3b75a"
+          "height": 640,
+          "bytes": 50788,
+          "sha256": "2edb44006522c224fcb40c7f29d7c6c11bffaa78bfb5f87abf160a0d2076180b"
         }
       ]
     },
     {
       "slug": "chicken-rice-drink-combo",
       "name": "Chicken Rice & Drink Combo",
-      "sourceId": "friedchicken-new-1",
+      "sourceId": "pexels-3926125",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "6ed863d5ed13d775171acf9012c4a6b23ba4a6c2eda14406dea65bc885e46733",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "752a51ca52ec16ea33f08032f43a2aa7fa3d084b5603c8024b16f21a64ee72d8",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1060,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-rice-drink-combo-320.webp",
           "width": 320,
-          "bytes": 15230,
-          "sha256": "2684c5d1b4098da7b480b84d4adb0f139d0368f6aab8a8f18b2999d405ff8c80"
+          "height": 212,
+          "bytes": 9470,
+          "sha256": "c49959609f1d66ff69d67c0abc63f7f4567e78eba5781e78ee56ac11b0027006"
         },
         {
           "url": "/assets/products/chicken-rice-drink-combo-640.webp",
           "width": 640,
-          "bytes": 41580,
-          "sha256": "4f4e6b5f5b019274a777746c4e35273cb8238c2a79cf000ea7f7ddfd38ee5ccc"
+          "height": 424,
+          "bytes": 30824,
+          "sha256": "ea4a1c69b2d3215a0b689915b2e276723e4bccb8120be99d33da6db59eb19995"
         },
         {
           "url": "/assets/products/chicken-rice-drink-combo.webp",
           "width": 960,
-          "bytes": 71514,
-          "sha256": "ea9df7b70921f62a6e7f275052ee5cec222021e292b4870905bc67210d0ab819"
+          "height": 636,
+          "bytes": 62016,
+          "sha256": "d3a3630fcc6ca955a8bb2267219e18423bbd38d75643b07e24ac7b933bc1de56"
         }
       ]
     },
     {
       "slug": "spaghetti-drink-combo",
       "name": "Spaghetti & Drink Combo",
-      "sourceId": "filipino-style-spaghetti-0",
+      "sourceId": "pexels-7094340",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "95c677552fe928ad952c512e3102e891011871213824005d308d7d2931eb7f52",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "bd9c920c1f3858253749ad8f13e2fc0753a394280e0565962adc3086520fd344",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/spaghetti-drink-combo-320.webp",
           "width": 320,
-          "bytes": 12418,
-          "sha256": "8fec454c7b9ffb3505a5e0fbb26fe624ca3552cad52fda4b54b34f9d5150b8bb"
+          "height": 213,
+          "bytes": 11990,
+          "sha256": "d528b87345f50d2030ab8995c5f447eca3d67b4bea163bf4cbaa507a34840c89"
         },
         {
           "url": "/assets/products/spaghetti-drink-combo-640.webp",
           "width": 640,
-          "bytes": 32208,
-          "sha256": "b0a6d35ab3a14e52751a97959de5361430b304fc52977ace71237e6b96634b2b"
+          "height": 427,
+          "bytes": 35412,
+          "sha256": "69e1f38fafda8bd823cf57c9de656eb343661276c9878af2eba30cfd8cc1c163"
         },
         {
           "url": "/assets/products/spaghetti-drink-combo.webp",
           "width": 960,
-          "bytes": 58194,
-          "sha256": "37e21dfeb1146239f1732f654c06d0e71a917f090a2ffb2e49317c0af939a247"
+          "height": 640,
+          "bytes": 63928,
+          "sha256": "46d118fbfcfda5bfb7fae082cd6b16712abbe4a798590302cd40016392d46f63"
         }
       ]
     },
     {
       "slug": "family-carbonara-tray",
       "name": "Family Carbonara Tray",
-      "sourceId": "creamy-carbonara-4",
+      "sourceId": "pexels-12557543",
       "depicts": "main-dish",
-      "crop": [
-        0.03,
-        0.12,
-        0.91,
-        0.7
-      ],
       "source": "Real camera photograph",
-      "originalSha256": "8c54e2891b31aaf05d20f9f89bd2639e6ea9b257030a6b10d5a5f8f5213bc496",
-      "adaptations": "Reviewed crop, aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "12c5c03f3599b8258bcd2c0e1ea983f3010a309035a90e69b8eb629f8752e3da",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1068,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/family-carbonara-tray-320.webp",
           "width": 320,
-          "bytes": 11082,
-          "sha256": "3d9fed5c6fe73d6e4004b9d5dbed23e1e7a5428e28bf424f75bff3a25dd94ad4"
+          "height": 214,
+          "bytes": 10964,
+          "sha256": "ee2e4561eb34a1bdc21b7ccb717e1c96bbd1ab339d8417c222df7f69794fd462"
         },
         {
           "url": "/assets/products/family-carbonara-tray-640.webp",
           "width": 640,
-          "bytes": 32522,
-          "sha256": "7debc6861348cedda780a49d55702c54ebc1b7a8a76031dd8b2219d3143a7f83"
+          "height": 427,
+          "bytes": 35998,
+          "sha256": "da128d3508251823fbc2a3582f748db83d5b8e98eb5af3362e6964b93187e0d8"
         },
         {
           "url": "/assets/products/family-carbonara-tray.webp",
           "width": 960,
-          "bytes": 67546,
-          "sha256": "bad834007bbef2bf17b07659a6cc507ebf1318c2fe660df51d1c46d280f7177e"
+          "height": 641,
+          "bytes": 70420,
+          "sha256": "4a06a31e4c1bc84297d783f053790aac97ccd6287aefb34a95ab846573289da9"
         }
       ]
     },
     {
       "slug": "chicken-pasta-party-set",
       "name": "Chicken & Pasta Party Set",
-      "sourceId": "friedchicken-new-3",
+      "sourceId": "pexels-3926125",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "9d33d0376c6df2f3b72e4dd21e70aceb62f04da19fe7e6b242d48192cb8b6f2d",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "752a51ca52ec16ea33f08032f43a2aa7fa3d084b5603c8024b16f21a64ee72d8",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1060,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/chicken-pasta-party-set-320.webp",
           "width": 320,
-          "bytes": 13444,
-          "sha256": "48e859ab0bea3b381cbb1c9884625f831a8ff30783047294aa75e6c901fd602f"
+          "height": 212,
+          "bytes": 9470,
+          "sha256": "c49959609f1d66ff69d67c0abc63f7f4567e78eba5781e78ee56ac11b0027006"
         },
         {
           "url": "/assets/products/chicken-pasta-party-set-640.webp",
           "width": 640,
-          "bytes": 42534,
-          "sha256": "93d6ed15dcaeefca60896eb0f8945f645cf1cda38b77e43f2c3537318eff7eb3"
+          "height": 424,
+          "bytes": 30824,
+          "sha256": "ea4a1c69b2d3215a0b689915b2e276723e4bccb8120be99d33da6db59eb19995"
         },
         {
           "url": "/assets/products/chicken-pasta-party-set.webp",
           "width": 960,
-          "bytes": 85222,
-          "sha256": "7cbd362cc4a1a4ee615e1ee42c97e7c017a25ab686163a304abcdc3a2fe2d426"
+          "height": 636,
+          "bytes": 62016,
+          "sha256": "d3a3630fcc6ca955a8bb2267219e18423bbd38d75643b07e24ac7b933bc1de56"
         }
       ]
     },
     {
       "slug": "family-burger-chicken-box",
       "name": "Family Burger & Chicken Box",
-      "sourceId": "classic-cheeseburger-2",
+      "sourceId": "pexels-1556698",
       "depicts": "main-dish",
       "source": "Real camera photograph",
-      "originalSha256": "92a0a8c7b2b39d0ecedadd090b49bf73889daa3c57138696cbe523aa23d0d144",
-      "adaptations": "Aspect-ratio padding, resizing and WebP encoding.",
+      "originalSha256": "143db1a07fd7983e7992611a29cb4fa167c5805737ee1706b904a572bcb990f5",
+      "framing": "entire-source",
+      "sourceWidth": 1600,
+      "sourceHeight": 1067,
+      "adaptations": "Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.",
       "variants": [
         {
           "url": "/assets/products/family-burger-chicken-box-320.webp",
           "width": 320,
-          "bytes": 7802,
-          "sha256": "d571e2bf7734add966673c01fdf023d466346b7537a712cfa52c7722e0ae6fe1"
+          "height": 213,
+          "bytes": 4586,
+          "sha256": "5301a7eb0ba8ea8af264923a0aed83633efa4a6094883416e2b250a371a5ea0c"
         },
         {
           "url": "/assets/products/family-burger-chicken-box-640.webp",
           "width": 640,
-          "bytes": 20674,
-          "sha256": "ef1e7851525d2ccfef383309ad94c9132f823c8e8ea908833b0ba1274552c845"
+          "height": 427,
+          "bytes": 12054,
+          "sha256": "4cb07e4262bc7e0713ac41519acc95613987c1e62d398dc405301760e6d9d1a8"
         },
         {
           "url": "/assets/products/family-burger-chicken-box.webp",
           "width": 960,
-          "bytes": 37458,
-          "sha256": "e483d9fc94ea143d5ef768723e5335e8f3d062f8a9c6f5195dd52602089d80ad"
+          "height": 640,
+          "bytes": 21606,
+          "sha256": "65ecd41ef50632caecb8f297cc6b373e480d15d89cfb6b80aafb9e35acf1d9b3"
         }
       ]
     }

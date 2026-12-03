@@ -54,6 +54,9 @@ test('All 54 products use sourced real photographs and valid responsive WebP fil
   assert.equal(manifest.mediaType, 'real-photographs');
   const credits = JSON.parse(await readFile('client/src/data/product-photo-credits.json', 'utf8'));
   assert.equal(credits.products.length, 54);
+  const imageWidths = JSON.parse(
+    await readFile('client/src/data/product-image-widths.json', 'utf8'),
+  );
   const sourceIds = new Set(manifest.sources.map((source: { id: string }) => source.id));
   assert.equal(sourceIds.size, manifest.sources.length);
   for (const source of manifest.sources) {
@@ -61,8 +64,14 @@ test('All 54 products use sourced real photographs and valid responsive WebP fil
     assert.equal(source.visuallyReviewed, true);
     assert(source.author && source.title && source.downloadedSha256);
     assert.match(source.pageUrl, /^https:\/\//);
-    assert.match(source.licenseUrl, /^https:\/\/creativecommons\.org\//);
-    assert.match(source.license, /^(CC BY(?:-SA)? (?:2\.0|2\.5|3\.0|4\.0)|CC0|Public domain)$/);
+    assert.match(
+      source.licenseUrl,
+      /^https:\/\/(?:creativecommons\.org\/|www\.pexels\.com\/license\/)/,
+    );
+    assert.match(
+      source.license,
+      /^(CC BY(?:-SA)? (?:2\.0|2\.5|3\.0|4\.0)|CC0|Public domain|Pexels License)$/,
+    );
   }
   assert.equal(manifest.products.length, 54);
   for (const product of catalogProducts) {
@@ -74,15 +83,24 @@ test('All 54 products use sourced real photographs and valid responsive WebP fil
     );
     assert.equal(attribution.sourceId, entry.sourceId);
     if (product.category >= 7) assert.equal(entry.depicts, 'main-dish');
+    assert.equal(entry.framing, 'entire-source');
+    assert.equal(Object.hasOwn(entry, 'crop'), false);
+    assert(entry.sourceWidth >= 640 && entry.sourceHeight > 0);
     assert.equal(entry.variants.length, 3);
     assert.equal(entry.variants[2].url, catalogImage(product.slug));
+    assert.equal(imageWidths[entry.variants[2].url], entry.variants[2].width);
+    assert(entry.variants[2].width <= entry.sourceWidth, 'Photographs must not be upscaled.');
     for (const variant of entry.variants) {
       const buffer = await readFile(`client/public${variant.url}`);
       assert.equal(createHash('sha256').update(buffer).digest('hex'), variant.sha256);
       const metadata = await sharp(buffer).metadata();
       assert.equal(metadata.format, 'webp');
       assert.equal(metadata.width, variant.width);
-      assert.equal(metadata.height, Math.round((variant.width * 2) / 3));
+      assert.equal(metadata.height, variant.height);
+      assert(
+        Math.abs(metadata.height! - (variant.width * entry.sourceHeight) / entry.sourceWidth) <= 1,
+        variant.url + ' must retain the full source aspect ratio',
+      );
       assert(buffer.length < 160000, `${variant.url} should stay light enough for the menu`);
     }
   }

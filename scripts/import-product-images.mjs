@@ -15,7 +15,9 @@ for (const source of plan.sources) {
   if (
     source.type !== 'photograph' ||
     !source.visuallyReviewed ||
-    !/^(CC BY(?:-SA)? (?:2\.0|2\.5|3\.0|4\.0)|CC0|Public domain)$/.test(source.license)
+    !/^(CC BY(?:-SA)? (?:2\.0|2\.5|3\.0|4\.0)|CC0|Public domain|Pexels License|Unsplash License)$/.test(
+      source.license,
+    )
   )
     throw new Error(`Unreviewed or unsupported photographic source: ${source.id}`);
   for (const value of [source.pageUrl, source.downloadUrl, source.licenseUrl])
@@ -43,48 +45,41 @@ for (const source of plan.sources) {
   originals.set(source.id, bytes);
   sources.push({ ...source });
 }
+for (const product of plan.products) {
+  if (Object.hasOwn(product, 'crop') || !originals.has(product.sourceId))
+    throw new Error('Every product must reference an uncropped photograph.');
+}
 const products = [];
 for (const product of plan.products) {
   const original = originals.get(product.sourceId);
   if (!original || !/^[a-z0-9-]+$/.test(product.slug))
     throw new Error('Missing product photograph.');
-  let photo = sharp(original).rotate();
-  if (product.crop) {
-    const metadata = await sharp(await photo.toBuffer()).metadata();
-    const [x, y, width, height] = product.crop;
-    if (
-      ![x, y, width, height].every((value) => Number.isFinite(value) && value >= 0) ||
-      width <= 0 ||
-      height <= 0 ||
-      x + width > 1.001 ||
-      y + height > 1.001
-    )
-      throw new Error('Invalid reviewed crop.');
-    photo = sharp(await photo.toBuffer()).extract({
-      left: Math.round(x * metadata.width),
-      top: Math.round(y * metadata.height),
-      width: Math.min(
-        Math.round(width * metadata.width),
-        metadata.width - Math.round(x * metadata.width),
-      ),
-      height: Math.min(
-        Math.round(height * metadata.height),
-        metadata.height - Math.round(y * metadata.height),
-      ),
-    });
-  }
-  const base = await photo
-    .resize(960, 640, { fit: 'contain', background: '#f8f3ec' })
-    .png()
-    .toBuffer();
+  if (Object.hasOwn(product, 'crop'))
+    throw new Error(
+      'Cropped product photos are forbidden; select a well-framed original photograph.',
+    );
+  const { data: fullPhoto, info } = await sharp(original)
+    .rotate()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  if (info.width < 640) throw new Error('Select a higher-resolution photograph: ' + product.slug);
+  const photo = sharp(fullPhoto, {
+    raw: { width: info.width, height: info.height, channels: info.channels },
+  });
   const variants = [];
   for (const width of [320, 640, 960]) {
     const filename = `${product.slug}${width === 960 ? '' : `-${width}`}.webp`;
-    const buffer = await sharp(base).resize({ width }).webp({ quality: 81, effort: 5 }).toBuffer();
+    const buffer = await photo
+      .clone()
+      .resize({ width, withoutEnlargement: true })
+      .webp({ quality: 81, effort: 5 })
+      .toBuffer();
+    const metadata = await sharp(buffer).metadata();
     await writeFile(`client/public/assets/products/${filename}`, buffer);
     variants.push({
       url: `/assets/products/${filename}`,
-      width,
+      width: metadata.width,
+      height: metadata.height,
       bytes: buffer.length,
       sha256: createHash('sha256').update(buffer).digest('hex'),
     });
@@ -94,12 +89,24 @@ for (const product of plan.products) {
     ...product,
     source: 'Real camera photograph',
     originalSha256: source.downloadedSha256,
-    adaptations: product.crop
-      ? 'Reviewed crop, aspect-ratio padding, resizing and WebP encoding.'
-      : 'Aspect-ratio padding, resizing and WebP encoding.',
+    framing: 'entire-source',
+    sourceWidth: info.width,
+    sourceHeight: info.height,
+    adaptations:
+      'Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.',
     variants,
   });
 }
+await writeFile(
+  'client/src/data/product-image-widths.json',
+  JSON.stringify(
+    Object.fromEntries(
+      products.map((product) => [product.variants[2].url, product.variants[2].width]),
+    ),
+    null,
+    2,
+  ) + '\n',
+);
 const manifest = {
   updatedOn: plan.updatedOn,
   mediaType: 'real-photographs',

@@ -19,9 +19,9 @@ export function PhotoCredits() {
           show the main dish; read each description for the full meal inclusions and serving counts.
         </p>
         <p>
-          The named photographers retain their image rights. Cropped and resized WebP copies retain
-          the source photo’s license. Source links, license terms and the changes made are listed
-          below.
+          The named photographers retain their image rights. Proportionally resized WebP copies
+          retain the source photo’s license. Source links, license terms and the changes made are
+          listed below.
         </p>
       </div>
       <div className="photo-credits-grid">
@@ -29,7 +29,11 @@ export function PhotoCredits() {
           const source = credits.sources.find((item) => item.id === product.sourceId)!;
           return (
             <article className="photo-credit-card" id={product.slug} key={product.slug}>
-              <FoodImage src={`/assets/products/${product.slug}.webp`} alt={product.name} />
+              <FoodImage
+                src={`/assets/products/${product.slug}.webp`}
+                alt={product.name}
+                sizes="(max-width: 600px) 90vw, (max-width: 900px) 45vw, 380px"
+              />
               <div>
                 <h2>{product.name}</h2>
                 {product.depicts === 'main-dish' && (

@@ -3,6 +3,7 @@ import { X, Minus, Plus, UtensilsCrossed, ArrowLeft, AlertCircle } from 'lucide-
 import { Link } from 'react-router-dom';
 import { money } from '../../../shared/domain';
 import { useApp } from '../stores/app';
+import imageWidths from '../data/product-image-widths.json';
 export function Price({ value, currency }: { value: number; currency?: string }) {
   const { settings } = useApp();
   return <>{money(value, currency ?? settings?.currency ?? 'PHP')}</>;
@@ -30,20 +31,29 @@ export function FoodImage({
   alt,
   className = '',
   priority = false,
+  sizes = '(max-width: 600px) 46vw, (max-width: 1100px) 30vw, 260px',
 }: {
   src: string;
   alt: string;
   className?: string;
   priority?: boolean;
+  sizes?: string;
 }) {
   const responsive = /^\/assets\/products\/[a-z0-9-]+\.webp$/.test(src);
   const base = src.replace(/\.webp$/, '');
+  const sourceWidth = imageWidths[src as keyof typeof imageWidths] ?? 960;
+  const responsiveSources = [
+    `${base}-320.webp 320w`,
+    ...(sourceWidth > 640 ? [`${base}-640.webp 640w`] : []),
+    `${src} ${sourceWidth}w`,
+  ].join(', ');
   return (
     <img
       className={`food-image ${className}`}
       src={src}
-      srcSet={responsive ? `${base}-320.webp 320w, ${base}-640.webp 640w, ${src} 960w` : undefined}
-      sizes={responsive ? '(max-width: 600px) 48vw, (max-width: 1100px) 33vw, 320px' : undefined}
+      srcSet={responsive ? responsiveSources : undefined}
+      sizes={responsive ? sizes : undefined}
+      style={{ objectFit: 'contain', objectPosition: 'center' }}
       alt={alt}
       loading={priority ? 'eager' : 'lazy'}
       decoding="async"

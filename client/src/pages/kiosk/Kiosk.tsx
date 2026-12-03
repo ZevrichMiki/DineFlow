@@ -159,6 +159,7 @@ export function Welcome() {
           <div className="welcome-orbit" />
           <FoodImage
             priority
+            sizes="(max-width: 700px) 90vw, (max-width: 1400px) 48vw, 680px"
             src={welcomeHero?.imageUrl ?? '/assets/burger.jpg'}
             alt={welcomeHero?.name ?? 'Freshly prepared restaurant favorite'}
           />
@@ -391,7 +392,11 @@ export function Kiosk() {
                     Make it yours <ArrowRight size={16} />
                   </button>
                 </div>
-                <FoodImage src={hero.imageUrl} alt={hero.name} />
+                <FoodImage
+                  src={hero.imageUrl}
+                  alt={hero.name}
+                  sizes="(max-width: 600px) 46vw, (max-width: 1100px) 40vw, 460px"
+                />
                 <span className="hero-sticker">
                   100%<small>HAPPY BITES</small>
                 </span>
@@ -678,7 +683,11 @@ export function Customize({
     <Modal title={item ? 'Make it yours · Edit item' : 'Make it yours'} onClose={onClose} wide>
       <div className="customize-layout">
         <div className="customize-overview">
-          <FoodImage src={p.imageUrl} alt={p.name} />
+          <FoodImage
+            src={p.imageUrl}
+            alt={p.name}
+            sizes="(max-width: 600px) calc(100vw - 72px), (max-width: 1100px) 44vw, 520px"
+          />
           <div>
             <span className="eyebrow">FRESHLY MADE TO ORDER</span>
             <h2>{p.name}</h2>

@@ -1,5 +1,26 @@
-import { test, expect, type Page, type BrowserContext } from '@playwright/test';
+import { test, expect, type Page, type BrowserContext, type Locator } from '@playwright/test';
 import { mkdir } from 'node:fs/promises';
+async function expectFullPhoto(image: Locator) {
+  await expect
+    .poll(() =>
+      image.evaluate((element: HTMLImageElement) => element.complete && element.naturalWidth > 0),
+    )
+    .toBe(true);
+  await expect(image).toHaveCSS('object-fit', 'contain');
+  await expect(image).toHaveCSS('transform', 'none');
+  expect(
+    await image.evaluate((element) => {
+      const photo = element.getBoundingClientRect();
+      const frame = element.parentElement!.getBoundingClientRect();
+      return (
+        photo.left >= frame.left - 1 &&
+        photo.top >= frame.top - 1 &&
+        photo.right <= frame.right + 1 &&
+        photo.bottom <= frame.bottom + 1
+      );
+    }),
+  ).toBe(true);
+}
 const password = process.env.SEED_PASSWORD ?? 'DineFlow2026!';
 async function signIn(page: Page, role: string) {
   await page.goto('/login');
@@ -102,6 +123,11 @@ test('Welcome and kiosk remain usable at desktop, portrait kiosk, tablet and mob
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1),
     ).toBe(true);
+    await expect(page.locator('.welcome-visual > img')).toHaveAttribute(
+      'src',
+      /^\/assets\/products\//,
+    );
+    await expectFullPhoto(page.locator('.welcome-visual > img'));
     await page.screenshot({ path: `outputs/screenshots/welcome-${width}.png`, fullPage: true });
     await page.getByRole('button', { name: 'Start my order' }).click();
     await page.getByRole('button', { name: /Dine in Make yourself/ }).click();
@@ -112,6 +138,7 @@ test('Welcome and kiosk remain usable at desktop, portrait kiosk, tablet and mob
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1),
     ).toBe(true);
+    await expectFullPhoto(page.locator('.menu-hero > img'));
     await page.screenshot({ path: `outputs/screenshots/menu-${width}.png`, fullPage: true });
   }
 });
@@ -199,6 +226,11 @@ test('All 54 real product photos, mobile combo checkout and source credits work'
       .and(page.getByRole('img', { name: product.name, exact: true }));
     await image.scrollIntoViewIfNeeded();
     await expect(image).toHaveAttribute('srcset', /320\.webp 320w/);
+    await expectFullPhoto(image);
+    if (product.imageUrl.endsWith('/ube-soft-serve.webp')) {
+      await expect(image).toHaveAttribute('srcset', /ube-soft-serve\.webp 640w/);
+      await expect(image).not.toHaveAttribute('srcset', /960w/);
+    }
     await expect
       .poll(() =>
         image.evaluate(
@@ -215,6 +247,15 @@ test('All 54 real product photos, mobile combo checkout and source credits work'
   await page.getByRole('button', { name: 'Add Nuggets & Fries Combo', exact: true }).click();
   const dialog = page.getByRole('dialog');
   await expect(dialog).toContainText('Six nuggets');
+  const photo = dialog.locator('.customize-overview > img');
+  await expectFullPhoto(photo);
+  expect(
+    await photo.evaluate(
+      (element) =>
+        element.getBoundingClientRect().width /
+        element.parentElement!.getBoundingClientRect().width,
+    ),
+  ).toBeGreaterThan(0.95);
   await dialog.getByRole('radio', { name: /Mango Cooler/ }).check();
   await expect(dialog.getByRole('button', { name: /Add to order/ })).toContainText('249.00');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(

@@ -43,3 +43,11 @@ Supabase compatibility verification on 1 December 2026: 32 automated unit/integr
 - [x] Record source authors, reusable licenses and source checksums for 41 real photographs.
 - [x] Add public photo attribution links and remove the retired generation-prompt file.
 - [x] Pass 36 unit/integration checks, five Chrome workflows, lint and the production build for the real-photo update.
+
+## Full-frame photo refresh ? 4 December 2026
+
+- [x] Preserve the complete 54-product catalog and existing database records.
+- [x] Replace weak pictures with reviewed real camera photographs; use 36 licensed source photos, with main dishes for bundles.
+- [x] Remove all per-product crops and retain native image proportions without upscaling.
+- [x] Remove banner zoom/rotation and show a large complete photo in the mobile product dialog.
+- [x] Verify source coverage, derivative dimensions and all 54 browser-loaded photos; retain public attribution.

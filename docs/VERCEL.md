@@ -71,3 +71,7 @@ The separately invoked `scripts/migrate-hosted-database.mjs` is a one-time migra
 - Live payment processing, physical printers, and shared real-time infrastructure retain the integration limits in the main README.
 
 References: [Supabase with Prisma](https://supabase.com/docs/guides/database/prisma), [Supabase row security](https://supabase.com/docs/guides/database/postgres/row-level-security), [Vercel Vite deployment](https://vercel.com/docs/frameworks/frontend/vite), [WebSockets](https://vercel.com/docs/functions/websockets), [system environment variables](https://vercel.com/docs/environment-variables/system-environment-variables), [CLI environment variables](https://vercel.com/docs/cli/env), and [marketplace integration CLI](https://vercel.com/docs/cli/integration).
+
+## Full-frame food photographs ? 4 December 2026
+
+The current image refresh keeps all existing `/assets/products/` URLs and all 54 products. Photographs and responsive widths are bundled with the frontend. This update requires no environment-variable, database or catalog-release changes. The production release is deployed from `main` through the existing GitHub integration.
