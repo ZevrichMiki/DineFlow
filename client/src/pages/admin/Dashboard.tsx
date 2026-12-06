@@ -38,15 +38,15 @@ function day(d: Date) {
   }).format(d);
 }
 const colors = [
-  '#ff6b35',
-  '#f7b788',
-  '#3c6e55',
-  '#85aa9b',
-  '#b7a4c9',
-  '#5e81ac',
-  '#f0ce79',
-  '#8ca4b3',
-  '#d18f81',
+  '#233f35',
+  '#a7422d',
+  '#b98b3b',
+  '#5f7d71',
+  '#526d82',
+  '#8b614c',
+  '#728454',
+  '#9d7d89',
+  '#7c7166',
 ];
 export function Dashboard({ reports = false }: { reports?: boolean }) {
   const { user } = useApp();
@@ -78,16 +78,12 @@ export function Dashboard({ reports = false }: { reports?: boolean }) {
   return (
     <>
       <PageHeading
-        eyebrow={reports ? 'THE STORY BEHIND THE NUMBERS' : 'A FRESH LOOK AT YOUR RESTAURANT'}
-        title={
-          reports
-            ? 'Good decisions start here.'
-            : `A good day starts here, ${user?.name.split(' ')[0] ?? 'team'}.`
-        }
+        eyebrow={reports ? 'RESTAURANT PERFORMANCE' : 'DAILY SERVICE'}
+        title={reports ? 'Reports & analytics.' : 'Restaurant overview.'}
         description={
           reports
-            ? 'Real transactions, clear insights, and room to grow.'
-            : 'Here’s what’s cooking in your restaurant today.'
+            ? 'Sales, orders, and inventory activity for the selected dates.'
+            : `Hi ${user?.name.split(' ')[0] ?? 'team'}. Here’s how service is going today.`
         }
       >
         <a className="button secondary" href={`/api/reports/export.csv?from=${from}&to=${to}`}>
@@ -153,7 +149,7 @@ export function Dashboard({ reports = false }: { reports?: boolean }) {
               <section className="surface revenue-chart">
                 <div className="card-heading">
                   <div>
-                    <span className="eyebrow">THE BIG PICTURE</span>
+                    <span className="eyebrow">SALES PERFORMANCE</span>
                     <h2>{metric === 'sales' ? 'Revenue overview' : 'Order volume'}</h2>
                     <p>
                       From {from} to {to}
@@ -214,22 +210,26 @@ export function Dashboard({ reports = false }: { reports?: boolean }) {
                     <AreaChart data={r[period]} margin={{ top: 15, right: 18, left: 0, bottom: 5 }}>
                       <defs>
                         <linearGradient id="revenue-fill" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="0%" stopColor="#ff6b35" stopOpacity={0.22} />
-                          <stop offset="100%" stopColor="#ff6b35" stopOpacity={0} />
+                          <stop offset="0%" stopColor="var(--forest)" stopOpacity={0.22} />
+                          <stop offset="100%" stopColor="var(--forest)" stopOpacity={0} />
                         </linearGradient>
                       </defs>
-                      <CartesianGrid vertical={false} strokeDasharray="4 5" stroke="#eeeae5" />
+                      <CartesianGrid
+                        vertical={false}
+                        strokeDasharray="4 5"
+                        stroke="var(--border)"
+                      />
                       <XAxis
                         dataKey="name"
                         tickLine={false}
                         axisLine={false}
-                        tick={{ fontSize: 10, fill: '#92918b' }}
+                        tick={{ fontSize: 12, fill: 'var(--muted)' }}
                         tickFormatter={(value) => (period === 'hourly' ? value : value.slice(5))}
                       />
                       <YAxis
                         tickLine={false}
                         axisLine={false}
-                        tick={{ fontSize: 10, fill: '#92918b' }}
+                        tick={{ fontSize: 12, fill: 'var(--muted)' }}
                         tickFormatter={(value) =>
                           metric === 'sales' ? `₱${Math.round(value / 100)}` : value
                         }
@@ -244,7 +244,7 @@ export function Dashboard({ reports = false }: { reports?: boolean }) {
                         isAnimationActive={false}
                         type="monotone"
                         dataKey={metric}
-                        stroke="#ff6b35"
+                        stroke="var(--forest)"
                         strokeWidth={3}
                         fill="url(#revenue-fill)"
                       />
@@ -265,8 +265,8 @@ export function Dashboard({ reports = false }: { reports?: boolean }) {
               <section className="surface best-sellers">
                 <div className="card-heading">
                   <div>
-                    <span className="eyebrow">THE CROWD FAVORITES</span>
-                    <h2>Best-selling bites</h2>
+                    <span className="eyebrow">MENU PERFORMANCE</span>
+                    <h2>Best sellers</h2>
                   </div>
                   <span className="small-icon">
                     <ShoppingBag size={20} />
@@ -309,7 +309,7 @@ export function Dashboard({ reports = false }: { reports?: boolean }) {
               <section className="surface">
                 <div className="card-heading">
                   <div>
-                    <span className="eyebrow">ORDERS IN MOTION</span>
+                    <span className="eyebrow">RECENT ACTIVITY</span>
                     <h2>Latest orders</h2>
                   </div>
                   <Link to="/admin/orders" className="text-button">
@@ -355,7 +355,7 @@ export function Dashboard({ reports = false }: { reports?: boolean }) {
               <section className="surface stock-watch">
                 <div className="card-heading">
                   <div>
-                    <span className="eyebrow">A LITTLE HEADS-UP</span>
+                    <span className="eyebrow">INVENTORY</span>
                     <h2>Stock watch</h2>
                   </div>
                   <span className="small-icon warning-icon">
@@ -632,10 +632,10 @@ function MiniBar({
       <div style={{ height: 230 }}>
         <ResponsiveContainer width="100%" height="100%">
           <BarChart data={data} margin={{ top: 20, right: 15, left: 0, bottom: 15 }}>
-            <CartesianGrid vertical={false} strokeDasharray="3 5" stroke="#eee" />
+            <CartesianGrid vertical={false} strokeDasharray="3 5" stroke="var(--border)" />
             <XAxis dataKey="name" tick={{ fontSize: 9 }} tickLine={false} axisLine={false} />
             <YAxis
-              tick={{ fontSize: 10 }}
+              tick={{ fontSize: 12 }}
               tickFormatter={(v) => (metric === 'sales' ? `₱${v / 100}` : v)}
               axisLine={false}
               tickLine={false}
@@ -644,7 +644,7 @@ function MiniBar({
             <Bar
               isAnimationActive={false}
               dataKey={metric}
-              fill="#ff6b35"
+              fill="var(--forest)"
               radius={[5, 5, 0, 0]}
               maxBarSize={35}
             />

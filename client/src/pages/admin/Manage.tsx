@@ -41,8 +41,8 @@ const f = (key: string, label: string, type = 'text', extra: Partial<Field> = {}
 const active = f('active', 'Active', 'checkbox', { default: true });
 const configs: Record<string, Config> = {
   products: {
-    title: 'A menu worth coming back for.',
-    description: 'Fresh ideas, crowd favorites, and every detail in between.',
+    title: 'Menu & products.',
+    description: 'Manage your dishes, prices, photos, and availability.',
     singular: 'product',
     columns: [
       ['name', 'Product', 'image'],
@@ -77,7 +77,7 @@ const configs: Record<string, Config> = {
     ],
   },
   categories: {
-    title: 'A place for every craving.',
+    title: 'Menu categories.',
     description: 'Organize and reorder the menu your guests explore.',
     singular: 'category',
     columns: [
@@ -93,7 +93,7 @@ const configs: Record<string, Config> = {
     ],
   },
   modifiers: {
-    title: 'Make every meal their own.',
+    title: 'Customization groups.',
     description: 'Configure required choices, optional extras, and serving upgrades.',
     singular: 'modifier group',
     columns: [
@@ -111,7 +111,7 @@ const configs: Record<string, Config> = {
     ],
   },
   'modifier-options': {
-    title: 'The little extras that make it.',
+    title: 'Customization options.',
     description: 'Options and their additional prices. Assign groups to products in Menu.',
     singular: 'modifier option',
     columns: [
@@ -128,7 +128,7 @@ const configs: Record<string, Config> = {
     ],
   },
   stations: {
-    title: 'Every station, perfectly placed.',
+    title: 'Kitchen stations.',
     description: 'Route products to the people who prepare them.',
     singular: 'kitchen station',
     columns: [
@@ -138,7 +138,7 @@ const configs: Record<string, Config> = {
     fields: [f('name', 'Station name'), active],
   },
   inventory: {
-    title: 'Well stocked. Well prepared.',
+    title: 'Ingredients & stock.',
     description: 'Ingredients, reservations, and every movement of stock.',
     singular: 'ingredient',
     columns: [
@@ -163,7 +163,7 @@ const configs: Record<string, Config> = {
     ],
   },
   suppliers: {
-    title: 'Good food starts with good partners.',
+    title: 'Suppliers.',
     description: 'The suppliers who keep your kitchen ready.',
     singular: 'supplier',
     columns: [
@@ -180,7 +180,7 @@ const configs: Record<string, Config> = {
     ],
   },
   promotions: {
-    title: 'A little extra reason to smile.',
+    title: 'Promotions.',
     description: 'Server-validated offers with clear limits and dates.',
     singular: 'promotion',
     columns: [
@@ -214,7 +214,7 @@ const configs: Record<string, Config> = {
     ],
   },
   users: {
-    title: 'Great food. Even greater people.',
+    title: 'Team members.',
     description: 'Give every team member the access they need.',
     singular: 'team member',
     columns: [
@@ -235,7 +235,7 @@ const configs: Record<string, Config> = {
     ],
   },
   kiosks: {
-    title: 'Your welcome, at every screen.',
+    title: 'Kiosk terminals.',
     description: 'Registered kiosks and where to find them.',
     singular: 'kiosk',
     columns: [
@@ -869,8 +869,8 @@ export function Recipes({ modifiers = false }: { modifiers?: boolean }) {
   return (
     <>
       <PageHeading
-        eyebrow="THE RECIPE FOR CONSISTENCY"
-        title={modifiers ? 'Every extra, accounted for.' : 'The right ingredients, every time.'}
+        eyebrow="RECIPE MANAGEMENT"
+        title={modifiers ? 'Modifier recipes.' : 'Product recipes.'}
         description="Recipes reserve stock at checkout and consume it when preparation begins. Quantities use each ingredient’s configured unit."
       />
       <div className="surface">
@@ -1041,9 +1041,9 @@ export function SettingsPage() {
   return (
     <>
       <PageHeading
-        eyebrow="MAKE IT YOUR OWN"
-        title="Your restaurant. Your way."
-        description="Branding, operating rules, and the little details that feel like you."
+        eyebrow="RESTAURANT CONFIGURATION"
+        title="Restaurant settings."
+        description="Manage your branding, receipt details, and service settings."
       />
       <form
         className="surface settings-form"
@@ -1143,8 +1143,8 @@ export function AuditLogs() {
   return (
     <>
       <PageHeading
-        eyebrow="CLEAR, ACCOUNTABLE OPERATIONS"
-        title="Every important action, recorded."
+        eyebrow="RESTAURANT RECORDS"
+        title="Activity log."
         description="A permanent audit trail for changes, approvals, and financial events."
       />
       <div className="surface">

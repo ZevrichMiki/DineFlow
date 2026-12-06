@@ -56,11 +56,11 @@ export function OrdersPage({ cashier = false }: { cashier?: boolean }) {
   return (
     <>
       <PageHeading
-        eyebrow={cashier ? 'GOOD FOOD STARTS HERE' : 'RESTAURANT OPERATIONS'}
+        eyebrow={cashier ? 'COUNTER SERVICE' : 'RESTAURANT OPERATIONS'}
         title={cashier ? 'Let’s serve something good.' : 'Every order, in view.'}
         description={
           cashier
-            ? 'Fresh orders, happy customers, one smooth shift.'
+            ? 'Create orders, receive payments, and track preparation.'
             : 'Follow each order from the first tap to the last bite.'
         }
       >
@@ -119,7 +119,10 @@ export function OrdersPage({ cashier = false }: { cashier?: boolean }) {
         ) : error ? (
           <ErrorPanel error={error} retry={() => void refetch()} />
         ) : !orders.length ? (
-          <Empty title="A fresh start" description="New orders will appear here automatically." />
+          <Empty
+            title="No orders to show"
+            description="New orders will appear here automatically."
+          />
         ) : (
           <div className="table-scroll">
             <table>
@@ -666,8 +669,8 @@ export function Transactions() {
     <>
       <PageHeading
         eyebrow="PAYMENT HISTORY"
-        title="Every payment accounted for."
-        description="Provider verification and cash collections, kept together."
+        title="Payments."
+        description="Review cash collections and electronic payment statuses."
       />
       <div className="surface">
         <div className="table-toolbar">
@@ -741,7 +744,7 @@ export function Shifts() {
     <>
       <PageHeading
         eyebrow="CASHIER OPERATIONS"
-        title="A smooth shift, start to finish."
+        title="Cashier shifts."
         description="Count your float, serve your guests, and reconcile your drawer."
       >
         {!active && (
@@ -924,7 +927,7 @@ export function Kitchen({ history = false }: { history?: boolean }) {
     <>
       <PageHeading
         eyebrow="FRESH OFF THE LINE"
-        title={history ? 'The meals you made.' : 'Good food in the making.'}
+        title={history ? 'Order history.' : 'Kitchen display.'}
         description={
           history
             ? 'Completed and cancelled kitchen orders.'
@@ -1103,13 +1106,9 @@ export function Queue() {
         </div>
       </header>
       <div className="queue-intro">
-        <span className="eyebrow">YOUR GOOD FOOD IS ON ITS WAY</span>
-        <h1>
-          A little patience.
-          <br />
-          <em>A lot of delicious.</em>
-        </h1>
-        <p>Keep an eye on your number. We’ll handle the rest.</p>
+        <span className="eyebrow">ORDER COLLECTION</span>
+        <h1>Fresh from the kitchen.</h1>
+        <p>When your number is ready, collect your order at the counter.</p>
       </div>
       {query.error ? (
         <ErrorPanel error={query.error} retry={() => void query.refetch()} />
@@ -1120,7 +1119,7 @@ export function Queue() {
               <ChefHat />
               Now preparing<span>{preparing.length}</span>
             </h2>
-            <p>A little kitchen magic in progress.</p>
+            <p>Your food is being prepared.</p>
             <div>
               {preparing.map((o, i) => (
                 <span key={i}>
@@ -1137,7 +1136,7 @@ export function Queue() {
               <Check />
               Ready for pickup<span>{ready.length}</span>
             </h2>
-            <p>Fresh, delicious, and all yours.</p>
+            <p>Please collect your order at the counter.</p>
             <div>
               {ready.map((o, i) => (
                 <span key={i} className="queue-number ready-number">

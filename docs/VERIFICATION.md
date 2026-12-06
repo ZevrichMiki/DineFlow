@@ -1,6 +1,6 @@
 # Verification report
 
-Automated checks completed on **3 December 2026 (Asia/Singapore)**, using Windows, Node.js 26.13.1, PostgreSQL 17.7, npm and installed Google Chrome. The deployed Supabase production health check was repeated successfully on **2 December 2026**. These results describe executed checks, not a production certification.
+Automated checks completed on **4 December 2026 (Asia/Singapore)**, using Windows, Node.js 26.13.1, PostgreSQL 17.7, npm and installed Google Chrome. The deployed Supabase production health check was repeated successfully on **2 December 2026**. These results describe executed checks, not a production certification.
 
 ## Unit and PostgreSQL integration tests
 
@@ -58,7 +58,7 @@ All four schema migrations were applied. Runtime TLS verifies the certificate ch
 
 ## Database and seed
 
-Both hosted Supabase databases are up to date with all four SQL migrations:
+The database switch applied these four migrations:
 
 - `202611300001_initial`
 - `202611300002_invariants`
@@ -101,3 +101,13 @@ The complete 36-test suite passed, including photo provenance, license links, so
 The current 54-product catalog uses 36 reviewed real photograph sources. All 162 WebP files retain their downloaded source frames and native aspect ratios, totaling 5,736,190 bytes. The ube cone retains its 640px source resolution; other largest variants are 960px wide. Source-width descriptors prevent requesting an enlarged derivative. No crop, zoom, recoloring or generated content is applied. Prices, recipes, serving descriptions and database schema are unchanged.
 
 Lint, the client/server production build and all 36 unit/integration tests passed. The five Chrome workflows passed, including customer checkout and staff processing, all 54 real photo loads and source credits. Full-frame checks cover welcome/menu banners and menu cards; the mobile product dialog photo occupies the full content width. Screenshots were visually reviewed at 1440?1000, 768?1024 and 390?844, with additional responsive checks at 1920?1080 and 1080?1920. After the final ube-cone and native-width adjustment, the catalog tests, build, lint and relevant responsive/photo browser workflows were rerun. Reports and screenshots are in ignored `work/photo-refresh/` and `outputs/screenshots/photo-refresh/`.
+
+## Restaurant interface refresh ? 4 December 2026
+
+The shared UI uses forest green, terracotta and warm ivory, consistent forms and status colors, plain operational labels, and explicit Add controls. Product badges moved out of the photo frame. All 54 product definitions and 162 real-photo files were preserved. The mobile staff drawer supports an in-panel close button, Escape, focus return and expanded-state announcements. Route changes reset page scroll; photo-credit anchors scroll after the lazy page mounts.
+
+All 36 unit/integration tests passed with the fifth migration. All five Chrome workflows passed, including mobile checkout starting at its heading, source credits, complete food photos, role restrictions, product editing, and customer/cashier/kitchen order processing. Lint, TypeScript checks and the production build passed. An additional browser review captured 46 customer/staff screens at 1440?1000, 768?1024, 390?844 and 360?800 without horizontal overflow or JavaScript errors. Existing workflow checks also cover 1920?1080 and 1080?1920.
+
+Measured contrast for the default palette is 6.07:1 for the primary action, 11.45:1 for Add buttons, and 4.98:1 or better for the eight sampled control/text pairs. These are targeted checks. Keyboard focus and mobile navigation were exercised.
+
+The palette migration was checked separately in an isolated temporary PostgreSQL database. It changed the legacy accent, retained a custom accent, preserved every other restaurant setting, and set the new default for fresh records. Logs, contrast measurements, migration cases and screenshot reports are in ignored `work/ui-refresh/` and `outputs/screenshots/ui-refresh/`.

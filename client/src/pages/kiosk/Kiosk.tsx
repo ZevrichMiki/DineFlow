@@ -15,13 +15,22 @@ import {
   Check,
   Clock,
   Flame,
-  Star,
   Globe,
   ShieldCheck,
   ChefHat,
   Leaf,
   ChevronLeft,
   Pencil,
+  Hamburger,
+  Drumstick,
+  Soup,
+  CookingPot,
+  CupSoda,
+  IceCreamBowl,
+  PackageOpen,
+  UsersRound,
+  LayoutGrid,
+  X,
 } from 'lucide-react';
 import { api } from '../../services/api';
 import { useApp, linePrice, orderPayload, useLiveQuery } from '../../stores/app';
@@ -44,13 +53,13 @@ import { Receipt } from '../../components/Receipt';
 const words = {
   en: {
     menu: 'Our menu',
-    tag: 'Something delicious is waiting.',
+    tag: 'Pick your favorites. We’ll make them fresh.',
     search: 'What are you craving?',
     all: 'All items',
     featured: 'Popular picks',
     cart: 'Your order',
-    empty: 'Your next favorite is waiting',
-    emptyText: 'Explore our menu and add something delicious.',
+    empty: 'Your order starts here',
+    emptyText: 'Choose an item from the menu to get started.',
     checkout: 'Review order',
     add: 'Add to order',
     start: 'Start my order',
@@ -76,6 +85,21 @@ const words = {
 function useWords() {
   const { language } = useApp();
   return words[language === 'fil' ? 'fil' : 'en'];
+}
+const categoryIcons = {
+  Burgers: Hamburger,
+  'Chicken Meals': Drumstick,
+  'Rice Meals': Soup,
+  Pasta: CookingPot,
+  'Snacks & Sides': Utensils,
+  Beverages: CupSoda,
+  Desserts: IceCreamBowl,
+  'Combo Meals': PackageOpen,
+  'Family Meals': UsersRound,
+};
+function CategoryIcon({ name }: { name: string }) {
+  const Icon = categoryIcons[name as keyof typeof categoryIcons] ?? Utensils;
+  return <Icon size={19} aria-hidden="true" />;
 }
 export function Welcome() {
   const { settings, language, setLanguage, setDining, cart } = useApp();
@@ -110,26 +134,26 @@ export function Welcome() {
       <main className="welcome-main">
         <section className="welcome-copy">
           <span className="eyebrow">
-            <span className="tiny-line" /> YOUR FAVORITES, FRESH OFF THE GRILL
+            <span className="tiny-line" /> WELCOME TO DINEFLOW
           </span>
           <h1>
             {language === 'fil' ? (
               <>
-                Masarap na pagkain.
+                Ano ang masarap
                 <br />
-                <em>Masayang araw.</em>
+                <em>ngayon?</em>
               </>
             ) : (
               <>
-                Good food.
+                What sounds
                 <br />
-                <em>Great mood.</em>
+                <em>good today?</em>
               </>
             )}
           </h1>
           <p>
-            Big flavors. Familiar favorites. Made just the way you like it.
-            <br className="desktop-only" /> Your happy meal starts right here.
+            Burgers, rice meals, pasta, and something sweet for later.
+            <br className="desktop-only" /> Choose your favorites. We’ll take care of the rest.
           </p>
           <button className="button welcome-start" onClick={() => setStart(true)}>
             {t.start}
@@ -151,12 +175,11 @@ export function Welcome() {
             </span>
             <span>
               <Clock />
-              Worth the bite
+              Dine in or take out
             </span>
           </div>
         </section>
         <section className="welcome-visual" aria-label="Our signature cheeseburger">
-          <div className="welcome-orbit" />
           <FoodImage
             priority
             sizes="(max-width: 700px) 90vw, (max-width: 1400px) 48vw, 680px"
@@ -168,24 +191,19 @@ export function Welcome() {
               <Flame />
             </span>
             <div>
-              <strong>Meet your new favorite.</strong>
-              <span>{welcomeHero?.name ?? 'Freshly made favorites'}</span>
+              <strong>FROM THE MENU</strong>
+              <span>{welcomeHero?.name ?? 'Restaurant favorites'}</span>
             </div>
             <span className="food-label-price">
               {welcomeHero && <Price value={welcomeHero.price} />}
             </span>
           </div>
-          <span className="floating-note">
-            <Star fill="currentColor" size={16} /> Big on flavor
-          </span>
-          <div className="visual-number">
-            01 <span>/ FRESH FAVORITES</span>
-          </div>
         </section>
       </main>
       <footer className="welcome-footer">
         <p>
-          <ShieldCheck size={16} />A little less waiting. A lot more enjoying.
+          <ShieldCheck size={16} />
+          Order here. We’ll make it fresh.
         </p>
         <div>
           <Link to="/queue">
@@ -267,7 +285,6 @@ export function Kiosk() {
   const total = cart.reduce((n, i) => n + linePrice(i) * i.quantity, 0);
   const count = cart.reduce((n, i) => n + i.quantity, 0);
   const hero = data.find((p) => p.featured && p.available);
-  const icons = ['🍔', '🍗', '🍚', '🍝', '🍟', '🥤', '🍦', '🥡', '🍽️'];
   function select(p: Product, item: CartItem | null = null) {
     setEdit(item);
     setSelected(p);
@@ -276,28 +293,40 @@ export function Kiosk() {
     <div className="kiosk-shell">
       <aside className="kiosk-sidebar">
         <Brand />
-        <div className="sidebar-label">MADE FOR YOUR CRAVINGS</div>
+        <div className="sidebar-label">EXPLORE THE MENU</div>
         <nav aria-label="Menu categories">
-          <button className={category === 'all' ? 'active' : ''} onClick={() => setCategory('all')}>
-            <span>✦</span>
+          <button
+            className={category === 'all' ? 'active' : ''}
+            aria-pressed={category === 'all'}
+            onClick={() => setCategory('all')}
+          >
+            <span aria-hidden="true">
+              <LayoutGrid size={18} />
+            </span>
             {t.all}
             <ChevronRight size={15} />
           </button>
           <button
             className={category === 'featured' ? 'active' : ''}
+            aria-pressed={category === 'featured'}
             onClick={() => setCategory('featured')}
           >
-            <span>🔥</span>
+            <span aria-hidden="true">
+              <Flame size={18} />
+            </span>
             {t.featured}
           </button>
           <div className="sidebar-rule" />
-          {categories.data?.map((c, i) => (
+          {categories.data?.map((c) => (
             <button
               key={c.id}
               className={category === c.id ? 'active' : ''}
+              aria-pressed={category === c.id}
               onClick={() => setCategory(c.id)}
             >
-              <span>{icons[i % icons.length]}</span>
+              <span>
+                <CategoryIcon name={c.name} />
+              </span>
               {c.name}
             </button>
           ))}
@@ -306,11 +335,11 @@ export function Kiosk() {
           <span className="small-flame">
             <Flame />
           </span>
-          <strong>A little joy in every bite.</strong>
+          <strong>Made when you order.</strong>
           <p>
             Freshly prepared.
             <br />
-            Always full of flavor.
+            Just the way you like it.
           </p>
           <Link to="/">
             <ChevronLeft size={15} /> Back to welcome
@@ -324,7 +353,7 @@ export function Kiosk() {
           </div>
           <div className="location-label">
             <span className="status-dot" />
-            WELCOME TO YOUR HAPPY PLACE
+            DINEFLOW KITCHEN
           </div>
           <div className="topbar-actions">
             {user && (
@@ -350,22 +379,14 @@ export function Kiosk() {
           <main className="menu-main">
             <div className="menu-heading">
               <div>
-                <span className="eyebrow">A LITTLE SOMETHING FOR EVERY CRAVING</span>
+                <span className="eyebrow">FRESH FROM OUR KITCHEN</span>
                 <h1>
                   {t.menu}
                   <span>.</span>
                 </h1>
                 <p>{t.tag}</p>
               </div>
-              <div className="step-indicator">
-                <span className="step-done">
-                  <Check size={12} />
-                </span>
-                <i />
-                <b>2</b>
-                <i />
-                <span>3</span>
-              </div>
+              <span className="menu-note">Customize any item before adding it.</span>
             </div>
             <label className="menu-search">
               <Search size={21} />
@@ -373,23 +394,32 @@ export function Kiosk() {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder={t.search}
+                aria-label={t.search}
+                type="search"
               />
-              <kbd>⌕</kbd>
+              {search && (
+                <button
+                  type="button"
+                  className="icon-button"
+                  aria-label="Clear search"
+                  onClick={() => setSearch('')}
+                >
+                  <X size={18} />
+                </button>
+              )}
             </label>
             {hero && category === 'all' && !search && (
               <div className="menu-hero">
                 <div>
                   <span className="hero-eyebrow">
-                    <Flame size={14} /> THE CROWD FAVORITE
+                    <Flame size={14} /> POPULAR PICK
                   </span>
-                  <h2>
-                    Big cravings?
-                    <br />
-                    <em>We’ve got you.</em>
-                  </h2>
-                  <p>{hero.name}. Freshly made for you.</p>
+                  <h2>{hero.name}</h2>
+                  <p className="hero-price">
+                    <Price value={hero.price} />
+                  </p>
                   <button onClick={() => select(hero)}>
-                    Make it yours <ArrowRight size={16} />
+                    Choose this <Plus size={16} />
                   </button>
                 </div>
                 <FoodImage
@@ -397,9 +427,6 @@ export function Kiosk() {
                   alt={hero.name}
                   sizes="(max-width: 600px) 46vw, (max-width: 1100px) 40vw, 460px"
                 />
-                <span className="hero-sticker">
-                  100%<small>HAPPY BITES</small>
-                </span>
               </div>
             )}
             <div className="mobile-categories">
@@ -422,12 +449,12 @@ export function Kiosk() {
             <div className="section-title">
               <h2>
                 {category === 'all'
-                  ? 'Made to make your day'
+                  ? 'All favorites'
                   : category === 'featured'
-                    ? 'Tried, loved, reordered'
+                    ? 'Popular picks'
                     : categories.data?.find((c) => c.id === category)?.name}
               </h2>
-              <span>{filtered.length} delicious choices</span>
+              <span>{filtered.length} items</span>
             </div>
             {products.isPending ? (
               <Loading />
@@ -453,16 +480,13 @@ export function Kiosk() {
                       aria-label={`Customize ${p.name}`}
                     >
                       <FoodImage src={p.imageUrl} alt={p.name} />
-                      {p.bestseller && (
-                        <span className="product-tag">
-                          <Flame size={11} />
-                          BEST SELLER
-                        </span>
-                      )}
                       {!p.available && <span className="sold-out">Sold out for now</span>}
                     </button>
                     <div className="product-info">
-                      <span className="product-category">{p.category?.name}</span>
+                      <div className="product-meta">
+                        <span className="product-category">{p.category?.name}</span>
+                        {p.bestseller && <span className="product-tag">POPULAR</span>}
+                      </div>
                       <h3>{p.name}</h3>
                       <p>{p.description}</p>
                       <div className="product-bottom">
@@ -475,7 +499,8 @@ export function Kiosk() {
                           disabled={!p.available}
                           aria-label={`Add ${p.name}`}
                         >
-                          <Plus size={19} />
+                          <Plus size={16} />
+                          <span>Add</span>
                         </button>
                       </div>
                     </div>
@@ -485,7 +510,7 @@ export function Kiosk() {
             )}
             <p className="menu-footnote">
               <Leaf size={14} />
-              Prepared fresh, with a little extra care. Allergen details are available on each item.
+              Allergen information and customization options are available on each item.
               <Link to="/photo-credits">Photo credits</Link>
             </p>
           </main>
@@ -512,7 +537,6 @@ export function Kiosk() {
                   </span>
                   <h3>{t.empty}</h3>
                   <p>{t.emptyText}</p>
-                  <div className="cart-empty-dots">✦ ✦ ✦</div>
                 </div>
               ) : (
                 cart.map((item) => (
@@ -571,7 +595,7 @@ export function Kiosk() {
                   <Price value={total} />
                 </strong>
               </div>
-              <p className="cart-tax-note">Discounts & configured taxes at checkout</p>
+              <p className="cart-tax-note">Final total shown at checkout</p>
               <Link
                 aria-disabled={!cart.length}
                 className={`button checkout-button ${!cart.length ? 'disabled' : ''}`}
@@ -689,7 +713,7 @@ export function Customize({
             sizes="(max-width: 600px) calc(100vw - 72px), (max-width: 1100px) 44vw, 520px"
           />
           <div>
-            <span className="eyebrow">FRESHLY MADE TO ORDER</span>
+            <span className="eyebrow">YOUR SELECTION</span>
             <h2>{p.name}</h2>
             <p>{p.description}</p>
             {p.imageUrl.startsWith('/assets/products/') && (
@@ -782,7 +806,7 @@ export function Customize({
             </fieldset>
           ))}
           <label className="field-label">
-            A little extra care?
+            Special instructions
             <textarea
               value={instructions}
               onChange={(e) => setInstructions(e.target.value)}
@@ -826,17 +850,13 @@ export function Cart() {
     <div className="flow-page">
       <header>
         <Brand />
-        <span className="pill">Your good food journey</span>
+        <span className="pill">Your order</span>
       </header>
       <main>
         <Back />
         <div className="flow-heading">
-          <span className="eyebrow">LOOKING DELICIOUS</span>
-          <h1>
-            A little review.
-            <br />
-            Then, a great meal.
-          </h1>
+          <span className="eyebrow">BEFORE WE GET COOKING</span>
+          <h1>Review your order.</h1>
           <p>
             {dining === 'TAKE_OUT'
               ? 'Packed with care, ready to go.'
@@ -845,8 +865,8 @@ export function Cart() {
         </div>
         {!cart.length ? (
           <Empty
-            title="Your bag is feeling a little empty"
-            description="Let’s find something you’ll love."
+            title="Your order is empty"
+            description="Choose a dish from the menu to get started."
           >
             <Link to="/kiosk" className="button">
               Explore the menu <ArrowRight size={18} />
@@ -905,9 +925,9 @@ export function Cart() {
             </div>
             {recommendations.length > 0 && (
               <section className="recommendations">
-                <span className="eyebrow">A PERFECT LITTLE PLUS ONE</span>
+                <span className="eyebrow">ON THE SIDE</span>
                 <h2>Better together.</h2>
-                <p>Only added when you choose. A little extra is always your call.</p>
+                <p>Add a side or drink if you?d like.</p>
                 <div>
                   {recommendations.map((p) => (
                     <button key={p.id} onClick={() => setSelected(p)}>
@@ -1033,12 +1053,8 @@ export function Checkout() {
       <main>
         <Back to="/kiosk/cart" label="Back to your order" />
         <div className="flow-heading">
-          <span className="eyebrow">ONE LAST LITTLE STEP</span>
-          <h1>
-            Almost at the
-            <br />
-            <em>good part.</em>
-          </h1>
+          <span className="eyebrow">CHECKOUT</span>
+          <h1>Checkout.</h1>
           <p>Review your order and choose how you’d like to pay.</p>
         </div>
         {!cart.length ? (
@@ -1053,7 +1069,7 @@ export function Checkout() {
         ) : (
           <div className="checkout-layout">
             <section>
-              <h2>How will you enjoy it?</h2>
+              <h2>Dining option</h2>
               <div className="segmented">
                 <button
                   className={dining === 'DINE_IN' ? 'active' : ''}
@@ -1106,7 +1122,7 @@ export function Checkout() {
                   </p>
                 </div>
               )}
-              <h2>A little treat?</h2>
+              <h2>Promo code</h2>
               <form
                 className="coupon-form"
                 onSubmit={(e) => {
@@ -1142,7 +1158,7 @@ export function Checkout() {
               )}
             </section>
             <aside className="checkout-summary">
-              <h2>Your happy little order</h2>
+              <h2>Order summary</h2>
               {cart.map((i, index) => (
                 <div key={i.id} className="summary-line">
                   <span>
@@ -1248,7 +1264,7 @@ export function Confirmation() {
             <span className="confirmation-check">
               <Check size={36} />
             </span>
-            <span className="eyebrow">A LITTLE HAPPINESS IS ON THE WAY</span>
+            <span className="eyebrow">ORDER RECEIVED</span>
             <h1>{o.status === 'CANCELLED' ? 'Your order has ended.' : 'You’re on the list.'}</h1>
             <p>
               {o.status === 'CANCELLED'

@@ -267,6 +267,7 @@ test('All 54 real product photos, mobile combo checkout and source credits work'
   await expect(page.locator('main')).toContainText('Nuggets & Fries Combo');
   await expect(page.locator('main')).toContainText('Mango Cooler');
   await page.getByRole('link', { name: 'Continue to checkout' }).click();
+  await expect(page.getByRole('heading', { name: 'Checkout.', exact: true })).toBeInViewport();
   await expect(page.getByRole('button', { name: 'Place my order', exact: true })).toBeEnabled();
   await expect(page.locator('main')).toContainText('249.00');
   await page.goto('/photo-credits#nuggets-fries-combo');

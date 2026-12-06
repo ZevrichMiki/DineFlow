@@ -15,17 +15,19 @@ export function Login() {
       <section className="login-art">
         <Brand light />
         <div>
-          <span className="eyebrow">THE PEOPLE BEHIND THE GOOD FOOD</span>
+          <span className="eyebrow">DINEFLOW / STAFF WORKSPACE</span>
           <h1>
-            Great days
+            Behind
             <br />
-            start with
-            <br />
-            <em>a great team.</em>
+            <em>the counter.</em>
           </h1>
-          <p>Your restaurant, running beautifully.</p>
+          <p>Orders, kitchen, and daily service. All in one place.</p>
         </div>
-        <FoodImage src="/assets/burger.jpg" alt="A freshly made burger" />
+        <FoodImage
+          src="/assets/products/classic-cheeseburger.webp"
+          alt="Classic Cheeseburger"
+          sizes="(max-width: 760px) 0px, 44vw"
+        />
       </section>
       <section className="login-form-panel">
         <Link className="back-link" to="/">
@@ -33,12 +35,8 @@ export function Login() {
           Back to kiosk
         </Link>
         <div className="login-form">
-          <span className="eyebrow">WELCOME BACK</span>
-          <h1>
-            Let’s make
-            <br />
-            someone’s day.
-          </h1>
+          <span className="eyebrow">TEAM ACCESS</span>
+          <h1>Staff sign in.</h1>
           <p>Sign in to your DineFlow workspace.</p>
           <form
             onSubmit={async (e) => {
@@ -115,9 +113,11 @@ export function Login() {
             <ShieldCheck size={15} />
             Secure access for your restaurant team.
           </p>
-          <small className="muted">
-            Development account credentials are documented in the README.
-          </small>
+          {import.meta.env.DEV && (
+            <small className="muted">
+              Development account credentials are documented in the README.
+            </small>
+          )}
         </div>
       </section>
     </div>

@@ -7,6 +7,7 @@ import { App } from './App';
 import './styles.css';
 import './accessibility.css';
 import './typography.css';
+import './ui-theme.css';
 const queryClient = new QueryClient({
   defaultOptions: { queries: { retry: 1, refetchOnWindowFocus: true, staleTime: 10000 } },
 });

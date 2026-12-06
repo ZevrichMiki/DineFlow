@@ -13,7 +13,7 @@ Two Supabase resources use the explicitly selected **Free** plan and Singapore r
 | Production  | `dineflow-supabase-production` | `disabled`: cash recording remains available; electronic payments are disabled |
 | Preview     | `dineflow-supabase-preview`    | `sandbox`: simulated electronic payments only                                  |
 
-Each environment has its own database and independent authentication/webhook secrets. The provider change preserved these application secrets and the staff credentials. Local development retains its existing PostgreSQL database and `.env` configuration. Both hosted databases have all four SQL migrations. Existing records were copied and checksummed across all 32 application tables.
+Each environment has its own database and independent authentication/webhook secrets. The provider change preserved these application secrets and the staff credentials. Local development retains its existing PostgreSQL database and `.env` configuration. The original database switch applied four SQL migrations; later interface releases add the palette migration described below. Existing records were copied and checksummed across all 32 application tables.
 
 The Supabase migration and deployments are complete. The [production application](https://dineflow-kiosk-six.vercel.app) is publicly accessible; the [preview application](https://dineflow-kiosk-q69xzy2zn-acme-9e80.vercel.app) uses Vercel sign-in protection. The previous provider resources were disconnected from the project and retained for rollback. Encrypted backups and their separate key are saved under ignored `work/database-switch/`.
 
@@ -75,3 +75,9 @@ References: [Supabase with Prisma](https://supabase.com/docs/guides/database/pri
 ## Full-frame food photographs ? 4 December 2026
 
 The current image refresh keeps all existing `/assets/products/` URLs and all 54 products. Photographs and responsive widths are bundled with the frontend. This update requires no environment-variable, database or catalog-release changes. The production release is deployed from `main` through the existing GitHub integration.
+
+## Restaurant interface palette ? 4 December 2026
+
+The fifth migration, `202612040001_restaurant_palette`, sets the new default accent to `#a7422d`. It updates the `main` restaurant only when its saved color is the original `#ff6b35`. Custom colors and every other business setting are preserved. The existing Vercel build applies this migration before compiling the frontend; no seed or database reset is needed.
+
+The shared interface uses forest `#233f35`, terracotta `#a7422d`, and ivory `#f6f3eb`. Kiosk, cashier, kitchen, queue and management screens use the same tokens. The live accent remains driven by the restaurant settings API.

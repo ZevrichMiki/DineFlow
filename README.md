@@ -71,6 +71,12 @@ Use **GCash / Maya / Card** to test electronic flow. Those choices create pendin
 - Inventory reservations, stock-in/out, counted-balance adjustments, wastage, consumption records, low-stock indicators, valuation, and automatic catalog availability. Stock balances cannot be reduced below active reservations.
 - Actual-record sales KPIs, revenue/order charts by hour/day/week/month, categories, methods, dining modes, product rankings, date ranges, transactions, CSV/PDF exports and print layouts. No synthetic chart values are served by the API. The initial historical records are explicitly fictional seeded database rows.
 
+## Interface
+
+The kiosk and staff tools share a forest-green, terracotta and warm-ivory palette. Inter is used for controls and operational data; system serif type is reserved for customer-facing display headings. The [shared UI theme](client/src/ui-theme.css) contains the design tokens and component styles. Existing real food photos retain their full frames, menu cards have explicit Add controls, and staff navigation supports mobile drawers and keyboard dismissal.
+
+Restaurant accent colors remain editable in Settings. The palette migration changes only the original orange starter accent to terracotta; a saved custom color is preserved. New routes open at the top of their page, and photo-credit links still scroll to the referenced dish.
+
 ## Technical stack and structure
 
 React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, Lucide, React Router, TanStack Query, Recharts; Node/Express 5, Socket.IO, Zod 4, Prisma 7 with the PostgreSQL driver adapter; PostgreSQL; bcrypt-compatible hashing through `bcryptjs`; signed JWTs, HttpOnly cookies and rotating refresh sessions. Versions are pinned in `package-lock.json`, including advisory-related transitive overrides.

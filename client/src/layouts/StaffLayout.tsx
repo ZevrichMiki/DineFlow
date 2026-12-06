@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { NavLink, Outlet, Link, Navigate, useLocation } from 'react-router-dom';
 import {
   LayoutDashboard,
@@ -74,8 +74,22 @@ const adminNav = [
 ] as const;
 export function StaffLayout({ kind }: { kind: 'admin' | 'cashier' | 'kitchen' }) {
   const { user, logout, connected, toast } = useApp();
+  const location = useLocation();
   const [open, setOpen] = useState(false);
   const [password, setPassword] = useState(false);
+  useEffect(() => {
+    if (!open) return;
+    const previous = document.activeElement as HTMLElement | null;
+    document.querySelector<HTMLButtonElement>('.staff-nav-close')?.focus();
+    function closeOnEscape(event: KeyboardEvent) {
+      if (event.key === 'Escape') setOpen(false);
+    }
+    document.addEventListener('keydown', closeOnEscape);
+    return () => {
+      document.removeEventListener('keydown', closeOnEscape);
+      previous?.focus();
+    };
+  }, [open]);
   const nav =
     kind === 'admin'
       ? adminNav
@@ -90,11 +104,22 @@ export function StaffLayout({ kind }: { kind: 'admin' | 'cashier' | 'kitchen' })
             ['Live kitchen', '/kitchen', ChefHat, 'kitchen:write'],
             ['Order history', '/kitchen/history', Clock, 'kitchen:write'],
           ] as const);
+  const currentPage = nav.find(([, to]) => to === location.pathname)?.[0] ?? 'Workspace';
   return (
     <div className={`staff-shell ${open ? 'nav-open' : ''}`}>
       <button className="nav-scrim" aria-label="Close navigation" onClick={() => setOpen(false)} />
-      <aside className="staff-sidebar">
-        <Brand />
+      <aside className="staff-sidebar" id="staff-navigation">
+        <div className="staff-brand-row">
+          <Brand />
+          <button
+            type="button"
+            className="icon-button staff-nav-close"
+            aria-label="Close navigation panel"
+            onClick={() => setOpen(false)}
+          >
+            <X size={20} />
+          </button>
+        </div>
         <span className="workspace-label">
           {kind === 'admin'
             ? 'RESTAURANT WORKSPACE'
@@ -177,13 +202,14 @@ export function StaffLayout({ kind }: { kind: 'admin' | 'cashier' | 'kitchen' })
           <button
             className="icon-button mobile-menu"
             aria-label={open ? 'Close menu' : 'Open menu'}
+            aria-expanded={open}
+            aria-controls="staff-navigation"
             onClick={() => setOpen(!open)}
           >
             {open ? <X /> : <Menu />}
           </button>
           <div className="breadcrumb">
-            DineFlow <span>/</span>{' '}
-            {kind === 'admin' ? 'Management' : kind === 'cashier' ? 'Point of sale' : 'Kitchen'}
+            DineFlow <span>/</span> {currentPage}
           </div>
           <div className="topbar-actions">
             <span className={`connection-pill ${connected ? '' : 'offline'}`}>

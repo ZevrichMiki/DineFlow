@@ -1,5 +1,5 @@
-import { Routes, Route, Link } from 'react-router-dom';
-import { lazy, Suspense } from 'react';
+import { Routes, Route, Link, useLocation } from 'react-router-dom';
+import { lazy, Suspense, useLayoutEffect } from 'react';
 import { Welcome, Kiosk, Cart, Checkout, Confirmation, InactivityGuard } from './pages/kiosk/Kiosk';
 import { StaffLayout, Protected } from './layouts/StaffLayout';
 import { Empty, Loading } from './components/ui';
@@ -31,6 +31,10 @@ const AuditLogs = lazy(() =>
   import('./pages/admin/Manage').then((m) => ({ default: m.AuditLogs })),
 );
 export function App() {
+  const { pathname, hash } = useLocation();
+  useLayoutEffect(() => {
+    if (!hash) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  }, [pathname, hash]);
   return (
     <>
       <Suspense fallback={<Loading />}>

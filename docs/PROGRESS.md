@@ -51,3 +51,12 @@ Supabase compatibility verification on 1 December 2026: 32 automated unit/integr
 - [x] Remove all per-product crops and retain native image proportions without upscaling.
 - [x] Remove banner zoom/rotation and show a large complete photo in the mobile product dialog.
 - [x] Verify source coverage, derivative dimensions and all 54 browser-loaded photos; retain public attribution.
+
+## Restaurant UI refresh ? 4 December 2026
+
+- [x] Apply a shared forest, terracotta and ivory palette to customer and staff screens.
+- [x] Improve typography, control contrast, forms, menu cards and status labels.
+- [x] Keep real product photos fully visible and preserve all 54 products.
+- [x] Improve mobile staff navigation, search clearing, checkout scroll and photo-credit anchors.
+- [x] Adopt the starter accent through a guarded migration while preserving custom settings.
+- [x] Verify 36 tests, five Chrome workflows and 46 responsive screen captures.

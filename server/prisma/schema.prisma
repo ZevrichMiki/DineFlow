@@ -57,7 +57,7 @@ model RestaurantSettings {
   address             String @default("24 Mabini Street, Makati City")
   phone               String @default("(02) 8123 4567")
   logoUrl             String @default("")
-  primaryColor        String @default("#ff6b35")
+  primaryColor        String @default("#a7422d")
   currency            String @default("PHP")
   taxBps              Int @default(0)
   receiptWidth        Int @default(80)

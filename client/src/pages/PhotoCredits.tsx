@@ -1,8 +1,16 @@
-﻿import { Link } from 'react-router-dom';
+﻿import { useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { Brand, FoodImage } from '../components/ui';
 import credits from '../data/product-photo-credits.json';
 
 export function PhotoCredits() {
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash)
+      document
+        .getElementById(hash.slice(1))
+        ?.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }, [hash]);
   return (
     <main className="photo-credits-page">
       <header>
