@@ -60,3 +60,12 @@ Supabase compatibility verification on 1 December 2026: 32 automated unit/integr
 - [x] Improve mobile staff navigation, search clearing, checkout scroll and photo-credit anchors.
 - [x] Adopt the starter accent through a guarded migration while preserving custom settings.
 - [x] Verify 36 tests, five Chrome workflows and 46 responsive screen captures.
+
+## Product image cleanup - 6 December 2026
+
+- [x] Give all 54 products separate real-photo originals; replace 22 image assignments.
+- [x] Add padded 4:3 menu frames and complete-photo dialog rendering.
+- [x] Remove the photo-credit page and customer links; retain required license notices inside the image files and bundled assets.
+- [x] Preserve product names, prices, recipes, settings, inventory and order data.
+- [x] Pass catalog-image checks, lint, TypeScript, production build and all five Chrome workflows, including desktop/mobile loads for all 54 product images.
+- [x] Restore category selection in portrait-tablet layouts and verify selected-state announcements.

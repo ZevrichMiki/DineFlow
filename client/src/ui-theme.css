@@ -90,9 +90,7 @@
   .back-link,
   .card-link,
   .table-action,
-  .menu-footnote a,
-  .product-photo-credit a,
-  .photo-credit-card a {
+  .menu-footnote a {
     color: var(--primary);
   }
   .text-button:hover,
@@ -202,9 +200,7 @@
   .action-panel > p,
   .login-form > p,
   .login-form > small,
-  .photo-credits-intro p,
-  .photo-credit-changes,
-  .photo-credit-scope {
+  .product-photo-note {
     color: var(--muted);
   }
   .product-info h3,
@@ -711,10 +707,13 @@
     border-color: #a5b49f;
   }
   .product-image-button {
+    aspect-ratio: 4 / 3;
+    height: auto;
     background: #eeece3;
     border-bottom: 1px solid var(--border);
   }
   .product-image-button > .food-image {
+    padding: 8px;
     object-fit: contain;
     background: #eeece3;
     transform: none;
@@ -907,6 +906,7 @@
     font-size: 21px;
   }
   .customize-overview > .food-image {
+    padding: 12px;
     background: #eeece3;
     width: 100%;
     height: auto;
@@ -931,7 +931,7 @@
     font-size: 14px;
     line-height: 1.7;
   }
-  .product-photo-credit {
+  .product-photo-note {
     font-size: 12px !important;
   }
   .dietary {
@@ -1614,19 +1614,6 @@
   .queue-page > footer {
     color: var(--muted);
     border-color: var(--border);
-  }
-  .photo-credits-page {
-    color: var(--ink);
-  }
-  .photo-credits-intro h1 {
-    font-family: var(--display-font);
-    font-weight: 400;
-    color: var(--forest);
-  }
-  .photo-credit-card {
-    border-color: var(--border);
-    border-radius: 8px;
-    background: var(--surface);
   }
 
   @media (max-width: 1200px) {

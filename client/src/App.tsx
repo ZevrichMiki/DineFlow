@@ -1,11 +1,8 @@
-import { Routes, Route, Link, useLocation } from 'react-router-dom';
+import { Routes, Route, Link, Navigate, useLocation } from 'react-router-dom';
 import { lazy, Suspense, useLayoutEffect } from 'react';
 import { Welcome, Kiosk, Cart, Checkout, Confirmation, InactivityGuard } from './pages/kiosk/Kiosk';
 import { StaffLayout, Protected } from './layouts/StaffLayout';
 import { Empty, Loading } from './components/ui';
-const PhotoCredits = lazy(() =>
-  import('./pages/PhotoCredits').then((m) => ({ default: m.PhotoCredits })),
-);
 const Login = lazy(() => import('./pages/Login').then((m) => ({ default: m.Login })));
 const OrdersPage = lazy(() =>
   import('./pages/Operations').then((m) => ({ default: m.OrdersPage })),
@@ -46,7 +43,7 @@ export function App() {
           <Route path="/kiosk/confirmation" element={<Confirmation />} />
           <Route path="/queue" element={<Queue />} />
           <Route path="/login" element={<Login />} />
-          <Route path="/photo-credits" element={<PhotoCredits />} />
+          <Route path="/photo-credits" element={<Navigate to="/kiosk" replace />} />
           <Route element={<Protected permission="orders:read" />}>
             <Route element={<StaffLayout kind="cashier" />}>
               <Route path="/cashier" element={<OrdersPage cashier />} />

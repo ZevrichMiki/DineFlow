@@ -75,7 +75,7 @@ Use **GCash / Maya / Card** to test electronic flow. Those choices create pendin
 
 The kiosk and staff tools share a forest-green, terracotta and warm-ivory palette. Inter is used for controls and operational data; system serif type is reserved for customer-facing display headings. The [shared UI theme](client/src/ui-theme.css) contains the design tokens and component styles. Existing real food photos retain their full frames, menu cards have explicit Add controls, and staff navigation supports mobile drawers and keyboard dismissal.
 
-Restaurant accent colors remain editable in Settings. The palette migration changes only the original orange starter accent to terracotta; a saved custom color is preserved. New routes open at the top of their page, and photo-credit links still scroll to the referenced dish.
+Restaurant accent colors remain editable in Settings. The palette migration changes only the original orange starter accent to terracotta; a saved custom color is preserved. New routes open at the top of their page. Each of the 54 products now has a different real photograph displayed in full; photo-credit links have been removed from the customer screens. Required image license notices are bundled with the assets; see [ASSETS.md](docs/ASSETS.md).
 
 ## Technical stack and structure
 

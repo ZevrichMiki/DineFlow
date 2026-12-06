@@ -213,7 +213,6 @@ export function Welcome() {
           <Link to="/login">
             Staff portal <ArrowUpRight size={14} />
           </Link>
-          <Link to="/photo-credits">Photo credits</Link>
         </div>
         <small>{settings?.address ?? 'Made with care in the Philippines'}</small>
       </footer>
@@ -432,6 +431,7 @@ export function Kiosk() {
             <div className="mobile-categories">
               <button
                 className={category === 'all' ? 'active' : ''}
+                aria-pressed={category === 'all'}
                 onClick={() => setCategory('all')}
               >
                 All items
@@ -439,6 +439,7 @@ export function Kiosk() {
               {categories.data?.map((c) => (
                 <button
                   className={category === c.id ? 'active' : ''}
+                  aria-pressed={category === c.id}
                   key={c.id}
                   onClick={() => setCategory(c.id)}
                 >
@@ -511,7 +512,6 @@ export function Kiosk() {
             <p className="menu-footnote">
               <Leaf size={14} />
               Allergen information and customization options are available on each item.
-              <Link to="/photo-credits">Photo credits</Link>
             </p>
           </main>
           <aside className="cart-sidebar">
@@ -716,19 +716,7 @@ export function Customize({
             <span className="eyebrow">YOUR SELECTION</span>
             <h2>{p.name}</h2>
             <p>{p.description}</p>
-            {p.imageUrl.startsWith('/assets/products/') && (
-              <p className="product-photo-credit">
-                {p.isCombo && 'Main dish shown. '}
-                <Link
-                  to={`/photo-credits#${p.imageUrl
-                    .split('/')
-                    .pop()
-                    ?.replace(/\.webp$/, '')}`}
-                >
-                  Photo credits
-                </Link>
-              </p>
-            )}
+            {p.isCombo && <p className="product-photo-note">Main dish shown.</p>}
             <strong>
               <Price value={p.price} />
             </strong>

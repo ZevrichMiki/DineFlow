@@ -140,6 +140,11 @@ test('Welcome and kiosk remain usable at desktop, portrait kiosk, tablet and mob
     ).toBe(true);
     await expectFullPhoto(page.locator('.menu-hero > img'));
     await page.screenshot({ path: `outputs/screenshots/menu-${width}.png`, fullPage: true });
+    const pastaCategory = page.getByRole('button', { name: 'Pasta', exact: true });
+    await pastaCategory.click();
+    await expect(pastaCategory).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('.product-image-button')).toHaveCount(6);
+    await page.getByRole('button', { name: 'All items', exact: true }).click();
   }
 });
 test('Administrator management routes load and a product can be created and edited from its form', async ({
@@ -206,7 +211,7 @@ test('Cashier and kitchen accounts cannot enter administrator pages', async ({ b
   }
 });
 
-test('All 54 real product photos, mobile combo checkout and source credits work', async ({
+test('All 54 distinct real product photos and mobile combo checkout work without credit links', async ({
   page,
   request,
 }) => {
@@ -217,35 +222,45 @@ test('All 54 real product photos, mobile combo checkout and source credits work'
   ) as { id: string; name: string; imageUrl: string }[];
   expect(catalog).toHaveLength(54);
   await page.goto('/');
+  await expect(page.getByRole('link', { name: /photo credits/i })).toHaveCount(0);
   await page.getByRole('button', { name: 'Start my order' }).click();
   await page.getByRole('button', { name: /Dine in Make yourself/ }).click();
-  for (const product of catalog) {
-    const image = page
-      .locator('.product-image-button img')
-      .filter({ visible: true })
-      .and(page.getByRole('img', { name: product.name, exact: true }));
-    await image.scrollIntoViewIfNeeded();
-    await expect(image).toHaveAttribute('srcset', /320\.webp 320w/);
-    await expectFullPhoto(image);
-    if (product.imageUrl.endsWith('/ube-soft-serve.webp')) {
-      await expect(image).toHaveAttribute('srcset', /ube-soft-serve\.webp 640w/);
-      await expect(image).not.toHaveAttribute('srcset', /960w/);
+  await expect(page.getByRole('link', { name: /photo credits/i })).toHaveCount(0);
+  test.setTimeout(120000);
+  for (const viewport of [
+    { width: 1440, height: 1000 },
+    { width: 390, height: 844 },
+  ]) {
+    await page.setViewportSize(viewport);
+    for (const product of catalog) {
+      const image = page
+        .locator('.product-image-button img')
+        .filter({ visible: true })
+        .and(page.getByRole('img', { name: product.name, exact: true }));
+      await image.scrollIntoViewIfNeeded();
+      await expect(image).toHaveAttribute('srcset', /320\.webp 320w/);
+      await expectFullPhoto(image);
+      if (product.imageUrl.endsWith('/ube-soft-serve.webp')) {
+        await expect(image).toHaveAttribute('srcset', /ube-soft-serve\.webp 640w/);
+        await expect(image).not.toHaveAttribute('srcset', /960w/);
+      }
+      await expect
+        .poll(() =>
+          image.evaluate(
+            (element: HTMLImageElement) =>
+              element.complete &&
+              element.naturalWidth > 0 &&
+              element.currentSrc.includes('/assets/products/'),
+          ),
+        )
+        .toBe(true);
     }
-    await expect
-      .poll(() =>
-        image.evaluate(
-          (element: HTMLImageElement) =>
-            element.complete &&
-            element.naturalWidth > 0 &&
-            element.currentSrc.includes('/assets/products/'),
-        ),
-      )
-      .toBe(true);
   }
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByPlaceholder('What are you craving?').fill('Nuggets & Fries Combo');
   await page.getByRole('button', { name: 'Add Nuggets & Fries Combo', exact: true }).click();
   const dialog = page.getByRole('dialog');
+  await expect(dialog.getByRole('link', { name: /photo credits/i })).toHaveCount(0);
   await expect(dialog).toContainText('Six nuggets');
   const photo = dialog.locator('.customize-overview > img');
   await expectFullPhoto(photo);
@@ -271,14 +286,7 @@ test('All 54 real product photos, mobile combo checkout and source credits work'
   await expect(page.getByRole('button', { name: 'Place my order', exact: true })).toBeEnabled();
   await expect(page.locator('main')).toContainText('249.00');
   await page.goto('/photo-credits#nuggets-fries-combo');
-  await expect(page.getByRole('heading', { name: 'Photo credits', exact: true })).toBeVisible();
-  await expect(page.locator('.photo-credit-card')).toHaveCount(54);
-  const credit = page.locator('#nuggets-fries-combo');
-  await expect(credit).toContainText('Main dish shown');
-  await expect(credit.getByRole('link').first()).toHaveAttribute('href', /^https:/);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(
-    true,
-  );
-  await credit.scrollIntoViewIfNeeded();
-  await page.screenshot({ path: 'outputs/screenshots/photo-credits-mobile.png', fullPage: false });
+  await expect(page).toHaveURL(/\/kiosk$/);
+  await expect(page.locator('.product-image-button')).not.toHaveCount(0);
+  await expect(page.getByRole('link', { name: /photo credits/i })).toHaveCount(0);
 });

@@ -6,12 +6,38 @@
   "outputDirectory": "dist/client",
   "regions": ["sin1"],
   "functions": {
-    "api/index.ts": { "maxDuration": 60, "includeFiles": "server/certs/supabase-ca.crt" }
+    "api/index.ts": {
+      "maxDuration": 60,
+      "includeFiles": "server/certs/supabase-ca.crt"
+    }
   },
   "rewrites": [
-    { "source": "/api/:path*", "destination": "/api/index" },
-    { "source": "/socket.io/(.*)", "destination": "/api/index" },
-    { "source": "/uploads/:path*", "destination": "/api/index" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/socket.io/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/products/:path*",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</assets/image-notices.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    }
   ]
 }

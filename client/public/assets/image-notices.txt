@@ -1,0 +1,601 @@
+DineFlow bundled product photographs - image license notices
+
+The ordering screens do not display photo-credit links. This file and the XMP metadata bundled inside each WebP retain the required creator, source, license and modification notices. Each image keeps its own license. No photographer endorsement is implied.
+
+Technical modifications: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Creative Commons works are supplied as-is, without warranties, under the terms and disclaimers at their individual license URLs. ShareAlike image files retain the source license. The app code license does not replace these image licenses.
+
+Classic Cheeseburger
+/assets/products/classic-cheeseburger-320.webp
+/assets/products/classic-cheeseburger-640.webp
+/assets/products/classic-cheeseburger.webp
+Close-up Photo of a Cheeseburger
+Creator: Daniel Reche
+Source: https://www.pexels.com/photo/close-up-photo-of-a-cheeseburger-1556698/
+Supplied credit: Daniel Reche / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Double Beef Burger
+/assets/products/double-beef-burger-320.webp
+/assets/products/double-beef-burger-640.webp
+/assets/products/double-beef-burger.webp
+Cheeseburger on Table
+Creator: Adrian Dorobantu
+Source: https://www.pexels.com/photo/cheeseburger-on-table-2089717/
+Supplied credit: Adrian Dorobantu / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken Fillet Sandwich
+/assets/products/chicken-fillet-sandwich-320.webp
+/assets/products/chicken-fillet-sandwich-640.webp
+/assets/products/chicken-fillet-sandwich.webp
+Close-up of a Chicken Burger with Lettuce and Tomato
+Creator: Manav Chahal
+Source: https://www.pexels.com/photo/close-up-of-a-chicken-burger-with-lettuce-and-tomato-19737927/
+Supplied credit: Manav Chahal / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Smoky BBQ Burger
+/assets/products/smoky-bbq-burger-320.webp
+/assets/products/smoky-bbq-burger-640.webp
+/assets/products/smoky-bbq-burger.webp
+Cheesy Burger Sandwich Onion Rings With Patty and
+Creator: Gonzalo Acuña
+Source: https://www.pexels.com/photo/cheesy-burger-sandwich-onion-rings-with-patty-and-10922929/
+Supplied credit: Gonzalo Acuña / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Crispy Fried Chicken
+/assets/products/crispy-fried-chicken-320.webp
+/assets/products/crispy-fried-chicken-640.webp
+/assets/products/crispy-fried-chicken.webp
+Close-Up of Crispy Fried Chicken on Plate
+Creator: Alankrit Saini
+Source: https://www.pexels.com/photo/close-up-of-crispy-fried-chicken-on-plate-33254639/
+Supplied credit: Alankrit Saini / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+2-Piece Chicken Meal
+/assets/products/two-piece-chicken-meal-320.webp
+/assets/products/two-piece-chicken-meal-640.webp
+/assets/products/two-piece-chicken-meal.webp
+Fried Chicken On A Plate
+Creator: bishop tamrakar
+Source: https://www.pexels.com/photo/fried-chicken-on-a-plate-3926125/
+Supplied credit: bishop tamrakar / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Spicy Chicken Meal
+/assets/products/spicy-chicken-meal-320.webp
+/assets/products/spicy-chicken-meal-640.webp
+/assets/products/spicy-chicken-meal.webp
+Delicious Spicy Fried Chicken Drumsticks Dish
+Creator: athul santhosh
+Source: https://www.pexels.com/photo/delicious-spicy-fried-chicken-drumsticks-dish-35532826/
+Supplied credit: athul santhosh / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken Rice Meal
+/assets/products/chicken-rice-meal-320.webp
+/assets/products/chicken-rice-meal-640.webp
+/assets/products/chicken-rice-meal.webp
+Traditional Indonesian Meal with Fried Chicken
+Creator: Scenehaus Production
+Source: https://www.pexels.com/photo/traditional-indonesian-meal-with-fried-chicken-36027065/
+Supplied credit: Scenehaus Production / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Burger Steak Meal
+/assets/products/burger-steak-meal-320.webp
+/assets/products/burger-steak-meal-640.webp
+/assets/products/burger-steak-meal.webp
+Hamburg-Steak.jpg
+Creator: MaedaAkihiko
+Source: https://commons.wikimedia.org/wiki/File:Hamburg-Steak.jpg
+Supplied credit: Own work
+License: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Pork Sisig Bowl
+/assets/products/pork-sisig-bowl-320.webp
+/assets/products/pork-sisig-bowl-640.webp
+/assets/products/pork-sisig-bowl.webp
+Exquisite Sisig Dish with Citrus Garnish
+Creator: Deane Bayas
+Source: https://www.pexels.com/photo/exquisite-sisig-dish-with-citrus-garnish-32754807/
+Supplied credit: Deane Bayas / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken Teriyaki Bowl
+/assets/products/chicken-teriyaki-bowl-320.webp
+/assets/products/chicken-teriyaki-bowl-640.webp
+/assets/products/chicken-teriyaki-bowl.webp
+Slices of Katsu Teriyaki and White Rice in a Bowl
+Creator: Cohesion Singapore
+Source: https://www.pexels.com/photo/slices-of-katsu-teriyaki-and-white-rice-in-a-bowl-15985538/
+Supplied credit: Cohesion Singapore / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Garlic Rice
+/assets/products/garlic-rice-320.webp
+/assets/products/garlic-rice-640.webp
+/assets/products/garlic-rice.webp
+Garlic Fried Rice (4552331796).jpg
+Creator: Arnold Gatilao from Oakland, CA, USA
+Source: https://commons.wikimedia.org/wiki/File:Garlic_Fried_Rice_(4552331796).jpg
+Supplied credit: Garlic Fried Rice
+License: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Filipino-Style Spaghetti
+/assets/products/filipino-style-spaghetti-320.webp
+/assets/products/filipino-style-spaghetti-640.webp
+/assets/products/filipino-style-spaghetti.webp
+Filipino Spaghetti style.jpg
+Creator: Strawberrysweet07
+Source: https://commons.wikimedia.org/wiki/File:Filipino_Spaghetti_style.jpg
+Supplied credit: Own work
+License: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Creamy Carbonara
+/assets/products/creamy-carbonara-320.webp
+/assets/products/creamy-carbonara-640.webp
+/assets/products/creamy-carbonara.webp
+Delicious Creamy Spaghetti Carbonara Dish
+Creator: Adriano Bragi
+Source: https://www.pexels.com/photo/delicious-creamy-spaghetti-carbonara-dish-31779533/
+Supplied credit: Adriano Bragi / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken Baked Pasta
+/assets/products/chicken-baked-pasta-320.webp
+/assets/products/chicken-baked-pasta-640.webp
+/assets/products/chicken-baked-pasta.webp
+Baked chicken steak pasta with tomato sauce.jpg
+Creator: Apeach316
+Source: https://commons.wikimedia.org/wiki/File:Baked_chicken_steak_pasta_with_tomato_sauce.jpg
+Supplied credit: https://www.flickr.com/photos/164848124@N08/49192434857/
+License: CC BY-SA 2.0 - https://creativecommons.org/licenses/by-sa/2.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+French Fries
+/assets/products/french-fries-320.webp
+/assets/products/french-fries-640.webp
+/assets/products/french-fries.webp
+Crispy French Fries in Basket with Ketchup
+Creator: pedro furtado
+Source: https://www.pexels.com/photo/crispy-french-fries-in-basket-with-ketchup-28992238/
+Supplied credit: pedro furtado / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Cheesy Fries
+/assets/products/cheesy-fries-320.webp
+/assets/products/cheesy-fries-640.webp
+/assets/products/cheesy-fries.webp
+Cheese Fries.jpg
+Creator: David Goehring
+Source: https://commons.wikimedia.org/wiki/File:Cheese_Fries.jpg
+Supplied credit: originally posted to Flickr as Cheese Fries
+License: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken Nuggets
+/assets/products/chicken-nuggets-320.webp
+/assets/products/chicken-nuggets-640.webp
+/assets/products/chicken-nuggets.webp
+Fried Chicken Nuggets
+Creator: Vilnis Husko
+Source: https://www.pexels.com/photo/fried-chicken-nuggets-18188572/
+Supplied credit: Vilnis Husko / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Onion Rings
+/assets/products/onion-rings-320.webp
+/assets/products/onion-rings-640.webp
+/assets/products/onion-rings.webp
+Crispy Onion Rings with Dipping Sauce on Rustic Tray
+Creator: Anya Dunes
+Source: https://www.pexels.com/photo/crispy-onion-rings-with-dipping-sauce-on-rustic-tray-37140049/
+Supplied credit: Anya Dunes / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+House Iced Tea
+/assets/products/house-iced-tea-320.webp
+/assets/products/house-iced-tea-640.webp
+/assets/products/house-iced-tea.webp
+Glass of Iced Tea
+Creator: Ebru DOĞAN
+Source: https://www.pexels.com/photo/glass-of-iced-tea-18263138/
+Supplied credit: Ebru DOĞAN / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Mango Cooler
+/assets/products/mango-cooler-320.webp
+/assets/products/mango-cooler-640.webp
+/assets/products/mango-cooler.webp
+A glass of mango juice with a spoon and a piece of fruit
+Creator: Shameel mukkath
+Source: https://www.pexels.com/photo/a-glass-of-mango-juice-with-a-spoon-and-a-piece-of-fruit-17612822/
+Supplied credit: Shameel mukkath / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Calamansi Juice
+/assets/products/calamansi-juice-320.webp
+/assets/products/calamansi-juice-640.webp
+/assets/products/calamansi-juice.webp
+Calamansi juice (Filipino lemonade).jpg
+Creator: Obsidian Soul
+Source: https://commons.wikimedia.org/wiki/File:Calamansi_juice_(Filipino_lemonade).jpg
+Supplied credit: Own work
+License: CC0 - https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Classic Lemonade
+/assets/products/classic-lemonade-320.webp
+/assets/products/classic-lemonade-640.webp
+/assets/products/classic-lemonade.webp
+Drinking Glass with Lemonade
+Creator: Shameel mukkath
+Source: https://www.pexels.com/photo/drinking-glass-with-lemonade-11161394/
+Supplied credit: Shameel mukkath / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chocolate Sundae
+/assets/products/chocolate-sundae-320.webp
+/assets/products/chocolate-sundae-640.webp
+/assets/products/chocolate-sundae.webp
+Decadent Chocolate Sundae with Drizzling Sauce
+Creator: Eileen D.
+Source: https://www.pexels.com/photo/decadent-chocolate-sundae-with-drizzling-sauce-37088097/
+Supplied credit: Eileen D. / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Halo-Halo Cup
+/assets/products/halo-halo-cup-320.webp
+/assets/products/halo-halo-cup-640.webp
+/assets/products/halo-halo-cup.webp
+Snoice Halo Halo with Ube Ice Cream
+Creator: RightCowLeftCoast
+Source: https://commons.wikimedia.org/w/index.php?curid=63204884
+Supplied credit: RightCowLeftCoast / Wikimedia Commons
+License: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Peach Mango Pie
+/assets/products/peach-mango-pie-320.webp
+/assets/products/peach-mango-pie-640.webp
+/assets/products/peach-mango-pie.webp
+Peach Mango Pie, Apr 2025.jpg
+Creator: Ralff Nestor Nacor
+Source: https://commons.wikimedia.org/wiki/File:Peach_Mango_Pie,_Apr_2025.jpg
+Supplied credit: Own work
+License: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Ube Soft Serve
+/assets/products/ube-soft-serve-320.webp
+/assets/products/ube-soft-serve-640.webp
+/assets/products/ube-soft-serve.webp
+Ube ice cream at #mvblfeast
+Creator: kerotab
+Source: https://www.flickr.com/photos/73889777@N00/14279824935
+Supplied credit: "Ube ice cream at #mvblfeast" by kerotab is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.
+License: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Burger & Fries Combo
+/assets/products/burger-fries-combo-320.webp
+/assets/products/burger-fries-combo-640.webp
+/assets/products/burger-fries-combo.webp
+Delicious Dinner of Burger and Fries
+Creator: ROMAN ODINTSOV
+Source: https://www.pexels.com/photo/delicious-dinner-of-burger-and-fries-5836844/
+Supplied credit: ROMAN ODINTSOV / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken & Spaghetti Combo
+/assets/products/chicken-spaghetti-combo-320.webp
+/assets/products/chicken-spaghetti-combo-640.webp
+/assets/products/chicken-spaghetti-combo.webp
+Fried Chicken Leg with Tomato Spagetti.jpg
+Creator: Ceeseven
+Source: https://commons.wikimedia.org/wiki/File:Fried_Chicken_Leg_with_Tomato_Spagetti.jpg
+Supplied credit: Own work
+License: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Double Burger Feast
+/assets/products/double-burger-feast-320.webp
+/assets/products/double-burger-feast-640.webp
+/assets/products/double-burger-feast.webp
+Double Cheeseburger and Fries on a Cutting Board
+Creator: Jose Ismael Espinola
+Source: https://www.pexels.com/photo/double-cheeseburger-and-fries-on-a-cutting-board-18834760/
+Supplied credit: Jose Ismael Espinola / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Family Chicken Bundle
+/assets/products/family-chicken-bundle-320.webp
+/assets/products/family-chicken-bundle-640.webp
+/assets/products/family-chicken-bundle.webp
+Delicious fried chicken wings and rice on plate
+Creator: James Ampong Quilario
+Source: https://www.pexels.com/photo/delicious-fried-chicken-wings-and-rice-on-plate-5618848/
+Supplied credit: James Ampong Quilario / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Barkada Burger Box
+/assets/products/barkada-burger-box-320.webp
+/assets/products/barkada-burger-box-640.webp
+/assets/products/barkada-burger-box.webp
+Burger With Sliced Vegetables Close-up Photography
+Creator: Anna Tukhfatullina Food Photographer/Stylist
+Source: https://www.pexels.com/photo/burger-with-sliced-vegetables-close-up-photography-2702674/
+Supplied credit: Anna Tukhfatullina Food Photographer/Stylist / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Family Spaghetti Tray
+/assets/products/family-spaghetti-tray-320.webp
+/assets/products/family-spaghetti-tray-640.webp
+/assets/products/family-spaghetti-tray.webp
+Spaghetti Filipino Recipe.jpg
+Creator: pulaw
+Source: https://commons.wikimedia.org/wiki/File:Spaghetti_Filipino_Recipe.jpg
+Supplied credit: [1]
+License: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Bacon Cheeseburger
+/assets/products/bacon-cheeseburger-320.webp
+/assets/products/bacon-cheeseburger-640.webp
+/assets/products/bacon-cheeseburger.webp
+Tasty burger with bacon and potatoes
+Creator: Enric Cruz López
+Source: https://www.pexels.com/photo/tasty-burger-with-bacon-and-potatoes-6642499/
+Supplied credit: Enric Cruz López / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Mushroom Swiss Burger
+/assets/products/mushroom-swiss-burger-320.webp
+/assets/products/mushroom-swiss-burger-640.webp
+/assets/products/mushroom-swiss-burger.webp
+Hamburger on Plate
+Creator: Ata Ebem
+Source: https://www.pexels.com/photo/hamburger-on-plate-10560076/
+Supplied credit: Ata Ebem / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken Fillet Rice Meal
+/assets/products/chicken-fillet-rice-meal-320.webp
+/assets/products/chicken-fillet-rice-meal-640.webp
+/assets/products/chicken-fillet-rice-meal.webp
+Fried Chicken and White Rice on a Plate
+Creator: Denys Gromov
+Source: https://www.pexels.com/photo/fried-chicken-and-white-rice-on-a-plate-12916867/
+Supplied credit: Denys Gromov / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken Nuggets Rice Meal
+/assets/products/nuggets-rice-meal-320.webp
+/assets/products/nuggets-rice-meal-640.webp
+/assets/products/nuggets-rice-meal.webp
+Chicken nuggets.jpg
+Creator: Horacio Cambeiro
+Source: https://commons.wikimedia.org/wiki/File:Chicken_nuggets.jpg
+Supplied credit: Own work
+License: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Beef Mushroom Rice Bowl
+/assets/products/beef-mushroom-rice-bowl-320.webp
+/assets/products/beef-mushroom-rice-bowl-640.webp
+/assets/products/beef-mushroom-rice-bowl.webp
+Hamburger steak Otake.jpg
+Creator: Kykk wiki
+Source: https://commons.wikimedia.org/wiki/File:Hamburger_steak_Otake.jpg
+Supplied credit: Own work
+License: CC0 - https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken Sisig Bowl
+/assets/products/chicken-sisig-bowl-320.webp
+/assets/products/chicken-sisig-bowl-640.webp
+/assets/products/chicken-sisig-bowl.webp
+Chicken Sisig, Mar 2024.jpg
+Creator: Ralff Nestor Nacor
+Source: https://commons.wikimedia.org/wiki/File:Chicken_Sisig,_Mar_2024.jpg
+Supplied credit: Own work
+License: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Cheesy Baked Spaghetti
+/assets/products/cheesy-baked-spaghetti-320.webp
+/assets/products/cheesy-baked-spaghetti-640.webp
+/assets/products/cheesy-baked-spaghetti.webp
+A foil pan with pasta and cheese on top
+Creator: Shameel mukkath
+Source: https://www.pexels.com/photo/a-foil-pan-with-pasta-and-cheese-on-top-14930731/
+Supplied credit: Shameel mukkath / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Creamy Mushroom Pasta
+/assets/products/creamy-mushroom-pasta-320.webp
+/assets/products/creamy-mushroom-pasta-640.webp
+/assets/products/creamy-mushroom-pasta.webp
+A black plate with pasta and mushrooms
+Creator: Shameel mukkath
+Source: https://www.pexels.com/photo/a-black-plate-with-pasta-and-mushrooms-14930718/
+Supplied credit: Shameel mukkath / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Spicy Chicken Spaghetti
+/assets/products/spicy-chicken-spaghetti-320.webp
+/assets/products/spicy-chicken-spaghetti-640.webp
+/assets/products/spicy-chicken-spaghetti.webp
+Chicken Parmigiana
+Creator: Reynaldo Yodia
+Source: https://www.pexels.com/photo/chicken-parmigiana-13443376/
+Supplied credit: Reynaldo Yodia / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Loaded Bacon Fries
+/assets/products/loaded-bacon-fries-320.webp
+/assets/products/loaded-bacon-fries-640.webp
+/assets/products/loaded-bacon-fries.webp
+Indulgent Cheese and Bacon Loaded Fries
+Creator: Arti.tic / Andrés Vélez
+Source: https://www.pexels.com/photo/indulgent-cheese-and-bacon-loaded-fries-37121073/
+Supplied credit: Arti.tic / Andrés Vélez / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Garlic Bread
+/assets/products/garlic-bread-320.webp
+/assets/products/garlic-bread-640.webp
+/assets/products/garlic-bread.webp
+Cream Cheese Garlic Bread on a Plate
+Creator: Vitor Diniz
+Source: https://www.pexels.com/photo/cream-cheese-garlic-bread-on-a-plate-27126839/
+Supplied credit: Vitor Diniz / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chocolate Milkshake
+/assets/products/chocolate-milkshake-320.webp
+/assets/products/chocolate-milkshake-640.webp
+/assets/products/chocolate-milkshake.webp
+Chocolate Milkshake
+Creator: Horizon Content
+Source: https://www.pexels.com/photo/chocolate-milkshake-3727250/
+Supplied credit: Horizon Content / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Vanilla Milkshake
+/assets/products/vanilla-milkshake-320.webp
+/assets/products/vanilla-milkshake-640.webp
+/assets/products/vanilla-milkshake.webp
+Refreshing Vanilla Milkshake on Wooden Table
+Creator: Alejandro Aznar
+Source: https://www.pexels.com/photo/refreshing-vanilla-milkshake-on-wooden-table-28525197/
+Supplied credit: Alejandro Aznar / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Caramel Sundae
+/assets/products/caramel-sundae-320.webp
+/assets/products/caramel-sundae-640.webp
+/assets/products/caramel-sundae.webp
+Delicious Caramel Drizzled Ice Cream Bowl
+Creator: Kunal Lakhotia
+Source: https://www.pexels.com/photo/delicious-caramel-drizzled-ice-cream-bowl-34452172/
+Supplied credit: Kunal Lakhotia / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chocolate Brownie
+/assets/products/chocolate-brownie-320.webp
+/assets/products/chocolate-brownie-640.webp
+/assets/products/chocolate-brownie.webp
+Rich Chocolate Brownie on Ceramic Plate
+Creator: Elle Kwee
+Source: https://www.pexels.com/photo/rich-chocolate-brownie-on-ceramic-plate-38028992/
+Supplied credit: Elle Kwee / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Nuggets & Fries Combo
+/assets/products/nuggets-fries-combo-320.webp
+/assets/products/nuggets-fries-combo-640.webp
+/assets/products/nuggets-fries-combo.webp
+Close-up of Chicken Nuggets
+Creator: Meggy Kadam Aryanto
+Source: https://www.pexels.com/photo/close-up-of-chicken-nuggets-7375449/
+Supplied credit: Meggy Kadam Aryanto / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken Rice & Drink Combo
+/assets/products/chicken-rice-drink-combo-320.webp
+/assets/products/chicken-rice-drink-combo-640.webp
+/assets/products/chicken-rice-drink-combo.webp
+Delicious Plate of Rice and Fried Chicken Meal
+Creator: rakhmat suwandi
+Source: https://www.pexels.com/photo/delicious-plate-of-rice-and-fried-chicken-meal-36982103/
+Supplied credit: rakhmat suwandi / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Spaghetti & Drink Combo
+/assets/products/spaghetti-drink-combo-320.webp
+/assets/products/spaghetti-drink-combo-640.webp
+/assets/products/spaghetti-drink-combo.webp
+A Spaghetti with Parmesan Cheese on a Ceramic Plate
+Creator: Muhammed Emin TOPALOĞLU
+Source: https://www.pexels.com/photo/a-spaghetti-with-parmesan-cheese-on-a-ceramic-plate-7094340/
+Supplied credit: Muhammed Emin TOPALOĞLU / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Family Carbonara Tray
+/assets/products/family-carbonara-tray-320.webp
+/assets/products/family-carbonara-tray-640.webp
+/assets/products/family-carbonara-tray.webp
+Carbonara on White Ceramic Bowl
+Creator: Andrés Góngora
+Source: https://www.pexels.com/photo/carbonara-on-white-ceramic-bowl-13068783/
+Supplied credit: Andrés Góngora / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Chicken & Pasta Party Set
+/assets/products/chicken-pasta-party-set-320.webp
+/assets/products/chicken-pasta-party-set-640.webp
+/assets/products/chicken-pasta-party-set.webp
+Fried Food With Brown Sauce On Plate
+Creator: Valeria Boltneva
+Source: https://www.pexels.com/photo/fried-food-with-brown-sauce-on-plate-1860194/
+Supplied credit: Valeria Boltneva / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.
+
+Family Burger & Chicken Box
+/assets/products/family-burger-chicken-box-320.webp
+/assets/products/family-burger-chicken-box-640.webp
+/assets/products/family-burger-chicken-box.webp
+Beef Burger on a Plate
+Creator: Dasha
+Source: https://www.pexels.com/photo/beef-burger-on-a-plate-17820839/
+Supplied credit: Dasha / Pexels
+License: Pexels License - https://www.pexels.com/license/
+Changes: Entire original frame retained; orientation correction, proportional resizing and WebP encoding only. No crop, zoom or generated content.

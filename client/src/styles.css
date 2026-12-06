@@ -5264,6 +5264,18 @@ tr:last-child td {
   }
 }
 @media (min-width: 761px) and (max-width: 1020px) and (orientation: portrait) {
+  .mobile-categories {
+    display: flex;
+    gap: 9px;
+    overflow-x: auto;
+    margin: 23px 0 0;
+    padding: 0 0 4px;
+    max-width: 100%;
+  }
+  .mobile-categories > button {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
   .kiosk-sidebar {
     display: none;
   }
@@ -5447,7 +5459,7 @@ tr:last-child td {
   }
 }
 
-/* Show the complete serving, including every item in a combo or family meal. */
+/* Preserve the complete source photograph without zooming or cropping. */
 .product-image-button > .food-image,
 .customize-overview > .food-image {
   object-fit: contain;
@@ -5463,97 +5475,6 @@ tr:last-child td {
 .menu-footnote {
   flex-wrap: wrap;
 }
-.menu-footnote a,
-.product-photo-credit a {
-  color: var(--primary);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.product-photo-credit {
-  font-size: 11px;
-}
-.photo-credits-page {
-  max-width: 1300px;
-  margin: 0 auto;
-  padding: 30px clamp(18px, 4vw, 50px) 60px;
-}
-.photo-credits-page > header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  margin-bottom: 45px;
-}
-.photo-credits-intro {
-  max-width: 760px;
-  margin-bottom: 30px;
-}
-.photo-credits-intro h1 {
-  font-size: clamp(30px, 5vw, 46px);
-  margin: 12px 0;
-}
-.photo-credits-intro p {
-  color: #737b65;
-  line-height: 1.8;
-  font-size: 14px;
-}
-.photo-credits-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-}
-.photo-credit-card {
-  scroll-margin-top: 24px;
-  border: 1px solid #eae6db;
-  border-radius: 16px;
-  overflow: hidden;
-  background: white;
-}
-.photo-credit-card > img {
-  width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: contain;
-  background: #f8f3ec;
-}
-.photo-credit-card > div {
-  padding: 18px;
-}
-.photo-credit-card h2 {
-  font-size: 17px;
-  line-height: 1.4;
-  margin-bottom: 10px;
-}
-.photo-credit-card p {
-  font-size: 12px;
-  line-height: 1.7;
-  margin: 7px 0;
-  overflow-wrap: anywhere;
-}
-.photo-credit-card a {
-  color: #a94725;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.photo-credit-scope,
-.photo-credit-changes {
-  color: #737b65;
-}
-@media (max-width: 900px) {
-  .photo-credits-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-@media (max-width: 600px) {
-  .photo-credits-grid {
-    grid-template-columns: 1fr;
-  }
-  .photo-credits-page > header {
-    align-items: flex-start;
-    flex-direction: column;
-    margin-bottom: 30px;
-  }
-}
-
 /* Retain the complete photograph in every food-image surface. */
 .welcome-visual {
   height: auto;

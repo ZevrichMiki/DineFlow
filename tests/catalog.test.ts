@@ -52,13 +52,26 @@ test('Expanded menu has six distinct products per category and valid inventory r
 test('All 54 products use sourced real photographs and valid responsive WebP files', async () => {
   const manifest = JSON.parse(await readFile('docs/assets/product-image-manifest.json', 'utf8'));
   assert.equal(manifest.mediaType, 'real-photographs');
-  const credits = JSON.parse(await readFile('client/src/data/product-photo-credits.json', 'utf8'));
-  assert.equal(credits.products.length, 54);
+  const notices = await readFile('client/public/assets/image-notices.txt', 'utf8');
   const imageWidths = JSON.parse(
     await readFile('client/src/data/product-image-widths.json', 'utf8'),
   );
   const sourceIds = new Set(manifest.sources.map((source: { id: string }) => source.id));
-  assert.equal(sourceIds.size, manifest.sources.length);
+  assert.equal(sourceIds.size, 54);
+  assert.equal(
+    new Set(manifest.products.map((image: { originalSha256: string }) => image.originalSha256))
+      .size,
+    54,
+    'Products must not reuse the same original photograph.',
+  );
+  assert.equal(
+    new Set(
+      manifest.products.map(
+        (image: { variants: { sha256: string }[] }) => image.variants[2].sha256,
+      ),
+    ).size,
+    54,
+  );
   for (const source of manifest.sources) {
     assert.equal(source.type, 'photograph');
     assert.equal(source.visuallyReviewed, true);
@@ -78,10 +91,13 @@ test('All 54 products use sourced real photographs and valid responsive WebP fil
     const entry = manifest.products.find((image: { slug: string }) => image.slug === product.slug);
     assert(entry, product.name);
     assert(sourceIds.has(entry.sourceId), product.name);
-    const attribution = credits.products.find(
-      (image: { slug: string }) => image.slug === product.slug,
+    const source = manifest.sources.find((image: { id: string }) => image.id === entry.sourceId);
+    assert(
+      notices.includes(product.name) &&
+        notices.includes(source.author) &&
+        notices.includes(source.pageUrl) &&
+        notices.includes(source.licenseUrl),
     );
-    assert.equal(attribution.sourceId, entry.sourceId);
     if (product.category >= 7) assert.equal(entry.depicts, 'main-dish');
     assert.equal(entry.framing, 'entire-source');
     assert.equal(Object.hasOwn(entry, 'crop'), false);
@@ -95,6 +111,9 @@ test('All 54 products use sourced real photographs and valid responsive WebP fil
       assert.equal(createHash('sha256').update(buffer).digest('hex'), variant.sha256);
       const metadata = await sharp(buffer).metadata();
       assert.equal(metadata.format, 'webp');
+      assert(metadata.xmp, variant.url + ' must preserve image license metadata');
+      assert(metadata.xmp.toString().includes(source.licenseUrl.replaceAll('&', '&amp;')));
+      assert(metadata.xmp.toString().includes(source.author.replaceAll('&', '&amp;')));
       assert.equal(metadata.width, variant.width);
       assert.equal(metadata.height, variant.height);
       assert(
