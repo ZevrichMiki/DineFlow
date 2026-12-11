@@ -84,5 +84,9 @@ if (paymongoEnabled) {
 export function availablePaymentMethods() {
   if (config.PAYMENT_MODE === 'disabled') return ['CASH'];
   if (config.PAYMENT_MODE === 'sandbox') return ['CASH', 'GCASH', 'MAYA', 'CARD'];
-  return ['CASH', ...config.PAYMONGO_ENABLED_METHODS];
+  // PayMongo test QR Ph codes can still accept real funds when scanned.
+  const methods = config.PAYMONGO_ENABLED_METHODS.filter(
+    (method) => config.PAYMENT_MODE !== 'paymongo_test' || method !== 'QRPH',
+  );
+  return ['CASH', ...methods];
 }

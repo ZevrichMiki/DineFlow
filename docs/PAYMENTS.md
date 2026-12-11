@@ -69,3 +69,14 @@ Unknown refund results require provider review before another request; do not re
 - [Refund states](https://docs.paymongo.com/reference/refund-resource)
 - [QR Ph refund claim links](https://docs.paymongo.com/docs/qrph-refunds)
 - [Merchant account requirements](https://docs.paymongo.com/docs/account-settings-account-setup)
+
+## QR Ph in test mode
+
+PayMongo documents that scanning a QR Ph code generated with test credentials can still process a real transaction. DineFlow therefore excludes QR Ph from paymongo_test checkout choices even if configured, and rejects new test QR Ph orders at the API. Test GCash, Maya and cards through the provider simulator. QR Ph remains available for an approved live connection; existing QR Ph payment/refund records can still be reconciled. See [PayMongo testing](https://docs.paymongo.com/docs/payment-acceptance-testing).
+
+
+## Merchant connection progress - 11 December 2026
+
+The supplied test key authenticated successfully against PayMongo. The test webhook is registered for checkout_session.payment.paid, payment.refund.updated and payment.refunded, targeting dineflow-paymongo-test-zevrich.vercel.app/api/payments/paymongo/webhook. This hostname is a planned stable test alias and is not yet serving the test build. Secrets were saved only to ignored local configuration and the feature/paymongo-payments Vercel preview environment; the enabled test methods are GCash, Maya and cards.
+
+The first preview build failed while connecting to the existing Suspended Supabase preview resource. Resume that resource before deployment. Vercel deployment protection is unchanged: automatic review rejected disabling project-wide protection because it could expose other deployment URLs. Public test access requires an approved scope, preferably a separate test project. Actual checkout, webhook delivery and refund verification remain pending.

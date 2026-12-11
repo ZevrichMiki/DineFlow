@@ -325,7 +325,6 @@ test('Hosted checkout uses server totals, supported wallet names and the v2 API 
     ['GCASH', 'gcash'],
     ['MAYA', 'paymaya'],
     ['CARD', 'card'],
-    ['QRPH', 'qrph'],
   ]) {
     const { order, token } = await makeOrder(method);
     const beforePosts = sessionPosts;
@@ -715,7 +714,11 @@ test('A full refund made in the provider dashboard is reconciled without falsely
 });
 
 test('QR Ph refunds use the provider claim-link workflow and only a signed confirmed refund updates the balance', async () => {
-  const entry = await prepared('QRPH');
+  // Reconcile a pre-existing QR Ph payment without offering new test QR codes.
+  const entry = await prepared();
+  await db.order.update({ where: { id: entry.order.id }, data: { paymentMethod: 'QRPH' } });
+  await db.payment.updateMany({ where: { orderId: entry.order.id }, data: { method: 'QRPH' } });
+  sessions.get(entry.sessionId).attributes.payment_method_types = ['qrph'];
   const charge = markPaid(entry.sessionId);
   assert.equal((await notify('checkout_session.payment.paid', entry.sessionId)).status, 200);
   assert.equal(
@@ -781,4 +784,20 @@ test('The cash endpoint cannot mark a hosted online payment as paid', async () =
   assert.equal(order.paymentStatus, 'PENDING');
   assert.equal(order.payments[0].status, 'PENDING');
   assert.equal(order.payments[0].gatewayPaymentId, null);
+});
+
+test('Test mode cannot open a QR Ph checkout even when the method is configured', async () => {
+  const before = sessionPosts;
+  const response = await request(server)
+    .post('/api/orders')
+    .set('Origin', config.APP_ORIGIN)
+    .send({
+      idempotencyKey: randomUUID(),
+      accessToken: randomUUID() + randomUUID(),
+      dining: 'DINE_IN',
+      paymentMethod: 'QRPH',
+      items: [{ productId, quantity: 1 }],
+    });
+  assert.equal(response.status, 503, JSON.stringify(response.body));
+  assert.equal(sessionPosts, before);
 });
