@@ -15,7 +15,7 @@
 
 ## Significant defaults
 
-Local development uses PostgreSQL on loopback. Vercel production and preview now use separate free Supabase databases in Singapore. Philippine Peso, Asia/Manila business-day boundaries, integer centavos. Cash awaits cashier verification; preview electronic payments use an explicit server-controlled sandbox and production electronic payments are disabled. Recipes reserve at checkout and consume exactly once when preparation starts. Unpaid orders expire after 15 minutes. Never restore consumed stock automatically. Production payment providers and physical printer bridges require external integration.
+Local development uses PostgreSQL on loopback. Vercel production and preview now use separate free Supabase databases in Singapore. Philippine Peso, Asia/Manila business-day boundaries, integer centavos. Cash awaits cashier verification; the default preview uses the local demonstration provider while the public website uses PayMongo Test Mode for GCash, Maya and cards. Recipes reserve at checkout and consume exactly once when preparation starts. Unpaid orders expire after 15 minutes. Never restore consumed stock automatically. Live payment acceptance requires approved merchant credentials; physical printer bridges require external hardware integration.
 
 Supabase compatibility verification on 1 December 2026: 32 automated unit/integration tests, TypeScript checks, ESLint and the production client/server build passed. Both hosted databases received all four SQL migrations, and all 32 application tables were copied and checksummed. Deployed preview checkout, cancellation, staff sessions and WebSocket checks passed; production sign-in and read checks passed without creating production orders. Public production health was rechecked on 2 December 2026. Four browser tests passed in the previous verification. The cloud dependency audit reported zero advisories. See VERIFICATION.md for evidence and limits, and VERCEL.md for hosting configuration.
 
@@ -70,19 +70,17 @@ Supabase compatibility verification on 1 December 2026: 32 automated unit/integr
 - [x] Pass catalog-image checks, lint, TypeScript, production build and all five Chrome workflows, including desktop/mobile loads for all 54 product images.
 - [x] Restore category selection in portrait-tablet layouts and verify selected-state announcements.
 
+## PayMongo demo integration - 12 December 2026
 
-## PayMongo integration - 11 December 2026
+- [x] Add hosted GCash, Maya and card checkout, with live QR Ph support excluded from test mode.
+- [x] Preserve server pricing, stock reservations, ownership, CSRF and separate test/live states.
+- [x] Persist minimal v2 creation responses before fetching complete session details; reconcile without duplicate checkout creation.
+- [x] Prevent cash/sandbox controls from approving real-provider payments.
+- [x] Resume the preview database and verify the protected preview before deploying main.
+- [x] Connect the existing public DineFlow website in PayMongo Test Mode; retain Vercel protection and staff authentication.
+- [x] Verify actual signed webhook settlement before browser return for GCash, Maya and cards.
+- [x] Verify card decline/retry with one successful payment and mobile cancellation/reuse.
+- [x] Verify a completed GCash test refund and safe failed Maya/card refunds when provider balance is insufficient.
+- [x] Pass 57 local unit/integration tests, nine browser workflow contracts, ESLint, TypeScript and the production build.
 
-- [x] Add hosted checkout for GCash, Maya, cards and QR Ph using server-only credentials.
-- [x] Preserve stock reservations, server prices, ownership, CSRF and separate test/live state.
-- [x] Verify signed settlement, safe expiry, ambiguous request recovery and confirmed refunds.
-- [x] Prevent cash and sandbox controls from approving a hosted online payment.
-- [x] Add customer/staff payment controls, private environment configuration and connection helper documentation.
-- [x] Pass 55 local unit/integration tests, nine Chrome workflows, ESLint, TypeScript and the production build.
-- [x] Validate merchant TEST authentication, register the test webhook and save branch-only Vercel preview credentials.
-- [ ] Resume the Suspended Supabase preview resource and deploy the test build.
-- [ ] Obtain approval for public test webhook access while preserving staff login.
-- [ ] Verify actual PayMongo test success, cancellation, decline and refund flows for enabled methods.
-- [ ] Configure approved live merchant credentials and verify live acceptance before production activation.
-
-The integration is committed and pushed on feature/paymongo-payments. Production main remains unchanged. Supabase preview is Suspended, so the first preview build failed before deployment. Webhook access also awaits explicit approval; Vercel protection remains enabled. QR Ph is blocked in test mode because provider-generated QR codes can accept real funds when scanned.
+The public site is a demonstration using test credentials. Live merchant acceptance is not activated. Maya/card refund completion depends on sufficient provider payout balance; the current test account rejects those requests without changing refunded totals.

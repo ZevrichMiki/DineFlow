@@ -8,14 +8,14 @@ The linked project is `dineflow-kiosk` in the signed-in account's `acme-9e80` sc
 
 Two Supabase resources use the explicitly selected **Free** plan and Singapore region:
 
-| Environment | Resource                       | Payment configuration                                                          |
-| ----------- | ------------------------------ | ------------------------------------------------------------------------------ |
-| Production  | `dineflow-supabase-production` | `disabled`: cash recording remains available; electronic payments are disabled |
-| Preview     | `dineflow-supabase-preview`    | `sandbox`: simulated electronic payments only                                  |
+| Environment | Resource                       | Payment configuration                                                  |
+| ----------- | ------------------------------ | ---------------------------------------------------------------------- |
+| Production  | `dineflow-supabase-production` | `paymongo_test`: cash recording plus hosted GCash, Maya and card demos |
+| Preview     | `dineflow-supabase-preview`    | `sandbox`: simulated electronic payments only                          |
 
 Each environment has its own database and independent authentication/webhook secrets. The provider change preserved these application secrets and the staff credentials. Local development retains its existing PostgreSQL database and `.env` configuration. The original database switch applied four SQL migrations; later interface releases add the palette migration described below. Existing records were copied and checksummed across all 32 application tables.
 
-The Supabase migration and deployments are complete. The [production application](https://dineflow-kiosk-six.vercel.app) is publicly accessible; the [preview application](https://dineflow-kiosk-q69xzy2zn-acme-9e80.vercel.app) uses Vercel sign-in protection. The previous provider resources were disconnected from the project and retained for rollback. Encrypted backups and their separate key are saved under ignored `work/database-switch/`.
+The Supabase migration and deployments are complete. The [production application](https://dineflow-kiosk-six.vercel.app) is publicly accessible; the [preview application](https://dineflow-kiosk-cekqzs5bw-acme-9e80.vercel.app) uses Vercel sign-in protection. The previous provider resources were disconnected from the project and retained for rollback. Encrypted backups and their separate key are saved under ignored `work/database-switch/`.
 
 ## Environment variables
 
@@ -86,6 +86,6 @@ The shared interface uses forest `#233f35`, terracotta `#a7422d`, and ivory `#f6
 
 The additive sixth migration (202612080001_paymongo_checkout) records each payment gateway, checkout state/URL, provider charge and last reconciliation time, and allows system-attributed dashboard refunds. It preserves existing orders, payments, recipes and balances. Existing cash and sandbox workflows remain supported.
 
-Production stays PAYMENT_MODE=disabled until merchant connection and provider testing are complete. Configure the preview/test database with paymongo_test and independent PayMongo test/signing keys. PayMongo webhooks need a public HTTPS endpoint without deployment-protection login. Preview configurations reject paymongo_live. The server never exposes merchant secret keys to Vite or the public settings endpoint.
+The existing public demo uses PAYMENT_MODE=paymongo_test with server-only PayMongo test/signing keys and PAYMONGO_ENABLED_METHODS=GCASH,MAYA,CARD. Live acquiring remains disabled. The default preview environment retains sandbox; the payment feature branch has paymongo_test settings against the separate preview database. Actual webhook delivery was verified on the public demo domain. A protected preview needs its own reachable callback to test delivery. PayMongo webhooks need a public HTTPS endpoint without deployment-protection login. Preview configurations reject paymongo_live. The server never exposes merchant secret keys to Vite or the public settings endpoint.
 
-After account setup, register the appropriate endpoint and add server-side environment variables as described in [PAYMENTS.md](PAYMENTS.md), then redeploy that environment. Actual provider webhook and checkout checks must pass before live activation. Vercel expiry checks run on API traffic; use a reliable external scheduler/worker if idle-time checkout expiry must follow a strict wall-clock deadline.
+The test webhook is registered at https://dineflow-kiosk-six.vercel.app/api/payments/paymongo/webhook. The sixth migration is deployed to both Supabase databases. Production and preview application authentication secrets remain independent. Vercel deployment protection is unchanged, and no extra hosting project was created. Actual test checkouts and signed webhooks passed on the public domain; live activation remains outside this demonstration. See [PAYMENTS.md](PAYMENTS.md). Vercel expiry checks run on API traffic; use a reliable external scheduler/worker if idle-time checkout expiry must follow a strict wall-clock deadline.

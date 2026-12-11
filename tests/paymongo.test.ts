@@ -32,7 +32,8 @@ let sequence = 0,
   refundPosts = 0,
   lostNextResponse = false,
   failNextSessionRead = false,
-  failNextExpire = false;
+  failNextExpire = false,
+  rejectNextRefundBalance = false;
 let creationStarted: (() => void) | undefined, creationRelease: (() => void) | undefined;
 const sessions = new Map<string, any>(),
   charges = new Map<string, any>(),
@@ -125,6 +126,17 @@ async function providerFetch(input: string | URL | Request, init?: RequestInit) 
   }
   if (method === 'POST' && url.pathname === '/v1/refunds') {
     refundPosts++;
+    if (rejectNextRefundBalance) {
+      rejectNextRefundBalance = false;
+      return json(
+        {
+          errors: [
+            { code: 'available_balance_insufficient', detail: 'private_provider_detail_fixture' },
+          ],
+        },
+        400,
+      );
+    }
     const item = {
       id: 'ref_fixture' + ++sequence,
       attributes: { ...body, currency: 'PHP', livemode: false, status: 'pending' },
@@ -844,4 +856,39 @@ test('A minimal v2 creation response is linked durably before retrieval, and a f
     ).status,
     200,
   );
+});
+
+test('Insufficient provider refund balance leaves the order unchanged and reports a safe actionable error', async () => {
+  const entry = await prepared('CARD');
+  markPaid(entry.sessionId);
+  assert.equal((await notify('checkout_session.payment.paid', entry.sessionId)).status, 200);
+  assert.equal(
+    (
+      await staff(`/orders/${entry.order.id}/status`, {
+        status: 'CANCELLED',
+        reason: 'Refund balance fixture',
+      })
+    ).status,
+    200,
+  );
+  rejectNextRefundBalance = true;
+  const response = await staff('/refunds', {
+    orderId: entry.order.id,
+    amount: entry.order.total,
+    reason: 'Test unavailable provider balance',
+    idempotencyKey: randomUUID(),
+  });
+  assert.equal(response.status, 409, JSON.stringify(response.body));
+  assert.equal(response.body.error.code, 'REFUND_BALANCE_INSUFFICIENT');
+  assert.match(response.body.error.message, /insufficient refundable balance/);
+  assert(!JSON.stringify(response.body).includes('private_provider_detail_fixture'));
+  const saved = await db.order.findUniqueOrThrow({
+    where: { id: entry.order.id },
+    include: { refunds: true },
+  });
+  assert.equal(saved.refunded, 0);
+  assert.equal(saved.paymentStatus, 'PAID');
+  assert.equal(saved.refunds.length, 1);
+  assert.equal(saved.refunds[0].status, 'FAILED');
+  assert.equal(saved.refunds[0].providerId, null);
 });

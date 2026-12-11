@@ -66,6 +66,7 @@ export class PayMongoError extends AppError {
   constructor(
     public uncertain: boolean,
     public gatewayStatus?: number,
+    public providerCodes: string[] = [],
   ) {
     super(
       502,
@@ -158,11 +159,21 @@ export class PayMongoClient {
     } catch {
       throw new PayMongoError(true);
     }
-    if (!response.ok)
+    if (!response.ok) {
+      // Keep only documented machine-readable codes. Provider details can
+      // contain customer or request data and must not reach the customer UI.
+      const payload = await response.json().catch(() => null);
+      const errors = z
+        .object({
+          errors: z.array(z.object({ code: z.string().regex(/^[a-z0-9_]{1,80}$/) })).max(20),
+        })
+        .safeParse(payload);
       throw new PayMongoError(
         response.status >= 500 || [408, 409].includes(response.status),
         response.status,
+        errors.success ? errors.data.errors.map((item) => item.code) : [],
       );
+    }
     try {
       return await response.json();
     } catch {

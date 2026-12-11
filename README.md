@@ -1,6 +1,6 @@
 # DineFlow — Smart Restaurant Kiosk System
 
-A working restaurant platform for a fictional Filipino fast-food restaurant. React ordering, cashier POS, kitchen stations, a public queue, menu administration, ingredient recipes, promotions, staff permissions, shifts, receipts, and analytics share an Express API and PostgreSQL database. This is an academic / portfolio application with real persistence and transactional business logic. Hosted PayMongo checkout supports real merchant payments when connected to approved credentials; the local sandbox remains available for demonstrations. Printer hardware requires an external bridge.
+A working restaurant platform for a fictional Filipino fast-food restaurant. React ordering, cashier POS, kitchen stations, a public queue, menu administration, ingredient recipes, promotions, staff permissions, shifts, receipts, and analytics share an Express API and PostgreSQL database. This is an academic / portfolio application with real persistence and transactional business logic. The deployed demo uses PayMongo Test Mode for GCash, Maya and cards, with actual hosted checkout and signed provider callbacks. No real funds move in this mode. The local sandbox remains available. Printer hardware requires an external bridge.
 
 ## Quick start
 
@@ -61,7 +61,7 @@ Customers do not register. Administrators have full permissions. Managers can ma
 
 With `PAYMENT_MODE=sandbox`, use **GCash / Maya / Card** to test the demonstration flow. Those choices create pending **sandbox** intents. In POS, open the order and select **Review sandbox payment → Verify sandbox success** or simulate a decline. These staff controls generate a timestamped, signed server-side test provider event. A customer cannot verify payment by entering a reference. No real funds, card details, PINs, or CVVs are collected.
 
-For actual GCash, Maya, card and QR Ph acceptance, connect a PayMongo merchant account using [PAYMENTS.md](docs/PAYMENTS.md). `paymongo_test` uses the real provider test API; `paymongo_live` requires approved live merchant keys and a verified webhook. Payment links, signatures, amounts, retries, inventory holds and provider-confirmed refunds are handled server-side. Merchant credentials and end-to-end provider testing are still required before real collection.
+For actual GCash, Maya, card and QR Ph acceptance, connect a PayMongo merchant account using [PAYMENTS.md](docs/PAYMENTS.md). `paymongo_test` uses the real provider test API; `paymongo_live` requires approved live merchant keys and a verified webhook. Payment links, signatures, amounts, retries, inventory holds and provider-confirmed refunds are handled server-side. The public demo is connected in test mode; GCash, Maya and card successes, signed webhooks, card decline/retry, mobile cancellation and a GCash test refund were verified. Maya/card refund completion is limited by the current provider payout balance. Live collection remains unverified and requires approved live merchant credentials.
 
 ## Implemented features
 
@@ -193,7 +193,7 @@ Cash refunds require the approving staff member to open their own shift and conf
 
 ## Integration limits
 
-- **Payments:** the hosted PayMongo integration requires a verified merchant account, enabled methods and matching server/webhook credentials. Until connected, production remains cash-only. Test-mode verification does not prove live merchant activation. QR Ph refunds use PayMongo claim links; other supported online refunds are tracked until provider confirmation. See [PAYMENTS.md](docs/PAYMENTS.md) for connection, recovery and expiry-worker limits.
+- **Payments:** the hosted PayMongo integration requires a verified merchant account, enabled methods and matching server/webhook credentials. The current public demo accepts test payments and cash recording; PayMongo live collection is not activated. Test-mode verification does not prove live merchant activation. QR Ph is excluded from test checkout because scanning a test QR can move real funds. Refunds require sufficient provider balance and update totals only after confirmation. See [PAYMENTS.md](docs/PAYMENTS.md) for method-specific limits, connection, recovery and expiry-worker behavior.
 - **Printing:** 58/80 mm browser layouts, preview and reprint are implemented. Select a matching printer/paper profile in the browser/OS. No direct USB, serial, ESC/POS or network printer communication is claimed. Hardware, drivers and a secured bridge must be integrated and tested separately.
 - **Receipts/tax:** demonstration receipts and configurable arithmetic are not BIR/fiscal certification. Verify business requirements before enabling tax or implementing regulated discounts.
 - **Language/content:** core kiosk navigation supports English/Filipino. Product names/descriptions and staff tools use administrator-provided English content; food photos are illustrative category assets, not guarantees of a specific dish’s appearance.

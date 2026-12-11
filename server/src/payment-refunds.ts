@@ -1,5 +1,5 @@
 ﻿import { db, transaction, audit } from './db.js';
-import { assert } from './errors.js';
+import { AppError, assert } from './errors.js';
 import { publish } from './realtime.js';
 import { PayMongoError, type GatewayRefund } from './paymongo.js';
 import { gatewayClient, isHostedPayment } from './payment-gateway.js';
@@ -187,6 +187,21 @@ export async function requestHostedRefund(
         uncertain: !definiteFailure,
       });
     });
+    if (e instanceof PayMongoError) {
+      if (!e.uncertain && e.providerCodes.includes('available_balance_insufficient'))
+        throw new AppError(
+          409,
+          'PayMongo has insufficient refundable balance. No refund was issued. Review the merchant balance before trying again.',
+          'REFUND_BALANCE_INSUFFICIENT',
+        );
+      throw new AppError(
+        502,
+        e.uncertain
+          ? 'The refund result is unconfirmed. Review this saved request before submitting another refund.'
+          : 'PayMongo rejected the refund. Review the saved request or merchant dashboard before trying again.',
+        e.uncertain ? 'REFUND_UNCERTAIN' : 'REFUND_REJECTED',
+      );
+    }
     throw e;
   }
 }
