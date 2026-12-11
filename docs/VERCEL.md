@@ -81,3 +81,11 @@ The current image refresh keeps all existing `/assets/products/` URLs and all 54
 The fifth migration, `202612040001_restaurant_palette`, sets the new default accent to `#a7422d`. It updates the `main` restaurant only when its saved color is the original `#ff6b35`. Custom colors and every other business setting are preserved. The existing Vercel build applies this migration before compiling the frontend; no seed or database reset is needed.
 
 The shared interface uses forest `#233f35`, terracotta `#a7422d`, and ivory `#f6f3eb`. Kiosk, cashier, kitchen, queue and management screens use the same tokens. The live accent remains driven by the restaurant settings API.
+
+## PayMongo environments
+
+The additive sixth migration (202612080001_paymongo_checkout) records each payment gateway, checkout state/URL, provider charge and last reconciliation time, and allows system-attributed dashboard refunds. It preserves existing orders, payments, recipes and balances. Existing cash and sandbox workflows remain supported.
+
+Production stays PAYMENT_MODE=disabled until merchant connection and provider testing are complete. Configure the preview/test database with paymongo_test and independent PayMongo test/signing keys. PayMongo webhooks need a public HTTPS endpoint without deployment-protection login. Preview configurations reject paymongo_live. The server never exposes merchant secret keys to Vite or the public settings endpoint.
+
+After account setup, register the appropriate endpoint and add server-side environment variables as described in [PAYMENTS.md](PAYMENTS.md), then redeploy that environment. Actual provider webhook and checkout checks must pass before live activation. Vercel expiry checks run on API traffic; use a reliable external scheduler/worker if idle-time checkout expiry must follow a strict wall-clock deadline.

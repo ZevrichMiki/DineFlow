@@ -1,6 +1,6 @@
 # DineFlow — Smart Restaurant Kiosk System
 
-A working restaurant platform for a fictional Filipino fast-food restaurant. React ordering, cashier POS, kitchen stations, a public queue, menu administration, ingredient recipes, promotions, staff permissions, shifts, receipts, and analytics share an Express API and PostgreSQL database. This is an academic / portfolio application with real persistence and transactional business logic. Electronic payments and receipts are explicitly demonstrations; production payment processing and printer hardware are external integrations.
+A working restaurant platform for a fictional Filipino fast-food restaurant. React ordering, cashier POS, kitchen stations, a public queue, menu administration, ingredient recipes, promotions, staff permissions, shifts, receipts, and analytics share an Express API and PostgreSQL database. This is an academic / portfolio application with real persistence and transactional business logic. Hosted PayMongo checkout supports real merchant payments when connected to approved credentials; the local sandbox remains available for demonstrations. Printer hardware requires an external bridge.
 
 ## Quick start
 
@@ -59,7 +59,9 @@ Customers do not register. Administrators have full permissions. Managers can ma
 4. Keep `/queue` open in a public session. Only queue numbers and preparation statuses are exposed. The number moves to pickup without a refresh. Confirm collection in the kitchen or POS to complete the order.
 5. View/print the customer or cashier receipt. Review the administrator dashboard, inventory movements, reports, and audit log to see the corresponding records.
 
-Use **GCash / Maya / Card** to test electronic flow. Those choices create pending **sandbox** intents. In POS, open the order and select **Review sandbox payment → Verify sandbox success** or simulate a decline. These staff controls generate a timestamped, signed server-side test provider event. A customer cannot verify payment by entering a reference. No real funds, card details, PINs, or CVVs are collected.
+With `PAYMENT_MODE=sandbox`, use **GCash / Maya / Card** to test the demonstration flow. Those choices create pending **sandbox** intents. In POS, open the order and select **Review sandbox payment → Verify sandbox success** or simulate a decline. These staff controls generate a timestamped, signed server-side test provider event. A customer cannot verify payment by entering a reference. No real funds, card details, PINs, or CVVs are collected.
+
+For actual GCash, Maya, card and QR Ph acceptance, connect a PayMongo merchant account using [PAYMENTS.md](docs/PAYMENTS.md). `paymongo_test` uses the real provider test API; `paymongo_live` requires approved live merchant keys and a verified webhook. Payment links, signatures, amounts, retries, inventory holds and provider-confirmed refunds are handled server-side. Merchant credentials and end-to-end provider testing are still required before real collection.
 
 ## Implemented features
 
@@ -103,21 +105,24 @@ docs/               Architecture, schema/ERD, API, workflow diagrams and verific
 
 Copy `.env.example` or run `npm run setup:local`. Never commit `.env`.
 
-| Variable                 | Purpose                                                                     |
-| ------------------------ | --------------------------------------------------------------------------- |
-| `DATABASE_URL`           | PostgreSQL connection; defaults to local port 54329 after setup             |
-| `DIRECT_URL`             | Supabase session pooler on port 5432 for migrations; optional locally       |
-| `DATABASE_PROVIDER`      | `supabase` when hosted, `postgresql` for local development                  |
-| `DATABASE_POOL_MAX`      | Maximum driver connections per process; hosted value `2`, local default `5` |
-| `JWT_SECRET`             | Independently generated secret, at least 48 characters                      |
-| `PAYMENT_WEBHOOK_SECRET` | Separate HMAC secret, at least 48 characters                                |
-| `APP_ORIGIN`             | Exact browser origin, including protocol/port                               |
-| `BUSINESS_TIMEZONE`      | Business day and queue numbering, default `Asia/Manila`                     |
-| `PORT`                   | API port, default 4000                                                      |
-| `PAYMENT_MODE`           | `sandbox` or `disabled`; there is no simulated “live” mode                  |
-| `SEED_PASSWORD`          | Initial staff password, minimum 12 characters                               |
-| `SEED_DEMO_DATA`         | `true` adds 78 historical and eight live demo orders                        |
-| `NODE_ENV`               | `development`, `test`, or `production`                                      |
+| Variable                   | Purpose                                                                     |
+| -------------------------- | --------------------------------------------------------------------------- |
+| `DATABASE_URL`             | PostgreSQL connection; defaults to local port 54329 after setup             |
+| `DIRECT_URL`               | Supabase session pooler on port 5432 for migrations; optional locally       |
+| `DATABASE_PROVIDER`        | `supabase` when hosted, `postgresql` for local development                  |
+| `DATABASE_POOL_MAX`        | Maximum driver connections per process; hosted value `2`, local default `5` |
+| `JWT_SECRET`               | Independently generated secret, at least 48 characters                      |
+| `PAYMENT_WEBHOOK_SECRET`   | Separate HMAC secret, at least 48 characters                                |
+| `APP_ORIGIN`               | Exact browser origin, including protocol/port                               |
+| `BUSINESS_TIMEZONE`        | Business day and queue numbering, default `Asia/Manila`                     |
+| `PORT`                     | API port, default 4000                                                      |
+| `PAYMENT_MODE`             | `disabled`, `sandbox`, `paymongo_test` or `paymongo_live`; see PAYMENTS.md  |
+| `PAYMONGO_SECRET_KEY`      | Server secret matching the selected test/live mode                          |
+| `PAYMONGO_WEBHOOK_SECRET`  | Signing secret for the matching merchant webhook                            |
+| `PAYMONGO_ENABLED_METHODS` | Merchant-approved subset of `GCASH,MAYA,CARD,QRPH`                          |
+| `SEED_PASSWORD`            | Initial staff password, minimum 12 characters                               |
+| `SEED_DEMO_DATA`           | `true` adds 78 historical and eight live demo orders                        |
+| `NODE_ENV`                 | `development`, `test`, or `production`                                      |
 
 Restaurant settings control name, tagline, logo URL, accent color, currency, address/contact, configured tax rate, receipt width, prep thresholds, reservation lifetime and kiosk inactivity. Tax is off by default. Enabling it requires an explicit verified-business-configuration acknowledgement. Currency changes are allowed before the first order to prevent mixed-currency reporting. No regulated discount or jurisdiction-specific fiscal compliance is assumed.
 
@@ -133,7 +138,7 @@ npm run db:seed
 
 `db:migrate` applies committed migrations without resetting data. For a future schema change, generate and review a new migration rather than editing an applied one. The SQL migrations include nonnegative stock checks, reservation bounds, monetary invariants, lifecycle constraints, unique day/queue and checkout/provider identifiers, and one-open-shift constraints.
 
-The seed provides 54 menu products, nine categories, 52 ingredients, four staff roles, supplier/station data, recipes, modifier recipes, promotions, and optional history. Historical opening inventory is the baseline **after** the seeded historical sales; live demonstration orders use the normal reservation/payment/preparation services. Every product uses a real food photograph with responsive WebP variants, its original aspect ratio, full-image display and public photographer credits. Combo and family-meal photos show the main dish. The catalog release upgrades the original starter recipes, adds 21 products, and preserves staff prices, existing stock, custom recipes and order snapshots. Repeated seeding and deployments preserve operational data. Production seeding refuses the documented default password and demonstration sales.
+The seed provides 54 menu products, nine categories, 52 ingredients, four staff roles, supplier/station data, recipes, modifier recipes, promotions, and optional history. Historical opening inventory is the baseline **after** the seeded historical sales; live demonstration orders use the normal reservation/payment/preparation services. Every product uses a real food photograph with responsive WebP variants, its original aspect ratio, full-image display and bundled image license notices. Combo and family-meal photos show the main dish. The catalog release upgrades the original starter recipes, adds 21 products, and preserves staff prices, existing stock, custom recipes and order snapshots. Repeated seeding and deployments preserve operational data. Production seeding refuses the documented default password and demonstration sales.
 
 See [database schema and generated ERD](docs/SCHEMA.md), [architecture and workflow diagrams](docs/ARCHITECTURE.md), and [API contract](docs/API.md).
 
@@ -188,7 +193,7 @@ Cash refunds require the approving staff member to open their own shift and conf
 
 ## Integration limits
 
-- **Payments:** only cash recording and a signed sandbox provider are implemented. Live GCash/Maya/card acceptance requires a merchant account, legitimate hosted checkout/provider API, server-side credentials, provider-specific signed webhook verification, provider reconciliation and live refund implementation. The code intentionally cannot switch to an unsupported live mode.
+- **Payments:** the hosted PayMongo integration requires a verified merchant account, enabled methods and matching server/webhook credentials. Until connected, production remains cash-only. Test-mode verification does not prove live merchant activation. QR Ph refunds use PayMongo claim links; other supported online refunds are tracked until provider confirmation. See [PAYMENTS.md](docs/PAYMENTS.md) for connection, recovery and expiry-worker limits.
 - **Printing:** 58/80 mm browser layouts, preview and reprint are implemented. Select a matching printer/paper profile in the browser/OS. No direct USB, serial, ESC/POS or network printer communication is claimed. Hardware, drivers and a secured bridge must be integrated and tested separately.
 - **Receipts/tax:** demonstration receipts and configurable arithmetic are not BIR/fiscal certification. Verify business requirements before enabling tax or implementing regulated discounts.
 - **Language/content:** core kiosk navigation supports English/Filipino. Product names/descriptions and staff tools use administrator-provided English content; food photos are illustrative category assets, not guarantees of a specific dish’s appearance.

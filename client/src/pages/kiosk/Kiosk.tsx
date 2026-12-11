@@ -49,6 +49,8 @@ import {
 } from '../../components/ui';
 import type { Product, CartItem, Order } from '../../types';
 import { Receipt } from '../../components/Receipt';
+import { HostedPaymentActions } from '../../components/HostedPaymentActions';
+import { openHostedPayment } from '../../services/payments';
 
 const words = {
   en: {
@@ -989,6 +991,7 @@ export function Checkout() {
   async function submit() {
     setBusy(true);
     setError('');
+    let createdOrderId: string | undefined;
     try {
       const base = {
         kioskId: localStorage.getItem('df-terminal') || undefined,
@@ -1015,15 +1018,21 @@ export function Checkout() {
         method: 'POST',
         body: { ...base, idempotencyKey: attempt.idempotencyKey, accessToken: attempt.accessToken },
       });
+      createdOrderId = order.id;
       sessionStorage.setItem(
         'df-confirmation',
         JSON.stringify({ id: order.id, token: attempt.accessToken }),
       );
+      sessionStorage.removeItem('df-attempt');
       setCart([]);
       navigate('/kiosk/confirmation', { replace: true });
+      if (method !== 'CASH' && settings?.paymentMode.startsWith('paymongo_'))
+        await openHostedPayment(order.id, attempt.accessToken);
     } catch (e) {
       const message = (e as Error).message;
       setError(message);
+      if (createdOrderId)
+        navigate('/kiosk/confirmation', { replace: true, state: { paymentError: message } });
       toast(message, true);
     } finally {
       setBusy(false);
@@ -1077,12 +1086,25 @@ export function Checkout() {
               <h2>Choose your payment</h2>
               <div className="payment-options">
                 {[
-                  ['CASH', 'Cash at the counter', 'Pay our cashier after placing your order.', '₱'],
-                  ['GCASH', 'GCash', 'Sandbox · staff must verify the test payment.', 'G'],
-                  ['MAYA', 'Maya', 'Sandbox · no real funds are transferred.', 'm'],
-                  ['CARD', 'Credit / Debit card', 'Sandbox · no card details are collected.', '▰'],
+                  [
+                    'CASH',
+                    'Cash at the counter',
+                    'Pay our cashier after placing your order.',
+                    '\u20b1',
+                  ],
+                  ['GCASH', 'GCash', 'Pay using your GCash wallet.', 'G'],
+                  ['MAYA', 'Maya', 'Pay using your Maya wallet.', 'm'],
+                  ['CARD', 'Credit / Debit card', 'Pay securely by card.', '\u25b0'],
+                  ['QRPH', 'QR Ph', 'Scan with a supported bank or e-wallet app.', 'QR'],
                 ]
-                  .filter(([id]) => id === 'CASH' || settings?.paymentMode === 'sandbox')
+                  .filter(([id]) =>
+                    (
+                      settings?.paymentMethods ??
+                      (settings?.paymentMode === 'sandbox'
+                        ? ['CASH', 'GCASH', 'MAYA', 'CARD']
+                        : ['CASH'])
+                    ).includes(id),
+                  )
                   .map(([id, name, description, icon]) => (
                     <label className={method === id ? 'selected' : ''} key={id}>
                       <input
@@ -1095,7 +1117,11 @@ export function Checkout() {
                       <span className={`payment-icon payment-${id}`}>{icon}</span>
                       <div>
                         <strong>{name}</strong>
-                        <small>{description}</small>
+                        <small>
+                          {id !== 'CASH' && settings?.paymentMode === 'sandbox'
+                            ? 'Sandbox - staff verifies a test payment only.'
+                            : description}
+                        </small>
                       </div>
                       <span className="custom-radio" />
                     </label>
@@ -1105,8 +1131,22 @@ export function Checkout() {
                 <div className="info-note">
                   <ShieldCheck size={20} />
                   <p>
-                    <strong>Demonstration payments only</strong>No real money is collected. Staff
-                    must generate a signed sandbox provider event to verify this order.
+                    {settings?.paymentMode === 'sandbox' ? (
+                      <>
+                        <strong>Demonstration payment</strong>No real money is collected. Staff
+                        verifies the test payment.
+                      </>
+                    ) : settings?.paymentMode === 'paymongo_test' ? (
+                      <>
+                        <strong>PayMongo test checkout</strong>You will open a test payment page. No
+                        real money is collected.
+                      </>
+                    ) : (
+                      <>
+                        <strong>Secure online payment</strong>You will continue to PayMongo to pay.
+                        Your order is confirmed only after the payment provider verifies it.
+                      </>
+                    )}
                   </p>
                 </div>
               )}
@@ -1203,7 +1243,11 @@ export function Checkout() {
                 disabled={busy || !dining || !quote.data || quote.isFetching || !!quote.error}
                 onClick={() => void submit()}
               >
-                {busy ? 'Placing your order…' : 'Place my order'}
+                {busy
+                  ? 'Preparing your order...'
+                  : method !== 'CASH' && settings?.paymentMode.startsWith('paymongo_')
+                    ? 'Continue to secure payment'
+                    : 'Place my order'}
                 <ArrowRight size={19} />
               </button>
               <p className="secure-note">
@@ -1219,6 +1263,7 @@ export function Checkout() {
 }
 export function Confirmation() {
   const { setDining, settings, user } = useApp();
+  const location = useLocation();
   const navigate = useNavigate();
   let saved: { id: string; token: string } | null = null;
   try {
@@ -1269,17 +1314,28 @@ export function Confirmation() {
               </div>
             </div>
             <div className="confirmation-note">
-              {o.paymentStatus === 'PENDING' ? (
+              {o.status === 'CANCELLED' ? (
+                <>
+                  <strong>This order is closed.</strong>
+                  <p>
+                    Speak to the cashier if you paid and need help checking the payment or a refund.
+                  </p>
+                </>
+              ) : o.paymentStatus === 'PENDING' ? (
                 <>
                   <strong>
                     {o.paymentMethod === 'CASH'
                       ? 'Your next stop: the cashier.'
-                      : 'Sandbox payment awaiting verification.'}
+                      : o.payments.some((p) => p.gateway?.startsWith('paymongo_'))
+                        ? 'Payment awaiting confirmation.'
+                        : 'Sandbox payment awaiting verification.'}
                   </strong>
                   <p>
                     {o.paymentMethod === 'CASH'
                       ? `Please pay at the counter. Your reservation expires at ${new Date(o.expiresAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}.`
-                      : 'No real funds are collected. Ask staff to verify the test payment from the POS.'}
+                      : o.payments.some((p) => p.gateway?.startsWith('paymongo_'))
+                        ? 'Finish payment on the secure payment page, then check this order for confirmation.'
+                        : 'No real funds are collected. Ask staff to verify the test payment from the POS.'}
                   </p>
                 </>
               ) : (
@@ -1292,6 +1348,15 @@ export function Confirmation() {
                 </>
               )}
             </div>
+            <HostedPaymentActions
+              order={o}
+              token={saved.token}
+              onUpdate={() => order.refetch()}
+              autoCheck={new URLSearchParams(window.location.search).has('payment')}
+              initialError={
+                typeof location.state?.paymentError === 'string' ? location.state.paymentError : ''
+              }
+            />
             <div className="confirmation-summary">
               {o.items.map((i) => (
                 <div key={i.id}>

@@ -256,6 +256,11 @@ erDiagram
     Int received
     Int change
     String providerId UK
+    String gateway
+    String checkoutUrl
+    String checkoutState
+    String gatewayPaymentId UK
+    DateTime gatewayCheckedAt
     String cashierId FK
     String shiftId FK
     DateTime createdAt
@@ -271,6 +276,7 @@ erDiagram
     String providerId UK
     String shiftId FK
     String actorId FK
+    String origin
     DateTime createdAt
   }
   Receipt {
@@ -357,7 +363,7 @@ erDiagram
   CashierShift |o--o{ Payment : shift
   Order ||--o{ Refund : order
   CashierShift |o--o{ Refund : shift
-  User ||--o{ Refund : actor
+  User |o--o{ Refund : actor
   Order ||--o| Receipt : order
   Promotion ||--o{ PromotionRedemption : promotion
   Order ||--o| PromotionRedemption : order
@@ -437,7 +443,7 @@ Indexes / compound constraints: `@@index([userId])`.
 | address | String | @default("24 Mabini Street, Makati City") |
 | phone | String | @default("(02) 8123 4567") |
 | logoUrl | String | @default("") |
-| primaryColor | String | @default("#ff6b35") |
+| primaryColor | String | @default("#a7422d") |
 | currency | String | @default("PHP") |
 | taxBps | Int | @default(0) |
 | receiptWidth | Int | @default(80) |
@@ -774,6 +780,11 @@ Indexes / compound constraints: `@@unique([businessDay,queueNumber])`, `@@index(
 | received | Int? | — |
 | change | Int? | — |
 | providerId | String | @unique |
+| gateway | String | @default("sandbox") |
+| checkoutUrl | String? | — |
+| checkoutState | String | @default("NONE") |
+| gatewayPaymentId | String? | @unique |
+| gatewayCheckedAt | DateTime? | — |
 | cashierId | String? | — |
 | cashier | User? | @relation(fields:[cashierId],references:[id]) |
 | shiftId | String? | — |
@@ -797,8 +808,9 @@ Indexes / compound constraints: `@@index([orderId,status])`.
 | providerId | String? | @unique |
 | shiftId | String? | — |
 | shift | CashierShift? | @relation(fields:[shiftId],references:[id]) |
-| actorId | String | — |
-| actor | User | @relation(fields:[actorId],references:[id]) |
+| actorId | String? | — |
+| origin | String | @default("staff") |
+| actor | User? | @relation(fields:[actorId],references:[id]) |
 | createdAt | DateTime | @default(now()) |
 
 ## Receipt

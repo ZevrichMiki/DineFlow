@@ -8,7 +8,7 @@ export const statuses = [
   'COMPLETED',
   'CANCELLED',
 ] as const;
-export const methods = ['CASH', 'GCASH', 'MAYA', 'CARD'] as const;
+export const methods = ['CASH', 'GCASH', 'MAYA', 'CARD', 'QRPH'] as const;
 export const centavos = z.number().int().min(0).max(100000000);
 export const cartLine = z.object({
   productId: z.string().min(1),

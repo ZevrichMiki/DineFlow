@@ -19,7 +19,8 @@
     "setup:local": "node scripts/setup-local.mjs",
     "docs:schema": "node scripts/generate-schema-docs.mjs",
     "build:vercel": "npm run db:generate && npm run db:migrate && npm run db:catalog && npm run build",
-    "db:catalog": "tsx server/prisma/catalog-sync.ts"
+    "db:catalog": "tsx server/prisma/catalog-sync.ts",
+    "payments:connect": "tsx scripts/connect-paymongo.ts"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",

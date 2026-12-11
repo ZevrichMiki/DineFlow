@@ -1,9 +1,9 @@
 import { randomUUID } from 'node:crypto';
 import { Prisma } from '@prisma/client';
-import { transaction, audit, type Tx } from './db.js';
+import { db, transaction, audit, type Tx } from './db.js';
 import { assert } from './errors.js';
 import { digest, type Actor } from './auth.js';
-import { businessDay, config } from './config.js';
+import { availablePaymentMethods, businessDay, config } from './config.js';
 import {
   checkoutSchema,
   computeTotals,
@@ -12,6 +12,12 @@ import {
   hasPermission,
 } from '../../shared/domain.js';
 import { provider } from './payments.js';
+import { release } from './reservations.js';
+import { closeHostedCheckout } from './payment-service.js';
+import { isHostedPayment } from './payment-gateway.js';
+import { requestHostedRefund } from './payment-refunds.js';
+import { verifyPayment } from './payment-state.js';
+export { verifyPayment };
 import { publish } from './realtime.js';
 export const orderInclude = {
   items: { include: { modifiers: true } },
@@ -21,7 +27,12 @@ export const orderInclude = {
   refunds: true,
 };
 export function safeOrder<
-  T extends { accessHash: string; requestHash: string; idempotencyKey: string },
+  T extends {
+    accessHash: string;
+    requestHash: string;
+    idempotencyKey: string;
+    payments?: { checkoutUrl?: string | null }[];
+  },
 >(order: T) {
   const {
     accessHash: _accessHash,
@@ -29,7 +40,12 @@ export function safeOrder<
     idempotencyKey: _key,
     ...safe
   } = order;
-  return safe;
+  return safe.payments
+    ? {
+        ...safe,
+        payments: safe.payments.map(({ checkoutUrl: _checkoutUrl, ...payment }) => payment),
+      }
+    : safe;
 }
 export async function priceCart(
   tx: Tx,
@@ -166,19 +182,6 @@ async function reserve(tx: Tx, orderId: string, requirements: Map<string, number
     });
   }
 }
-export async function release(tx: Tx, orderId: string) {
-  const reservations = await tx.inventoryReservation.findMany({
-    where: { orderId, status: 'RESERVED' },
-  });
-  for (const r of reservations) {
-    await tx.ingredient.update({
-      where: { id: r.ingredientId },
-      data: { reserved: { decrement: r.quantity } },
-    });
-    await tx.inventoryReservation.update({ where: { id: r.id }, data: { status: 'RELEASED' } });
-  }
-  await tx.promotionRedemption.updateMany({ where: { orderId }, data: { active: false } });
-}
 export async function createOrder(raw: unknown, actor?: Actor) {
   const input = checkoutSchema.parse(raw);
   const requestHash = digest(
@@ -197,8 +200,11 @@ export async function createOrder(raw: unknown, actor?: Actor) {
       );
       return existing;
     }
-    if (input.paymentMethod !== 'CASH')
-      assert(config.PAYMENT_MODE === 'sandbox', 'Electronic payments are disabled.', 503);
+    assert(
+      availablePaymentMethods().includes(input.paymentMethod),
+      'This payment method is unavailable.',
+      503,
+    );
     if (input.kioskId)
       assert(
         await tx.kiosk.findFirst({ where: { id: input.kioskId, active: true } }),
@@ -206,6 +212,11 @@ export async function createOrder(raw: unknown, actor?: Actor) {
       );
     const priced = await priceCart(tx, input);
     assert(priced.total > 0, 'Order total must be greater than zero.');
+    if (input.paymentMethod !== 'CASH' && isHostedPayment(config.PAYMENT_MODE))
+      assert(
+        priced.settings.currency === 'PHP' && priced.total >= 100,
+        'Online payments require a PHP total of at least PHP 1.00.',
+      );
     if (input.expectedTotal !== undefined)
       assert(
         input.expectedTotal === priced.total,
@@ -274,9 +285,17 @@ export async function createOrder(raw: unknown, actor?: Actor) {
     const intent =
       input.paymentMethod === 'CASH'
         ? { providerId: `cash_${order.id}`, status: 'PENDING' }
-        : await provider.createIntent(order.id, order.total, input.paymentMethod);
+        : isHostedPayment(config.PAYMENT_MODE)
+          ? { providerId: `paymongo_pending_${order.id}`, status: 'PENDING' }
+          : await provider.createIntent(order.id, order.total, input.paymentMethod);
     await tx.payment.create({
-      data: { orderId: order.id, method: input.paymentMethod, amount: order.total, ...intent },
+      data: {
+        orderId: order.id,
+        method: input.paymentMethod,
+        amount: order.total,
+        gateway: input.paymentMethod === 'CASH' ? 'cash' : config.PAYMENT_MODE,
+        ...intent,
+      },
     });
     await audit(tx, actor?.id, 'ORDER_CREATED', 'order', order.id, {
       reference,
@@ -297,6 +316,13 @@ export async function editUnpaid(id: string, raw: unknown, actor: Actor) {
         order.paymentStatus === 'PENDING' &&
         order.expiresAt > new Date(),
       'Only unexpired unpaid orders can be edited.',
+      409,
+    );
+    assert(
+      !(await tx.payment.findFirst({
+        where: { orderId: id, gateway: { in: ['paymongo_test', 'paymongo_live'] } },
+      })),
+      'Cancel this online checkout and create a new order to change its items or total.',
       409,
     );
     await release(tx, id);
@@ -337,62 +363,16 @@ export async function editUnpaid(id: string, raw: unknown, actor: Actor) {
   publish('inventory:updated');
   return safeOrder(order);
 }
-export async function verifyPayment(tx: Tx, id: string, actorId?: string, received?: number) {
-  const order = await tx.order.findUniqueOrThrow({ where: { id }, include: { payments: true } });
-  if (order.paymentStatus === 'PAID') return order;
-  assert(
-    order.status === 'PENDING_PAYMENT' &&
-      order.paymentStatus === 'PENDING' &&
-      order.expiresAt > new Date(),
-    'This order is no longer eligible for payment.',
-    409,
-  );
-  let shiftId: string | undefined;
-  if (order.paymentMethod === 'CASH') {
-    assert(actorId, 'Cash requires a cashier.');
-    assert(
-      received !== undefined && received >= order.total,
-      'Amount received is below the total.',
-    );
-    const shift = await tx.cashierShift.findFirst({ where: { userId: actorId, closedAt: null } });
-    assert(shift, 'Open your cashier shift before accepting cash.', 409);
-    shiftId = shift.id;
-  }
-  await tx.payment.update({
-    where: { id: order.payments[0].id },
-    data: {
-      status: 'PAID',
-      cashierId: actorId,
-      shiftId,
-      received: received ?? order.total,
-      change: received === undefined ? 0 : received - order.total,
-    },
-  });
-  const updated = await tx.order.update({
-    where: { id },
-    data: {
-      paymentStatus: 'PAID',
-      status: 'QUEUED',
-      paidAt: new Date(),
-      history: {
-        create: {
-          from: order.status,
-          to: 'QUEUED',
-          actorId,
-          note: order.paymentMethod === 'CASH' ? 'Cash verified' : 'Sandbox provider verified',
-        },
-      },
-    },
-  });
-  await audit(tx, actorId, 'PAYMENT_VERIFIED', 'order', id, {
-    method: order.paymentMethod,
-    total: order.total,
-    mode: order.paymentMethod === 'CASH' ? 'cash' : config.PAYMENT_MODE,
-  });
-  return updated;
-}
 export async function acceptCash(id: string, received: number, actor: Actor) {
-  const order = await transaction((tx) => verifyPayment(tx, id, actor.id, received));
+  const order = await transaction(async (tx) => {
+    const current = await tx.order.findUniqueOrThrow({ where: { id } });
+    assert(
+      current.paymentMethod === 'CASH',
+      'This order requires payment-provider verification; it cannot be marked paid as cash.',
+      409,
+    );
+    return verifyPayment(tx, id, actor.id, received);
+  });
   publish('payments:confirmed');
   return order;
 }
@@ -413,7 +393,10 @@ export async function webhook(raw: Buffer, signature: string) {
   const order = await transaction(async (tx) => {
     const payment = await tx.payment.findUnique({ where: { providerId: event.providerId } });
     assert(
-      payment && payment.method !== 'CASH' && payment.amount === event.amount,
+      payment &&
+        payment.gateway === 'sandbox' &&
+        payment.method !== 'CASH' &&
+        payment.amount === event.amount,
       'Payment does not match an active provider intent.',
     );
     const intentOrder = await tx.order.findUniqueOrThrow({ where: { id: payment.orderId } });
@@ -443,8 +426,34 @@ export async function webhook(raw: Buffer, signature: string) {
   return order;
 }
 export async function transitionOrder(id: string, next: string, actor: Actor, reason = '') {
+  let closedHostedCheckout = false;
+  if (next === 'CANCELLED') {
+    assert(reason.trim().length >= 3, 'A cancellation reason is required.');
+    const current = await db.order.findUniqueOrThrow({
+      where: { id },
+      include: { payments: true },
+    });
+    if (
+      current.paymentStatus === 'PENDING' &&
+      current.payments.some((p) => isHostedPayment(p.gateway))
+    ) {
+      assert(
+        await closeHostedCheckout(id, false),
+        'Payment is processing or needs review. Refresh its status before cancellation.',
+        409,
+      );
+      closedHostedCheckout = true;
+    }
+  }
   const result = await transaction(async (tx) => {
     const order = await tx.order.findUniqueOrThrow({ where: { id } });
+    if (closedHostedCheckout && order.status === 'CANCELLED') return order;
+    if (closedHostedCheckout)
+      assert(
+        order.paymentStatus === 'PENDING',
+        'Payment was received. Refresh and review this order before cancellation.',
+        409,
+      );
     assert(
       transitions[order.status]?.includes(next),
       'This status transition is not allowed.',
@@ -527,6 +536,9 @@ export async function refundOrder(
   actor: Actor,
   cashReturned: boolean,
 ) {
+  const payment = await db.payment.findFirstOrThrow({ where: { orderId: id } });
+  if (isHostedPayment(payment.gateway))
+    return requestHostedRefund(id, amount, reason, key, actor.id);
   const result = await transaction(async (tx) => {
     const existing = await tx.refund.findUnique({ where: { idempotencyKey: key } });
     if (existing) {
@@ -595,12 +607,27 @@ export async function refundOrder(
   return result;
 }
 export async function expireOrders() {
+  const hosted = await db.order.findMany({
+    where: {
+      status: 'PENDING_PAYMENT',
+      paymentStatus: 'PENDING',
+      expiresAt: { lte: new Date() },
+      payments: { some: { gateway: { in: ['paymongo_test', 'paymongo_live'] } } },
+    },
+    select: { id: true },
+    take: 3,
+    orderBy: { expiresAt: 'asc' },
+  });
+  const online = await Promise.allSettled(hosted.map((order) => closeHostedCheckout(order.id)));
+  if (online.some((result) => result.status === 'rejected'))
+    console.warn('Some online checkouts could not be reconciled; their stock remains reserved.');
   const count = await transaction(async (tx) => {
     const orders = await tx.order.findMany({
       where: {
         status: 'PENDING_PAYMENT',
         paymentStatus: 'PENDING',
         expiresAt: { lte: new Date() },
+        payments: { none: { gateway: { in: ['paymongo_test', 'paymongo_live'] } } },
       },
       take: 200,
     });
@@ -630,5 +657,5 @@ export async function expireOrders() {
     publish();
     publish('inventory:updated');
   }
-  return count;
+  return count + online.filter((result) => result.status === 'fulfilled' && result.value).length;
 }

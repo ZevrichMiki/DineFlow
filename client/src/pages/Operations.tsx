@@ -14,6 +14,7 @@ import {
   ArrowRight,
   Printer,
 } from 'lucide-react';
+import { HostedPaymentActions } from '../components/HostedPaymentActions';
 import { api, apiResult } from '../services/api';
 import { useApp, useLiveQuery } from '../stores/app';
 import {
@@ -217,6 +218,11 @@ function OrderDetail({ id, onClose }: { id: string; onClose: () => void }) {
       setBusy(false);
     }
   }
+  const hosted = o?.payments.some((p) => p.gateway?.startsWith('paymongo_')) ?? false;
+  const pendingRefundAmount =
+    o?.refunds
+      ?.filter((r) => ['PENDING', 'UNKNOWN'].includes(r.status))
+      .reduce((sum, r) => sum + r.amount, 0) ?? 0;
   const can = (p: string) => !!user && hasPermission(user.permissions, p);
   return (
     <Modal
@@ -276,12 +282,18 @@ function OrderDetail({ id, onClose }: { id: string; onClose: () => void }) {
               o.paymentStatus === 'PENDING' && (
                 <>
                   <button className="button" onClick={() => setMode('pay')}>
-                    {o.paymentMethod === 'CASH' ? 'Receive cash' : 'Review sandbox payment'}
+                    {o.paymentMethod === 'CASH'
+                      ? 'Receive cash'
+                      : hosted
+                        ? 'Online payment'
+                        : 'Review sandbox payment'}
                   </button>
-                  <button className="button secondary" onClick={() => setMode('edit')}>
-                    Edit order
-                  </button>
-                  {can('orders:approve') && (
+                  {!hosted && (
+                    <button className="button secondary" onClick={() => setMode('edit')}>
+                      Edit order
+                    </button>
+                  )}
+                  {!hosted && can('orders:approve') && (
                     <button className="button secondary" onClick={() => setMode('discount')}>
                       Apply discount
                     </button>
@@ -308,7 +320,8 @@ function OrderDetail({ id, onClose }: { id: string; onClose: () => void }) {
               )}
             {can('orders:approve') &&
               ['COMPLETED', 'CANCELLED'].includes(o.status) &&
-              ['PAID', 'PARTIALLY_REFUNDED'].includes(o.paymentStatus) && (
+              ['PAID', 'PARTIALLY_REFUNDED'].includes(o.paymentStatus) &&
+              o.total - o.refunded - pendingRefundAmount > 0 && (
                 <button
                   className="button secondary"
                   onClick={() => {
@@ -337,6 +350,12 @@ function OrderDetail({ id, onClose }: { id: string; onClose: () => void }) {
                     api(`/orders/${id}/cash`, { method: 'POST', body: { received } }),
                   )
                 }
+              />
+            ) : hosted ? (
+              <HostedPaymentActions
+                order={o}
+                onUpdate={() => refetch()}
+                allowRecovery={can('orders:approve')}
               />
             ) : (
               <div className="action-panel">
@@ -377,7 +396,29 @@ function OrderDetail({ id, onClose }: { id: string; onClose: () => void }) {
                 </div>
               </div>
             ))}
-          {(mode === 'cancel' || mode === 'discount' || mode === 'refund') && (
+          {hosted && o.paymentStatus !== 'PENDING' && (
+            <HostedPaymentActions order={o} onUpdate={() => refetch()} />
+          )}
+          {mode === 'refund' && hosted && o.paymentMethod === 'QRPH' && (
+            <div className="action-panel">
+              <h3>QR Ph refund</h3>
+              <p>
+                Process the refund in PayMongo, then share the refund transfer link with the
+                customer. The refund completes after the customer claims it.
+              </p>
+              <a
+                className="button secondary"
+                href="https://dashboard.paymongo.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open PayMongo dashboard
+              </a>
+            </div>
+          )}
+          {(mode === 'cancel' ||
+            mode === 'discount' ||
+            (mode === 'refund' && !(hosted && o.paymentMethod === 'QRPH'))) && (
             <form
               className="action-panel"
               onSubmit={(e) => {
@@ -423,7 +464,9 @@ function OrderDetail({ id, onClose }: { id: string; onClose: () => void }) {
                     required
                     pattern="[0-9]+(\.[0-9]{1,2})?"
                     defaultValue={
-                      mode === 'refund' ? ((o.total - o.refunded) / 100).toFixed(2) : ''
+                      mode === 'refund'
+                        ? ((o.total - o.refunded - pendingRefundAmount) / 100).toFixed(2)
+                        : ''
                     }
                   />
                 </label>
@@ -442,7 +485,9 @@ function OrderDetail({ id, onClose }: { id: string; onClose: () => void }) {
                 {mode === 'cancel'
                   ? 'Consumed ingredients will remain consumed. Paid balances require a separate refund.'
                   : mode === 'refund'
-                    ? 'Electronic refunds here are sandbox demonstrations. Inventory is never restored automatically.'
+                    ? hosted
+                      ? 'The refund is sent to PayMongo. Its status updates after provider confirmation. Inventory is not restored.'
+                      : 'Electronic refunds here are sandbox demonstrations. Inventory is never restored automatically.'
                     : 'This action is recorded in the audit log. Coupons cannot be combined with a manual discount.'}
               </p>
               <button className="button" disabled={busy}>

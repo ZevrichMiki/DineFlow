@@ -69,3 +69,18 @@ Supabase compatibility verification on 1 December 2026: 32 automated unit/integr
 - [x] Preserve product names, prices, recipes, settings, inventory and order data.
 - [x] Pass catalog-image checks, lint, TypeScript, production build and all five Chrome workflows, including desktop/mobile loads for all 54 product images.
 - [x] Restore category selection in portrait-tablet layouts and verify selected-state announcements.
+
+
+## PayMongo integration - 11 December 2026
+
+- [x] Add hosted checkout for GCash, Maya, cards and QR Ph using server-only credentials.
+- [x] Preserve stock reservations, server prices, ownership, CSRF and separate test/live state.
+- [x] Verify signed settlement, safe expiry, ambiguous request recovery and confirmed refunds.
+- [x] Prevent cash and sandbox controls from approving a hosted online payment.
+- [x] Add customer/staff payment controls, private environment configuration and connection helper documentation.
+- [x] Pass 54 local unit/integration tests, nine Chrome workflows, ESLint, TypeScript and the production build.
+- [ ] Connect the legitimate merchant TEST key and a publicly reachable test webhook.
+- [ ] Verify actual PayMongo test success, cancellation, decline and refund flows for enabled methods.
+- [ ] Configure approved live merchant credentials and verify live acceptance before production activation.
+
+The payment implementation remains local and uncommitted while merchant setup is pending. Existing production online payments remain disabled.

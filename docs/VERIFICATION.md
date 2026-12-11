@@ -1,22 +1,22 @@
 # Verification report
 
-Automated checks completed on **4 December 2026 (Asia/Singapore)**, using Windows, Node.js 26.13.1, PostgreSQL 17.7, npm and installed Google Chrome. The deployed Supabase production health check was repeated successfully on **2 December 2026**. These results describe executed checks, not a production certification.
+Automated checks completed on **11 December 2026 (Asia/Singapore)**, using Windows, Node.js 26.13.1, PostgreSQL 17.7, npm and installed Google Chrome. The deployed Supabase production health check was repeated successfully on **2 December 2026**. These results describe executed checks, not a production certification.
 
 ## Unit and PostgreSQL integration tests
 
-`npm test` — **36 passed; zero failed, skipped or cancelled**. The runner created a randomly named temporary PostgreSQL database, applied all four SQL migrations, ran the tests and removed that test database. The development database was preserved. The captured output is `work/test-results.txt` in the working project. Deployment checks additionally cover local/preview/production origins, the production-domain alias, malformed deployment hostnames, Supabase host validation, enforced verified TLS, row-security coverage on all 32 restaurant tables and retained server access.
+`npm test` — **54 passed; zero failed, skipped or cancelled**. The runner created a randomly named temporary PostgreSQL database, applied all six SQL migrations, ran the tests and removed that test database. The development database was preserved. The captured output is `work/test-results.txt` in the working project. Deployment checks additionally cover local/preview/production origins, the production-domain alias, malformed deployment hostnames, Supabase host validation, enforced verified TLS, row-security coverage on all 32 restaurant tables and retained server access.
 
 Coverage includes integer-centavo arithmetic, grant enforcement, checkout input rejection, queue numbering across midnight with outstanding tickets, login/cookies, Origin/CSRF, product creation/editing and historical snapshots, modifier requirements/prices, concurrent checkout retries, customer order-token access, public queue privacy, cash/shift verification and change, signed sandbox webhooks, concurrent last-stock reservations, recipe/modifier deductions, preparation transitions, item readiness, unpaid edits, expiration/cancellation, promotion redemption limits, authorized manual discounts, refund idempotency and correct cash drawer, actual-record reports and CSV/PDF export, private/public Socket.IO resynchronization, stock-adjustment constraints, reviewed-total conflicts, refresh rotation/replay rejection, safe sorting and inventory consumption reports.
 
 ## Browser end-to-end tests
 
-`npm run test:e2e` — **five passed; zero failed, skipped or flaky**. The latest run completed in approximately 1.7 minutes.
+`npm run test:e2e` — **nine passed; zero failed, skipped or flaky**. The latest run completed in approximately 2.5 minutes.
 
 1. A customer customized a cheeseburger, submitted a cash order, and retained the ticket. Separate cashier and kitchen browser contexts verified payment, prepared the order and marked it ready. A public queue context displayed only the pickup number. The customer receipt contained the verified status and customization; collection removed the number from the queue.
 2. Welcome/menu pages were checked at 1920×1080, 1080×1920, 768×1024 and 390×844. The tests checked visible ordering controls and absence of unwanted document-width overflow, and captured screenshots.
 3. Every listed administrator page loaded. The product form created a database product, searched for it, edited its price and displayed the saved price. The dashboard’s actual-data revenue curve rendered.
 4. Cashier and kitchen accounts were refused access to administrator account management.
-5. All 54 real product photos loaded in Chrome with responsive image sources. The public photo credits route displayed all 54 entries, including the source and license links and main-dish scope for bundles. At 390px, a new Nuggets & Fries Combo accepted Mango Cooler, showed PHP 249.00, and reached checkout with the correct customization. The mobile cart now has a descriptive Review order label.
+5. All 54 real product photos loaded in Chrome with responsive image sources. Every product has a distinct source photograph, full-photo frames retain the original aspect ratio, and customer photo-credit links remain removed. At 390px, a new Nuggets & Fries Combo accepted Mango Cooler, showed PHP 249.00, and reached checkout with the correct customization. The mobile cart now has a descriptive Review order label.
 
 Browser tests used the seeded **development** database and intentionally retained their explicitly named E2E demonstration orders/products. They did not send real payments or use a physical printer. Machine-readable browser results are in `work/e2e-results.json`; final screenshots are in `outputs/screenshots/`.
 
@@ -73,7 +73,7 @@ The original seed executed successfully: 33 catalog products, nine categories, 2
 
 ## Verification limits
 
-- Real GCash, Maya, card acquiring and live electronic refunds require legitimate merchant/provider integration. Current electronic events are clearly labeled sandbox events.
+- Actual PayMongo authentication, method activation, delivered webhooks and live transactions require the legitimate merchant account and credentials. The hosted-payment API and browser tests use controlled fixtures; production online payments remain disabled until the connection is verified.
 - Browser receipt preview/print layouts were exercised. No physical thermal printer, direct ESC/POS connection or fiscal certification was tested or claimed.
 - Docker Compose is provided but Docker was unavailable here; executed database tests used actual portable PostgreSQL 17.7.
 - The application is a single-restaurant, single-server implementation. A shared Socket.IO adapter is needed for multiple server instances.
@@ -119,3 +119,14 @@ The 54 products now use 54 different reviewed real-photo originals. Twenty-two p
 The photo-credit page, menu/welcome links and product-dialog links were removed. Old photo-credit URLs redirect to the menu. Creator, original source, license and modification notices remain embedded in every WebP and in the publicly bundled image-notices.txt asset, linked by an HTTP image-response header. These notices do not appear in the ordering screens.
 
 Validation: 35 unit/integration checks passed on the first suite run. An oversized image found by the remaining catalog check was recompressed; both catalog checks then passed, covering all 54 originals, 162 decoded WebP variants, native aspect ratios, checksums, unique sources and embedded license metadata. ESLint, TypeScript and the production client/server build passed. All five Chrome workflows passed across the suite and a targeted responsive re-run after the host computer went to sleep. The photo workflow checks every product at 1440px and 390px, verifies credit links are absent, and retains the PHP 249.00 customized combo checkout. Welcome/menu checks cover desktop, portrait kiosk, tablet and phone sizes. Visual review also uncovered hidden category controls at portrait-tablet widths; the responsive category row is now visible there, selected state is announced, and the filter-to-six-pasta-items regression is checked at every viewport. Logs and source-image contact sheets are in ignored work/photo-final/.
+
+
+## PayMongo integration checks - 11 December 2026
+
+All 54 unit and PostgreSQL integration tests passed after applying all six migrations to a disposable local database. Eighteen PayMongo tests cover signatures and freshness, exact server totals and method mapping, order ownership and CSRF, checkout creation concurrency, uncertain provider responses and recovery, verified settlement, mismatched payment data, expiry and stock reservations, cancellation, refund confirmation and allocation, QR Ph refund notifications, and refusal to mark an online order paid through the cash endpoint.
+
+All nine Chrome workflows passed: five existing customer, staff, responsive and photo workflows plus four hosted-payment browser contracts. The new browser checks cover return and server-confirmed status, cancellation on mobile, rejection of an unrelated payment host, and a fresh checkout key for a subsequent identical purchase. Desktop and mobile payment screenshots were visually reviewed. Existing cash checkout, cashier, kitchen, receipts and all 54 distinct real product photos remain covered.
+
+ESLint, TypeScript and the client/server production build passed. The connection helper typecheck and help invocation passed during implementation. The build retains the existing large-client-chunk warning. Test artifacts are in ignored work/test-results.txt, work/e2e-results.json and outputs/screenshots/payments/.
+
+These are local fixture and browser results. No merchant API key has been supplied, no actual PayMongo checkout or delivered merchant webhook has been verified, and no real payment or refund was performed. The migration is applied locally only. Payment changes are not yet committed, pushed or deployed; production remains unchanged. See PAYMENTS.md for the required merchant connection and test/live verification steps.

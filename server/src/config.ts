@@ -12,7 +12,27 @@ const schema = z.object({
   PAYMENT_WEBHOOK_SECRET: z.string().min(48),
   APP_ORIGIN: z.string().url(),
   BUSINESS_TIMEZONE: z.string().default('Asia/Manila'),
-  PAYMENT_MODE: z.enum(['sandbox', 'disabled']).default('sandbox'),
+  PAYMENT_MODE: z
+    .enum(['sandbox', 'disabled', 'paymongo_test', 'paymongo_live'])
+    .default('sandbox'),
+  PAYMONGO_SECRET_KEY: z.string().default(''),
+  PAYMONGO_WEBHOOK_SECRET: z.string().default(''),
+  PAYMONGO_ENABLED_METHODS: z
+    .string()
+    .default('GCASH,MAYA,CARD,QRPH')
+    .transform((value) =>
+      z
+        .array(z.enum(['GCASH', 'MAYA', 'CARD', 'QRPH']))
+        .min(1)
+        .parse([
+          ...new Set(
+            value
+              .split(',')
+              .map((item) => item.trim())
+              .filter(Boolean),
+          ),
+        ]),
+    ),
 });
 export const isVercel = isHostedVercel(process.env);
 export const config = schema.parse({ ...process.env, APP_ORIGIN: resolveAppOrigin(process.env) });
@@ -47,4 +67,22 @@ export function businessDay(date = new Date()) {
     month: '2-digit',
     day: '2-digit',
   }).format(date);
+}
+
+export const paymongoEnabled = config.PAYMENT_MODE.startsWith('paymongo_');
+if (paymongoEnabled) {
+  const prefix = config.PAYMENT_MODE === 'paymongo_live' ? 'sk_live_' : 'sk_test_';
+  if (
+    !config.PAYMONGO_SECRET_KEY.startsWith(prefix) ||
+    config.PAYMONGO_SECRET_KEY.length < 20 ||
+    config.PAYMONGO_WEBHOOK_SECRET.length < 16
+  )
+    throw new Error('PayMongo mode requires matching server secret and webhook signing keys.');
+  if (config.PAYMENT_MODE === 'paymongo_live' && process.env.VERCEL_ENV === 'preview')
+    throw new Error('Preview deployments must not use live PayMongo credentials.');
+}
+export function availablePaymentMethods() {
+  if (config.PAYMENT_MODE === 'disabled') return ['CASH'];
+  if (config.PAYMENT_MODE === 'sandbox') return ['CASH', 'GCASH', 'MAYA', 'CARD'];
+  return ['CASH', ...config.PAYMONGO_ENABLED_METHODS];
 }

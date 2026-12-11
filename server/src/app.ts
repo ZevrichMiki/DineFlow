@@ -7,7 +7,7 @@ import { ZodError, z } from 'zod';
 import { Prisma } from '@prisma/client';
 import path from 'node:path';
 import { existsSync } from 'node:fs';
-import { config, isVercel, trustedOrigins } from './config.js';
+import { availablePaymentMethods, config, isVercel, trustedOrigins } from './config.js';
 import { db, transaction, audit } from './db.js';
 import { authenticate, requirePermission, login, logout, refresh, digest } from './auth.js';
 import { AppError, assert } from './errors.js';
@@ -25,6 +25,12 @@ import {
 } from './orders.js';
 import { management } from './management.js';
 import { reports } from './reports.js';
+import {
+  initializeHostedCheckout,
+  syncHostedPayment,
+  hostedWebhook,
+  recoverHostedCheckout,
+} from './payment-service.js';
 import { publish } from './realtime.js';
 import { checkoutSchema, centavos, hasPermission } from '../../shared/domain.js';
 export function createApp() {
@@ -56,6 +62,16 @@ export function createApp() {
     async (req, res) => {
       const order = await webhook(req.body, String(req.headers['x-payment-signature'] ?? ''));
       res.json({ data: { accepted: true, orderId: order.id } });
+    },
+  );
+  app.post(
+    '/api/payments/paymongo/webhook',
+    express.raw({ type: 'application/json', limit: '200kb' }),
+    async (req, res) => {
+      res.setHeader('Cache-Control', 'no-store');
+      res.json({
+        data: await hostedWebhook(req.body, String(req.headers['paymongo-signature'] ?? '')),
+      });
     },
   );
   app.use(express.json({ limit: '200kb' }));
@@ -138,6 +154,9 @@ export function createApp() {
       data: {
         ...s,
         paymentMode: config.PAYMENT_MODE,
+        paymentMethods: availablePaymentMethods().filter(
+          (method) => method === 'CASH' || s.currency === 'PHP',
+        ),
         businessTimezone: config.BUSINESS_TIMEZONE,
         imageUploadsAvailable: !isVercel,
       },
@@ -303,6 +322,56 @@ export function createApp() {
     );
     res.json({ data: safeOrder(order) });
   });
+  async function authorizeOrderPayment(req: express.Request) {
+    const order = await db.order.findUnique({ where: { id: String(req.params.id) } });
+    assert(order, 'Order not found.', 404);
+    const token = (req.headers.authorization ?? '').replace(/^Bearer /, '');
+    const customer = token.length >= 32 && digest(token) === order.accessHash;
+    const staff =
+      req.actor &&
+      hasPermission(req.actor.permissions, 'payments:write') &&
+      req.headers['x-csrf-token'] === req.actor.csrfToken;
+    assert(customer || staff, 'This payment is private. Reopen the saved order or sign in.', 403);
+    return order;
+  }
+  const gatewayLimit = rateLimit({
+    windowMs: 60000,
+    limit: config.NODE_ENV === 'test' ? 1000 : 60,
+    standardHeaders: 'draft-8',
+    legacyHeaders: false,
+  });
+  app.post('/api/orders/:id/payment-session', gatewayLimit, async (req, res) => {
+    const order = await authorizeOrderPayment(req);
+    res.json({ data: await initializeHostedCheckout(order.id, req.headers.origin!) });
+  });
+  app.post('/api/orders/:id/payment-status', gatewayLimit, async (req, res) => {
+    const order = await authorizeOrderPayment(req);
+    await syncHostedPayment(order.id);
+    res.json({
+      data: safeOrder(
+        await db.order.findUniqueOrThrow({ where: { id: order.id }, include: orderInclude }),
+      ),
+    });
+  });
+  app.post(
+    '/api/orders/:id/payment-recovery',
+    requirePermission('orders:approve'),
+    async (req, res) => {
+      const body = z
+        .object({ sessionId: z.string().regex(/^cs_[A-Za-z0-9]+$/) })
+        .strict()
+        .parse(req.body);
+      await recoverHostedCheckout(String(req.params.id), body.sessionId, req.actor!.id);
+      res.json({
+        data: safeOrder(
+          await db.order.findUniqueOrThrow({
+            where: { id: String(req.params.id) },
+            include: orderInclude,
+          }),
+        ),
+      });
+    },
+  );
   app.put('/api/orders/:id', requirePermission('orders:write'), async (req, res) =>
     res.json({ data: await editUnpaid(String(req.params.id), req.body, req.actor!) }),
   );
@@ -335,6 +404,13 @@ export function createApp() {
       assert(
         o.status === 'PENDING_PAYMENT' && o.paymentStatus === 'PENDING' && o.expiresAt > new Date(),
         'Only active unpaid orders can be discounted.',
+        409,
+      );
+      assert(
+        !(await tx.payment.findFirst({
+          where: { orderId: o.id, gateway: { in: ['paymongo_test', 'paymongo_live'] } },
+        })),
+        'Cancel this online checkout and create a new order to change its total.',
         409,
       );
       assert(!o.promotionCode, 'Remove the coupon before applying a manual discount.');

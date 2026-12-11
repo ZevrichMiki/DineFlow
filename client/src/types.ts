@@ -48,7 +48,8 @@ export type Settings = {
   inactivitySeconds: number;
   reservationMinutes: number;
   estimatedMinutes: number;
-  paymentMode: 'sandbox' | 'disabled';
+  paymentMode: 'sandbox' | 'disabled' | 'paymongo_test' | 'paymongo_live';
+  paymentMethods?: string[];
   businessTimezone: string;
 };
 export type User = {
@@ -91,6 +92,8 @@ export type Order = {
   }[];
   payments: {
     id: string;
+    gateway?: string;
+    checkoutState?: string;
     method: string;
     amount: number;
     received: number;
@@ -98,6 +101,7 @@ export type Order = {
     status: string;
     cashier?: { name: string };
   }[];
+  refunds?: { id: string; amount: number; status: string }[];
   receipt?: {
     number: string;
     branding: { name: string; address: string; phone: string; logoUrl?: string; currency: string };

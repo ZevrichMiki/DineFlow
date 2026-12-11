@@ -553,7 +553,10 @@ management.get('/payments', requirePermission('payments:write'), async (_req, re
 management.post('/payments/:id/sandbox', requirePermission('payments:write'), async (req, res) => {
   assert(config.PAYMENT_MODE === 'sandbox', 'Sandbox verification is disabled.', 403);
   const payment = await db.payment.findUniqueOrThrow({ where: { id: String(req.params.id) } });
-  assert(payment.method !== 'CASH', 'Use the cash payment form.');
+  assert(
+    payment.gateway === 'sandbox' && payment.method !== 'CASH',
+    'Sandbox controls cannot verify real-provider or cash payments.',
+  );
   const status = z.enum(['PAID', 'FAILED']).parse(req.body.status);
   const paymentOrder = await db.order.findUniqueOrThrow({ where: { id: payment.orderId } });
   const raw = Buffer.from(

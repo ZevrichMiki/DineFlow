@@ -49,7 +49,7 @@ Checkout body:
 }
 ```
 
-Use a real UUID; the text above is explanatory. `coupon`, `kioskId`, and `expectedTotal` are optional at API level; the browser always sends its reviewed total. Amounts are minor currency units. Supported dining values are `DINE_IN`/`TAKE_OUT`; payment choices are `CASH`/`GCASH`/`MAYA`/`CARD`, with non-cash choices requiring sandbox mode. Quantity is 1–30 per line and 1–30 lines per order. A changed reviewed price returns 409. Reuse the same key/token/body after a network failure; a changed body must use a new key. The server stores only a digest of the customer access token.
+Use a real UUID; the text above is explanatory. `coupon`, `kioskId`, and `expectedTotal` are optional at API level; the browser always sends its reviewed total. Amounts are minor currency units. Supported dining values are `DINE_IN`/`TAKE_OUT`; payment choices are `CASH`/`GCASH`/`MAYA`/`CARD`/`QRPH`. Online availability comes from `GET /api/settings` (`paymentMode`, `paymentMethods`); methods must be configured for the merchant. Quantity is 1–30 per line and 1–30 lines per order. A changed reviewed price returns 409. Reuse the same key/token/body after a network failure; a changed body must use a new key. The server stores only a digest of the customer access token.
 
 ## POS, payments and refunds
 
@@ -152,3 +152,14 @@ The same server hosts `/socket.io/`. Public clients join `public`; validated kit
 | `queue:updated`                                      | Public room; fetch queue numbers/statuses only                                             |
 
 Availability and threshold indicators are derived from the refreshed database balances; no private ledger payload is broadcast to public screens. Fallback refetches run every 15 seconds. For multiple server instances, deploy a shared Socket.IO adapter before claiming cross-instance real-time delivery.
+
+## PayMongo hosted payments
+
+| Method | Path                             | Authorization and behavior                                                                                                                                                                                                               |
+| ------ | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| POST   | /api/orders/:id/payment-session  | Customer order bearer token, or payment operator session + CSRF. Creates/reuses one hosted checkout for the server-priced order; returns a validated checkout URL.                                                                       |
+| POST   | /api/orders/:id/payment-status   | Same order/payment authorization. Retrieves provider facts and reconciles payment/refund status; returns the safe order. A browser success parameter never verifies payment.                                                             |
+| POST   | /api/orders/:id/payment-recovery | Manager/administrator with orders:approve + CSRF. Body: {sessionId: 'cs\_...'}; recovers a matching existing unresolved checkout.                                                                                                        |
+| POST   | /api/payments/paymongo/webhook   | Public raw JSON endpoint authenticated by Paymongo-Signature. Handles checkout_session.payment.paid and provider refund events. No customer authentication or browser Origin header is required for a correctly signed provider request. |
+
+Payment-session/status requests still require the restaurant Origin. Order access tokens and server keys are never put in return URLs. Checkout URLs are omitted from ordinary order responses. Hosted payment order items and totals are immutable after creation; unpaid cancellation closes the external checkout before releasing stock. Refund requests use the existing /api/refunds permission boundary and remain pending until confirmed. QR Ph refunds use the provider dashboard claim-link flow. See [PAYMENTS.md](PAYMENTS.md).

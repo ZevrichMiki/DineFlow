@@ -329,6 +329,11 @@ model Payment {
   received   Int?
   change     Int?
   providerId String @unique
+  gateway String @default("sandbox")
+  checkoutUrl String?
+  checkoutState String @default("NONE")
+  gatewayPaymentId String? @unique
+  gatewayCheckedAt DateTime?
   cashierId  String?
   cashier    User? @relation(fields:[cashierId],references:[id])
   shiftId    String?
@@ -348,8 +353,9 @@ model Refund {
   providerId  String? @unique
   shiftId     String?
   shift       CashierShift? @relation(fields:[shiftId],references:[id])
-  actorId     String
-  actor       User @relation(fields:[actorId],references:[id])
+  actorId     String?
+  origin      String @default("staff")
+  actor       User? @relation(fields:[actorId],references:[id])
   createdAt   DateTime @default(now())
 }
 model Receipt {

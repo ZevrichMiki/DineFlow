@@ -11,7 +11,8 @@ try{
  const client=new pg.Client({connectionString:base.toString()});await client.connect();
  for(const migration of (await readdir('server/prisma/migrations')).filter(x=>/^\d/.test(x)).sort())await client.query(await readFile(`server/prisma/migrations/${migration}/migration.sql`,'utf8'));
  await client.end();
- const files=(await readdir('tests')).filter(f=>f.endsWith('.test.ts')).map(f=>'tests/'+f);
+ let files=(await readdir('tests')).filter(f=>f.endsWith('.test.ts')).sort().map(f=>'tests/'+f);
+ if(process.argv[2]){files=files.filter(f=>f===process.argv[2]);if(!files.length)throw new Error('Select an existing tests/*.test.ts file.');}
  const child=spawn(process.execPath,['--import','tsx','--test','--test-concurrency=1',...files],{env:{...process.env,NODE_ENV:'test',DATABASE_URL:base.toString()},stdio:['ignore','pipe','pipe']});
  child.stdout.on('data',d=>{output+=d;process.stdout.write(d);});child.stderr.on('data',d=>{output+=d;process.stderr.write(d);});code=await new Promise(resolve=>child.on('close',resolve));
 }finally{await admin.query(`DROP DATABASE IF EXISTS "${database}" WITH (FORCE)`);await admin.end();await mkdir('work',{recursive:true});await writeFile('work/test-results.txt',output);}

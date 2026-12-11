@@ -1970,3 +1970,41 @@
     }
   }
 }
+
+.hosted-payment-panel {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  padding: 18px;
+  margin: 18px 0;
+  text-align: left;
+}
+.hosted-payment-panel > p {
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0 0 12px;
+}
+.hosted-payment-panel .flow-actions {
+  flex-wrap: wrap;
+  margin: 12px 0 0;
+}
+.hosted-payment-panel .flow-actions > button {
+  min-height: 44px;
+}
+.hosted-payment-panel .payment-test-label {
+  color: var(--warning);
+  font-weight: 600;
+}
+.payment-recovery {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+@media (max-width: 600px) {
+  .hosted-payment-panel {
+    padding: 15px;
+  }
+  .hosted-payment-panel .flow-actions > button {
+    width: 100%;
+  }
+}
