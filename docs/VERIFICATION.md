@@ -69,7 +69,7 @@ The original seed executed successfully: 33 catalog products, nine categories, 2
 
 ## Dependency audit
 
-`npm audit --json` — **zero known advisories** in the resolved dependency tree at verification time: zero low, moderate, high or critical results. The exact result is in `work/audit-final.json`. Dependencies and transitive compatibility/security overrides are captured in the lockfile.
+`npm audit --json` — **zero known advisories** in the resolved dependency tree at verification time: zero low, moderate, high or critical results. The exact result is in `work/payment-integration/audit-final.json`. Dependencies and transitive compatibility/security overrides are captured in the lockfile. The final check updated the dev-only TypeScript linting dependency minimatch from 11.0.9 to 11.0.12, resolving [GHSA-3924-r96c-gp9w](https://github.com/advisories/GHSA-3924-r96c-gp9w). ESLint passed after this single-package patch, and the refreshed audit reported zero advisories.
 
 ## Verification limits
 
