@@ -30,7 +30,9 @@ let admin: ReturnType<typeof request.agent>, csrf: string;
 let sequence = 0,
   sessionPosts = 0,
   refundPosts = 0,
-  lostNextResponse = false;
+  lostNextResponse = false,
+  failNextSessionRead = false,
+  failNextExpire = false;
 let creationStarted: (() => void) | undefined, creationRelease: (() => void) | undefined;
 const sessions = new Map<string, any>(),
   charges = new Map<string, any>(),
@@ -86,13 +88,27 @@ async function providerFetch(input: string | URL | Request, init?: RequestInit) 
       lostNextResponse = false;
       throw new TypeError('Simulated connection lost after provider creation');
     }
-    return json({ data: item });
+    return json({
+      data: {
+        id,
+        type: 'checkout_session',
+        attributes: { livemode: false, checkout_url: item.attributes.checkout_url },
+      },
+    });
   }
   const sessionMatch = /^\/v1\/checkout_sessions\/(cs_[A-Za-z0-9]+)(\/expire)?$/.exec(url.pathname);
   if (sessionMatch) {
     const item = sessions.get(sessionMatch[1]);
     assert(item, 'Unknown fixture checkout');
+    if (method === 'GET' && failNextSessionRead) {
+      failNextSessionRead = false;
+      throw new TypeError('Session read unavailable after successful creation');
+    }
     if (sessionMatch[2]) {
+      if (failNextExpire) {
+        failNextExpire = false;
+        throw new TypeError('Expiry temporarily unavailable');
+      }
       if (
         item.inFlight ||
         item.attributes.payments.some((p: any) => p.attributes.status === 'paid')
@@ -800,4 +816,32 @@ test('Test mode cannot open a QR Ph checkout even when the method is configured'
     });
   assert.equal(response.status, 503, JSON.stringify(response.body));
   assert.equal(sessionPosts, before);
+});
+
+test('A minimal v2 creation response is linked durably before retrieval, and a failed read can reconcile without another checkout', async () => {
+  const entry = await makeOrder();
+  const before = sessionPosts;
+  failNextSessionRead = true;
+  failNextExpire = true;
+  const first = await customer(`/orders/${entry.order.id}/payment-session`, entry.token);
+  assert.equal(first.status, 502, JSON.stringify(first.body));
+  const linked = await db.payment.findFirstOrThrow({ where: { orderId: entry.order.id } });
+  assert.match(linked.providerId, /^cs_/);
+  assert.equal(linked.checkoutState, 'UNKNOWN');
+  assert(linked.checkoutUrl?.startsWith('https://checkout.paymongo.com/'));
+  const checked = await customer(`/orders/${entry.order.id}/payment-status`, entry.token);
+  assert.equal(checked.status, 200, JSON.stringify(checked.body));
+  assert.equal(checked.body.data.paymentStatus, 'PENDING');
+  const retry = await customer(`/orders/${entry.order.id}/payment-session`, entry.token);
+  assert.equal(retry.status, 200, JSON.stringify(retry.body));
+  assert.equal(sessionPosts, before + 1);
+  assert.equal(
+    (
+      await staff(`/orders/${entry.order.id}/status`, {
+        status: 'CANCELLED',
+        reason: 'Recovered checkout fixture cleanup',
+      })
+    ).status,
+    200,
+  );
 });

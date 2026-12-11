@@ -13,6 +13,7 @@ import {
   parseGatewayRefund,
   trustedCheckoutUrl,
   verifyPayMongoSignature,
+  type GatewayCheckout,
   type GatewaySession,
 } from './paymongo.js';
 
@@ -70,9 +71,24 @@ export async function initializeHostedCheckout(orderId: string, returnOrigin: st
       'PAYMENT_' + claim.state,
     );
   }
+  let created: GatewayCheckout | undefined;
   let remote: GatewaySession | undefined;
   try {
-    remote = await client.createCheckout(claim.order, returnOrigin);
+    created = await client.createCheckout(claim.order, returnOrigin);
+    const linked = await db.payment.updateMany({
+      where: {
+        id: claim.payment.id,
+        checkoutState: 'CREATING',
+        providerId: claim.payment.providerId,
+      },
+      data: {
+        providerId: created.id,
+        checkoutUrl: trustedCheckoutUrl(created.attributes.checkout_url),
+        gatewayCheckedAt: new Date(),
+      },
+    });
+    assert(linked.count === 1, 'Payment setup changed before the session could be linked.', 409);
+    remote = await client.retrieveSession(created.id);
     assert(
       remote.attributes.reference_number === claim.order.reference &&
         remote.attributes.metadata?.dineflow_order_id === claim.order.id &&
@@ -87,7 +103,7 @@ export async function initializeHostedCheckout(orderId: string, returnOrigin: st
         where: {
           id: claim.payment.id,
           checkoutState: 'CREATING',
-          providerId: claim.payment.providerId,
+          providerId: created!.id,
         },
         data: {
           providerId: remote!.id,
@@ -111,14 +127,14 @@ export async function initializeHostedCheckout(orderId: string, returnOrigin: st
     return { checkoutUrl: url, mode: claim.payment.gateway };
   } catch (e) {
     // An unknown POST result must never be retried as a fresh provider checkout.
-    if (remote) {
+    if (created) {
       try {
-        await client.expireSession(remote.id);
+        await client.expireSession(created.id);
       } catch {
         /* Keep the reservation until the existing checkout can be reconciled. */
       }
     }
-    const definiteFailure = e instanceof PayMongoError && !e.uncertain && !remote;
+    const definiteFailure = e instanceof PayMongoError && !e.uncertain && !created;
     await db.payment.updateMany({
       where: { id: claim.payment.id, checkoutState: 'CREATING' },
       data: { checkoutState: definiteFailure ? 'SETUP_FAILED' : 'UNKNOWN' },
@@ -236,6 +252,20 @@ async function applySession(orderId: string, session: GatewaySession) {
         },
       });
       await audit(tx, undefined, 'ORDER_EXPIRED', 'order', order.id);
+    } else if (
+      session.attributes.status === 'active' &&
+      order.status === 'PENDING_PAYMENT' &&
+      order.paymentStatus === 'PENDING' &&
+      payment.checkoutState === 'UNKNOWN'
+    ) {
+      assert(session.attributes.checkout_url, 'The provider checkout URL is unavailable.', 502);
+      await tx.payment.update({
+        where: { id: payment.id },
+        data: {
+          checkoutState: 'READY',
+          checkoutUrl: trustedCheckoutUrl(session.attributes.checkout_url),
+        },
+      });
     }
   });
   for (const charge of session.attributes.payments.filter((p) => p.attributes.status === 'paid')) {
@@ -268,7 +298,8 @@ export async function closeHostedCheckout(orderId: string, finalize = true) {
         await tx.payment.update({ where: { id: payment.id }, data: { checkoutState: 'UNKNOWN' } });
       return { payment, close: false };
     }
-    if (payment.checkoutState === 'UNKNOWN') return { payment, close: false };
+    if (payment.checkoutState === 'UNKNOWN' && !payment.providerId.startsWith('cs_'))
+      return { payment, close: false };
     await tx.payment.update({ where: { id: payment.id }, data: { checkoutState: 'CLOSING' } });
     return { payment, close: true };
   });

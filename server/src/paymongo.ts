@@ -55,6 +55,11 @@ const sessionResource = z.object({
   }),
 });
 export type GatewaySession = z.infer<typeof sessionResource>;
+const createdSessionResource = z.object({
+  id: z.string().regex(/^cs_[A-Za-z0-9]+$/),
+  attributes: z.object({ checkout_url: z.string(), livemode: z.boolean() }),
+});
+export type GatewayCheckout = z.infer<typeof createdSessionResource>;
 export type GatewayPayment = z.infer<typeof paymentResource>;
 export type GatewayRefund = z.infer<typeof refundResource>;
 export class PayMongoError extends AppError {
@@ -194,28 +199,40 @@ export class PayMongoClient {
     );
     const method = paymongoMethods[order.paymentMethod as keyof typeof paymongoMethods];
     assert(method, 'Unsupported online payment method.');
-    return this.session(
-      await this.request('/v2/checkout_sessions', 'POST', {
-        line_items: [
-          {
-            name: 'DineFlow order ' + order.reference,
-            amount: order.total,
-            currency: 'PHP',
-            quantity: 1,
-          },
-        ],
-        payment_method_types: [method],
-        reference_number: order.reference,
-        success_url: returnOrigin + '/kiosk/confirmation?payment=return',
-        cancel_url: returnOrigin + '/kiosk/confirmation?payment=cancelled',
-        show_line_items: true,
-        show_description: true,
-        send_email_receipt: false,
-        pass_on_fees: false,
-        description: 'Restaurant order including selected items, discounts and configured tax.',
-        metadata: { dineflow_order_id: order.id },
-      }),
-    );
+    const response = await this.request('/v2/checkout_sessions', 'POST', {
+      line_items: [
+        {
+          name: 'DineFlow order ' + order.reference,
+          amount: order.total,
+          currency: 'PHP',
+          quantity: 1,
+        },
+      ],
+      payment_method_types: [method],
+      reference_number: order.reference,
+      success_url: returnOrigin + '/kiosk/confirmation?payment=return',
+      cancel_url: returnOrigin + '/kiosk/confirmation?payment=cancelled',
+      show_line_items: true,
+      show_description: true,
+      send_email_receipt: false,
+      pass_on_fees: false,
+      description: 'Restaurant order including selected items, discounts and configured tax.',
+      metadata: { dineflow_order_id: order.id },
+    });
+    // v2 creation returns only the URL, mode and timestamps. The caller must
+    // persist this identity before fetching the full session for validation.
+    try {
+      const created = z.object({ data: createdSessionResource }).parse(response).data;
+      assert(
+        created.attributes.livemode === (this.mode === 'paymongo_live'),
+        'Payment environment mismatch.',
+        502,
+      );
+      trustedCheckoutUrl(created.attributes.checkout_url);
+      return created;
+    } catch {
+      throw new PayMongoError(true);
+    }
   }
   async retrieveSession(id: string) {
     resourceId.parse(id);
